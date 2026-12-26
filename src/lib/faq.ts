@@ -42,7 +42,7 @@ export const FAQ_COPY: Record<Lang, FaqCopy> = {
       },
       {
         q: 'Ça fonctionne hors-ligne ?',
-        a: 'Partiellement. Un outil déjà ouvert continue de fonctionner si la connexion tombe, puisque tout le traitement a lieu localement. Ouvrir un nouvel outil ou recharger la page nécessite en revanche un accès au réseau. Pour un véritable usage hors ligne, la licence VellumPDF Cabinet fournit une version installable sur votre réseau interne.',
+        a: 'Partiellement. Un outil déjà ouvert continue de fonctionner si la connexion tombe, puisque tout le traitement a lieu localement. Ouvrir un nouvel outil ou recharger la page nécessite en revanche un accès au réseau. Pour un véritable usage hors ligne, vous pouvez installer vous-même la version libre, dont le code est public ; la licence VellumPDF Cabinet y ajoute une version préparée pour votre réseau interne et une aide écrite à l’installation.',
       },
       {
         q: 'Quels navigateurs sont pris en charge ?',
@@ -88,7 +88,7 @@ export const FAQ_COPY: Record<Lang, FaqCopy> = {
       },
       {
         q: 'Funktioniert es offline?',
-        a: 'Teilweise. Ein bereits geöffnetes Werkzeug funktioniert weiter, wenn die Verbindung abbricht, da die gesamte Bearbeitung lokal stattfindet. Ein neues Werkzeug zu öffnen oder die Seite neu zu laden, benötigt hingegen einen Netzwerkzugang. Für eine echte Offline-Nutzung liefert die Lizenz VellumPDF Cabinet eine im internen Netzwerk installierbare Version.',
+        a: 'Teilweise. Ein bereits geöffnetes Werkzeug funktioniert weiter, wenn die Verbindung abbricht, da die gesamte Bearbeitung lokal stattfindet. Ein neues Werkzeug zu öffnen oder die Seite neu zu laden, benötigt hingegen einen Netzwerkzugang. Für eine echte Offline-Nutzung können Sie die freie Version, deren Code öffentlich ist, selbst installieren; die Lizenz VellumPDF Cabinet ergänzt sie um eine für Ihr internes Netzwerk vorbereitete Version und eine schriftliche Installationshilfe.',
       },
       {
         q: 'Welche Browser werden unterstützt?',
@@ -134,7 +134,7 @@ export const FAQ_COPY: Record<Lang, FaqCopy> = {
       },
       {
         q: 'Funziona offline?',
-        a: 'Parzialmente. Uno strumento già aperto continua a funzionare se la connessione cade, poiché l’intero trattamento avviene localmente. Aprire un nuovo strumento o ricaricare la pagina richiede invece un accesso alla rete. Per un vero utilizzo offline, la licenza VellumPDF Cabinet fornisce una versione installabile sulla Sua rete interna.',
+        a: 'Parzialmente. Uno strumento già aperto continua a funzionare se la connessione cade, poiché l’intero trattamento avviene localmente. Aprire un nuovo strumento o ricaricare la pagina richiede invece un accesso alla rete. Per un vero utilizzo offline può installare da sé la versione libera, il cui codice è pubblico; la licenza VellumPDF Cabinet vi aggiunge una versione preparata per la Sua rete interna e un aiuto scritto all’installazione.',
       },
       {
         q: 'Quali browser sono supportati?',
@@ -180,7 +180,7 @@ export const FAQ_COPY: Record<Lang, FaqCopy> = {
       },
       {
         q: 'Does it work offline?',
-        a: 'Partly. A tool that is already open keeps working if the connection drops, since all processing happens locally. Opening a new tool or reloading the page does require network access. For genuine offline use, the VellumPDF Cabinet licence provides a version you can install on your internal network.',
+        a: 'Partly. A tool that is already open keeps working if the connection drops, since all processing happens locally. Opening a new tool or reloading the page does require network access. For genuine offline use, you can install the open-source version yourself; the VellumPDF Cabinet licence adds a version prepared for your internal network and written installation help.',
       },
       {
         q: 'Which browsers are supported?',
@@ -226,7 +226,7 @@ export const FAQ_COPY: Record<Lang, FaqCopy> = {
       },
       {
         q: '¿Funciona sin conexión?',
-        a: 'Parcialmente. Una herramienta ya abierta sigue funcionando si se pierde la conexión, ya que todo el procesamiento ocurre localmente. Abrir una nueva herramienta o recargar la página, en cambio, requiere acceso a la red. Para un uso realmente sin conexión, la licencia VellumPDF Cabinet ofrece una versión instalable en su red interna.',
+        a: 'Parcialmente. Una herramienta ya abierta sigue funcionando si se pierde la conexión, ya que todo el procesamiento ocurre localmente. Abrir una nueva herramienta o recargar la página, en cambio, requiere acceso a la red. Para un uso realmente sin conexión, puede instalar usted mismo la versión libre, cuyo código es público; la licencia VellumPDF Cabinet añade una versión preparada para su red interna y ayuda escrita para la instalación.',
       },
       {
         q: '¿Qué navegadores son compatibles?',
@@ -272,7 +272,7 @@ export const FAQ_COPY: Record<Lang, FaqCopy> = {
       },
       {
         q: 'Funciona sem conexão?',
-        a: 'Em parte. Uma ferramenta já aberta continua funcionando se a conexão cair, pois todo o processamento acontece localmente. Abrir uma nova ferramenta ou recarregar a página, por outro lado, exige acesso à rede. Para um uso realmente sem conexão, a licença VellumPDF Cabinet oferece uma versão instalável na sua rede interna.',
+        a: 'Em parte. Uma ferramenta já aberta continua funcionando se a conexão cair, pois todo o processamento acontece localmente. Abrir uma nova ferramenta ou recarregar a página, por outro lado, exige acesso à rede. Para um uso realmente sem conexão, você mesmo pode instalar a versão livre, cujo código é público; a licença VellumPDF Cabinet acrescenta uma versão preparada para a sua rede interna e ajuda escrita para a instalação.',
       },
       {
         q: 'Quais navegadores são compatíveis?',
@@ -318,7 +318,7 @@ export const FAQ_COPY: Record<Lang, FaqCopy> = {
       },
       {
         q: 'क्या यह ऑफ़लाइन चलता है?',
-        a: 'आंशिक रूप से। जो टूल पहले से खुला है वह कनेक्शन टूटने पर भी चलता रहता है, क्योंकि सारी प्रोसेसिंग स्थानीय है। लेकिन नया टूल खोलने या पृष्ठ दोबारा लोड करने के लिए नेटवर्क चाहिए। सचमुच ऑफ़लाइन इस्तेमाल के लिए, VellumPDF Cabinet लाइसेंस आपके आंतरिक नेटवर्क पर इंस्टॉल होने वाला संस्करण देता है।',
+        a: 'आंशिक रूप से। जो टूल पहले से खुला है वह कनेक्शन टूटने पर भी चलता रहता है, क्योंकि सारी प्रोसेसिंग स्थानीय है। लेकिन नया टूल खोलने या पृष्ठ दोबारा लोड करने के लिए नेटवर्क चाहिए। सचमुच ऑफ़लाइन इस्तेमाल के लिए आप ओपन-सोर्स संस्करण स्वयं इंस्टॉल कर सकते हैं; VellumPDF Cabinet लाइसेंस इसमें आपके आंतरिक नेटवर्क के लिए तैयार संस्करण और इंस्टॉल करने की लिखित सहायता जोड़ता है।',
       },
       {
         q: 'कौन-से ब्राउज़र समर्थित हैं?',
@@ -364,7 +364,7 @@ export const FAQ_COPY: Record<Lang, FaqCopy> = {
       },
       {
         q: 'هل يعمل دون اتصال بالإنترنت؟',
-        a: 'جزئيًا. فالأداة المفتوحة بالفعل تواصل العمل إذا انقطع الاتصال، لأن كل المعالجة تجري محليًا. أما فتح أداة جديدة أو إعادة تحميل الصفحة فيتطلب الوصول إلى الشبكة. وللاستخدام الفعلي دون اتصال، يوفّر ترخيص VellumPDF Cabinet نسخة قابلة للتثبيت على شبكتك الداخلية.',
+        a: 'جزئيًا. فالأداة المفتوحة بالفعل تواصل العمل إذا انقطع الاتصال، لأن كل المعالجة تجري محليًا. أما فتح أداة جديدة أو إعادة تحميل الصفحة فيتطلب الوصول إلى الشبكة. وللاستخدام الفعلي دون اتصال، يمكنك تثبيت النسخة المفتوحة المصدر بنفسك؛ ويضيف ترخيص VellumPDF Cabinet نسخة مُعدّة لشبكتك الداخلية ومساعدة مكتوبة على التثبيت.',
       },
       {
         q: 'ما المتصفحات المدعومة؟',
@@ -410,7 +410,7 @@ export const FAQ_COPY: Record<Lang, FaqCopy> = {
       },
       {
         q: 'ใช้งานแบบออฟไลน์ได้หรือไม่',
-        a: 'ได้บางส่วน เครื่องมือที่เปิดอยู่แล้วจะทำงานต่อไปได้หากการเชื่อมต่อขาด เพราะการประมวลผลทั้งหมดเกิดขึ้นในเครื่อง แต่การเปิดเครื่องมือใหม่หรือการโหลดหน้าใหม่ต้องใช้เครือข่าย หากต้องการใช้งานแบบออฟไลน์จริง ๆ ใบอนุญาต VellumPDF Cabinet มีเวอร์ชันที่ติดตั้งบนเครือข่ายภายในของคุณ',
+        a: 'ได้บางส่วน เครื่องมือที่เปิดอยู่แล้วจะทำงานต่อไปได้หากการเชื่อมต่อขาด เพราะการประมวลผลทั้งหมดเกิดขึ้นในเครื่อง แต่การเปิดเครื่องมือใหม่หรือการโหลดหน้าใหม่ต้องใช้เครือข่าย หากต้องการใช้งานแบบออฟไลน์จริง ๆ คุณติดตั้งเวอร์ชันโอเพนซอร์สได้ด้วยตนเอง ส่วนใบอนุญาต VellumPDF Cabinet เพิ่มเวอร์ชันที่เตรียมไว้สำหรับเครือข่ายภายในของคุณและความช่วยเหลือในการติดตั้งเป็นลายลักษณ์อักษร',
       },
       {
         q: 'รองรับเบราว์เซอร์ใดบ้าง',
@@ -456,7 +456,7 @@ export const FAQ_COPY: Record<Lang, FaqCopy> = {
       },
       {
         q: 'オフラインで使えますか？',
-        a: '一部は使えます。すでに開いているツールは、接続が切れても動き続けます。処理がすべてローカルで行われるためです。一方で、新しいツールを開いたり、ページを再読み込みしたりするには、ネットワークへの接続が必要です。本当にオフラインで使うには、VellumPDF Cabinetライセンスで、社内ネットワークにインストールできる版が用意されています。',
+        a: '一部は使えます。すでに開いているツールは、接続が切れても動き続けます。処理がすべてローカルで行われるためです。一方で、新しいツールを開いたり、ページを再読み込みしたりするには、ネットワークへの接続が必要です。本当にオフラインで使うには、ソースコードが公開されているオープンソース版をご自身でインストールできます。VellumPDF Cabinetライセンスでは、社内ネットワーク向けに準備した版と、書面によるインストール支援が加わります。',
       },
       {
         q: 'どのブラウザーに対応していますか？',
@@ -502,7 +502,7 @@ export const FAQ_COPY: Record<Lang, FaqCopy> = {
       },
       {
         q: 'Чи працює без зʼєднання?',
-        a: 'Частково. Уже відкритий інструмент продовжує працювати, якщо зʼєднання пропало, адже вся обробка відбувається локально. Натомість відкриття нового інструмента чи перезавантаження сторінки вимагає доступу до мережі. Для справді автономного використання ліцензія VellumPDF Cabinet пропонує версію для встановлення у Вашій внутрішній мережі.',
+        a: 'Частково. Уже відкритий інструмент продовжує працювати, якщо зʼєднання пропало, адже вся обробка відбувається локально. Натомість відкриття нового інструмента чи перезавантаження сторінки вимагає доступу до мережі. Для справді автономного використання Ви можете самостійно встановити версію з відкритим кодом; ліцензія VellumPDF Cabinet додає версію, підготовлену для Вашої внутрішньої мережі, і письмову допомогу з установленням.',
       },
       {
         q: 'Які браузери підтримуються?',
@@ -548,7 +548,7 @@ export const FAQ_COPY: Record<Lang, FaqCopy> = {
       },
       {
         q: '인터넷 연결 없이도 작동하나요?',
-        a: '일부는 그렇습니다. 이미 열려 있는 도구는 모든 처리가 로컬에서 이루어지므로 연결이 끊겨도 계속 작동합니다. 반면 새 도구를 열거나 페이지를 다시 불러오려면 네트워크 접속이 필요합니다. 완전한 오프라인 사용을 원하시면 VellumPDF Cabinet 라이선스로 내부 네트워크에 설치하는 버전을 이용하실 수 있습니다.',
+        a: '일부는 그렇습니다. 이미 열려 있는 도구는 모든 처리가 로컬에서 이루어지므로 연결이 끊겨도 계속 작동합니다. 반면 새 도구를 열거나 페이지를 다시 불러오려면 네트워크 접속이 필요합니다. 완전한 오프라인 사용을 원하시면 오픈 소스 버전을 직접 설치하실 수 있습니다. VellumPDF Cabinet 라이선스에는 내부 네트워크용으로 준비된 버전과 서면 설치 지원이 추가됩니다.',
       },
       {
         q: '어떤 브라우저를 지원하나요?',
@@ -594,7 +594,7 @@ export const FAQ_COPY: Record<Lang, FaqCopy> = {
       },
       {
         q: 'Работает ли это без подключения к интернету?',
-        a: 'Частично. Уже открытый инструмент продолжает работать, если соединение пропадает, поскольку вся обработка идёт локально. Чтобы открыть новый инструмент или перезагрузить страницу, доступ к сети всё же нужен. Для полноценной работы без сети лицензия VellumPDF Cabinet предоставляет версию, которую можно установить во внутренней сети.',
+        a: 'Частично. Уже открытый инструмент продолжает работать, если соединение пропадает, поскольку вся обработка идёт локально. Чтобы открыть новый инструмент или перезагрузить страницу, доступ к сети всё же нужен. Для полноценной работы без сети вы можете сами установить версию с открытым кодом; лицензия VellumPDF Cabinet добавляет версию, подготовленную для вашей внутренней сети, и письменную помощь с установкой.',
       },
       {
         q: 'Какие браузеры поддерживаются?',
@@ -640,7 +640,7 @@ export const FAQ_COPY: Record<Lang, FaqCopy> = {
       },
       {
         q: '可以离线使用吗？',
-        a: '部分可以。已经打开的工具，即使网络中断也会继续工作，因为所有处理都在本地进行。但打开新的工具或重新加载页面，则需要联网。若要真正离线使用，VellumPDF Cabinet 许可证提供可安装在您内部网络中的版本。',
+        a: '部分可以。已经打开的工具，即使网络中断也会继续工作，因为所有处理都在本地进行。但打开新的工具或重新加载页面，则需要联网。若要真正离线使用，您可以自行安装开源版本；VellumPDF Cabinet 许可证另外提供为您的内部网络准备好的版本和书面安装协助。',
       },
       {
         q: '支持哪些浏览器？',
@@ -686,7 +686,7 @@ export const FAQ_COPY: Record<Lang, FaqCopy> = {
       },
       {
         q: 'Czy działa offline?',
-        a: 'Częściowo. Już otwarte narzędzie działa dalej, nawet jeśli połączenie zostanie przerwane, ponieważ całe przetwarzanie odbywa się lokalnie. Otwarcie nowego narzędzia lub odświeżenie strony wymaga jednak dostępu do sieci. Do prawdziwego użytku offline licencja VellumPDF Cabinet dostarcza wersję instalowaną w Państwa sieci wewnętrznej.',
+        a: 'Częściowo. Już otwarte narzędzie działa dalej, nawet jeśli połączenie zostanie przerwane, ponieważ całe przetwarzanie odbywa się lokalnie. Otwarcie nowego narzędzia lub odświeżenie strony wymaga jednak dostępu do sieci. Do prawdziwego użytku offline mogą Państwo samodzielnie zainstalować wersję open source; licencja VellumPDF Cabinet dodaje wersję przygotowaną dla Państwa sieci wewnętrznej oraz pisemną pomoc w instalacji.',
       },
       {
         q: 'Jakie przeglądarki są obsługiwane?',
@@ -732,7 +732,7 @@ export const FAQ_COPY: Record<Lang, FaqCopy> = {
       },
       {
         q: 'Çevrimdışı çalışır mı?',
-        a: 'Kısmen. Zaten açık olan bir araç, bağlantı kesilse bile çalışmaya devam eder, çünkü tüm işlem yerel olarak gerçekleşir. Yeni bir araç açmak veya sayfayı yeniden yüklemek ise ağ erişimi gerektirir. Gerçek anlamda çevrimdışı kullanım için VellumPDF Cabinet lisansı, kendi iç ağınıza kurulabilen bir sürüm sunar.',
+        a: 'Kısmen. Zaten açık olan bir araç, bağlantı kesilse bile çalışmaya devam eder, çünkü tüm işlem yerel olarak gerçekleşir. Yeni bir araç açmak veya sayfayı yeniden yüklemek ise ağ erişimi gerektirir. Gerçek anlamda çevrimdışı kullanım için açık kaynaklı sürümü kendiniz kurabilirsiniz; VellumPDF Cabinet lisansı buna iç ağınız için hazırlanmış bir sürüm ve yazılı kurulum yardımı ekler.',
       },
       {
         q: 'Hangi tarayıcılar destekleniyor?',
@@ -778,7 +778,7 @@ export const FAQ_COPY: Record<Lang, FaqCopy> = {
       },
       {
         q: 'Apakah ini berfungsi tanpa koneksi internet?',
-        a: 'Sebagian. Alat yang sudah terbuka akan terus berfungsi jika koneksi terputus, karena seluruh pemrosesan berlangsung secara lokal. Namun, membuka alat baru atau memuat ulang halaman memerlukan akses jaringan. Untuk penggunaan tanpa koneksi yang sesungguhnya, lisensi VellumPDF Cabinet menyediakan versi yang dapat dipasang pada jaringan internal Anda.',
+        a: 'Sebagian. Alat yang sudah terbuka akan terus berfungsi jika koneksi terputus, karena seluruh pemrosesan berlangsung secara lokal. Namun, membuka alat baru atau memuat ulang halaman memerlukan akses jaringan. Untuk penggunaan tanpa koneksi yang sesungguhnya, Anda dapat memasang sendiri versi sumber terbuka; lisensi VellumPDF Cabinet menambahkan versi yang disiapkan untuk jaringan internal Anda dan bantuan pemasangan tertulis.',
       },
       {
         q: 'Peramban apa saja yang didukung?',
@@ -824,7 +824,7 @@ export const FAQ_COPY: Record<Lang, FaqCopy> = {
       },
       {
         q: 'Werkt het zonder internetverbinding?',
-        a: 'Gedeeltelijk. Een tool die al geopend is, blijft werken als de verbinding wegvalt, omdat alle verwerking lokaal plaatsvindt. Een nieuwe tool openen of de pagina vernieuwen vereist daarentegen netwerktoegang. Voor echt gebruik zonder verbinding biedt de licentie VellumPDF Cabinet een versie die op uw eigen interne netwerk kan worden geïnstalleerd.',
+        a: 'Gedeeltelijk. Een tool die al geopend is, blijft werken als de verbinding wegvalt, omdat alle verwerking lokaal plaatsvindt. Een nieuwe tool openen of de pagina vernieuwen vereist daarentegen netwerktoegang. Voor echt gebruik zonder verbinding kunt u de opensourceversie zelf installeren; de licentie VellumPDF Cabinet voegt daar een voor uw interne netwerk voorbereide versie en schriftelijke installatiehulp aan toe.',
       },
       {
         q: 'Welke browsers worden ondersteund?',
@@ -870,7 +870,7 @@ export const FAQ_COPY: Record<Lang, FaqCopy> = {
       },
       {
         q: 'Công cụ có hoạt động khi không có kết nối mạng không?',
-        a: 'Một phần. Một công cụ đã mở sẵn vẫn tiếp tục hoạt động nếu mất kết nối, vì toàn bộ quá trình xử lý diễn ra cục bộ. Tuy nhiên, việc mở một công cụ mới hoặc tải lại trang cần có kết nối mạng. Để sử dụng thực sự không cần mạng, giấy phép VellumPDF Cabinet cung cấp một phiên bản có thể cài đặt trên mạng nội bộ của bạn.',
+        a: 'Một phần. Một công cụ đã mở sẵn vẫn tiếp tục hoạt động nếu mất kết nối, vì toàn bộ quá trình xử lý diễn ra cục bộ. Tuy nhiên, việc mở một công cụ mới hoặc tải lại trang cần có kết nối mạng. Để sử dụng thực sự không cần mạng, bạn có thể tự cài đặt phiên bản mã nguồn mở; giấy phép VellumPDF Cabinet bổ sung một phiên bản được chuẩn bị cho mạng nội bộ của bạn và hướng dẫn cài đặt bằng văn bản.',
       },
       {
         q: 'Những trình duyệt nào được hỗ trợ?',

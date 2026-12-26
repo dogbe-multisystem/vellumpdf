@@ -633,7 +633,7 @@ export default function PdfToPowerPoint() {
               />
             </OptionRow>
 
-            <Button onClick={convertir} disabled={choisies.length === 0} className="self-center">
+            <Button onClick={convertir} disabled={choisies.length === 0} className="bouton-final self-center">
               {t.convertButton(choisies.length)}
             </Button>
           </>

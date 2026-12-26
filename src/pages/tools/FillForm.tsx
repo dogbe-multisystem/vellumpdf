@@ -767,7 +767,7 @@ export default function FillForm() {
               </span>
             </label>
 
-            <Button onClick={fill} className="self-center">
+            <Button onClick={fill} className="bouton-final self-center">
               {t.fillButton}
             </Button>
           </>

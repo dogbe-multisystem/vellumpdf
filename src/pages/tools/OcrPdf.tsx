@@ -1656,7 +1656,7 @@ export default function OcrPdf() {
         )}
 
         {file && (
-          <Button onClick={run} className="self-center">
+          <Button onClick={run} className="bouton-final self-center">
             <ScanText className="size-4" />
             {t.startButton}
           </Button>

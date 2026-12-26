@@ -959,7 +959,7 @@ export default function AutoRotatePdf() {
               <p className="text-xs leading-relaxed text-ink-500">{t.noteSkew}</p>
             )}
 
-            <Button onClick={appliquer} disabled={aRedresser === 0} className="self-center">
+            <Button onClick={appliquer} disabled={aRedresser === 0} className="bouton-final self-center">
               {aRedresser > 0 ? t.applyButton(aRedresser) : t.applyNothing}
             </Button>
           </>

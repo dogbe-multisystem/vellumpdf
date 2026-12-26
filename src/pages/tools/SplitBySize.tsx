@@ -667,7 +667,7 @@ export default function SplitBySize() {
               </div>
             </OptionRow>
 
-            <Button onClick={split} className="self-center">
+            <Button onClick={split} className="bouton-final self-center">
               <Slice className="size-4" />
               {t.splitButton}
             </Button>

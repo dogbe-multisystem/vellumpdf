@@ -1534,7 +1534,7 @@ export default function PageNumbers() {
         )}
 
         {file && (
-          <Button onClick={apply} className="self-center">
+          <Button onClick={apply} className="bouton-final self-center">
             {t.applyButton}
           </Button>
         )}

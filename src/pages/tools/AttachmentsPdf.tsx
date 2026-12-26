@@ -784,7 +784,7 @@ export default function AttachmentsPdf() {
             </div>
 
             {aDesChangements && (
-              <Button onClick={enregistrer} className="self-center">
+              <Button onClick={enregistrer} className="bouton-final self-center">
                 <Save className="size-4" />
                 {t.saveButton}
               </Button>

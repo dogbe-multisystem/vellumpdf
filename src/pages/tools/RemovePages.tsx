@@ -559,7 +559,7 @@ export default function RemovePages() {
 
             <p className="text-center text-sm text-ink-500">{status}</p>
 
-            <Button onClick={remove} disabled={!canRemove} className="self-center">
+            <Button onClick={remove} disabled={!canRemove} className="bouton-final self-center">
               {t.removeButton}
             </Button>
           </>

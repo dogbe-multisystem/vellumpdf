@@ -1539,6 +1539,10 @@ export default function Pricing() {
   const lang = langFromPath(pathname)
   const t = content[lang]
   const priceFormatter = new Intl.NumberFormat(PRICE_LOCALE[lang])
+  // Pour fr-CH, Node sépare les milliers par une apostrophe et Chrome par une
+  // espace fine : la page prérendue différait de celle du navigateur (erreur 418).
+  const ecrirePrix = (n: number) =>
+    lang === 'fr' ? priceFormatter.format(n).replace(/\D/g, '\u202f') : priceFormatter.format(n)
 
   return (
     <div className="mx-auto w-full max-w-5xl px-4 py-16 md:py-24">
@@ -1617,7 +1621,7 @@ export default function Pricing() {
                   <p className="text-sm text-vellum-300">{tier.label}</p>
                   <p className="mt-3 flex flex-1 items-baseline gap-2 sm:mt-0 sm:items-end">
                     <span className="font-display text-3xl font-semibold text-vellum-50">
-                      {priceFormatter.format(prix)}
+                      {ecrirePrix(prix)}
                     </span>
                     <span className="text-sm text-vellum-300">{t.cabinet.priceUnit}</span>
                   </p>

@@ -832,7 +832,7 @@ export default function CouperEnDeux() {
               />
             </OptionRow>
 
-            <Button onClick={couper} className="self-center">
+            <Button onClick={couper} className="bouton-final self-center">
               {t.cutButton}
             </Button>
           </>

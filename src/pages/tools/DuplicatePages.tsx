@@ -1007,7 +1007,7 @@ export default function DuplicatePages() {
 
             <p className="text-xs leading-relaxed text-ink-500">{t.note}</p>
 
-            <Button onClick={exporter} disabled={!peutExporter} className="self-center">
+            <Button onClick={exporter} disabled={!peutExporter} className="bouton-final self-center">
               {t.removeButton(aSupprimer.size)}
             </Button>
           </>

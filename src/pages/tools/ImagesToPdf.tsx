@@ -1310,7 +1310,7 @@ export default function ImagesToPdf() {
               ))}
             </ul>
 
-            <Button onClick={convert} className="self-center">
+            <Button onClick={convert} className="bouton-final self-center">
               {t.generate(items.length, unPdfParImage)}
             </Button>
           </>

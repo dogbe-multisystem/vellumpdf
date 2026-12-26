@@ -549,7 +549,7 @@ export default function FlattenPdf() {
 
             <p className="text-xs leading-relaxed text-ink-500">{t.explanation}</p>
 
-            <Button onClick={flatten} className="self-center">
+            <Button onClick={flatten} className="bouton-final self-center">
               {t.flattenButton}
             </Button>
           </div>

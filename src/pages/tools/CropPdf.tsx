@@ -913,7 +913,7 @@ export default function CropPdf() {
 
               {invalid && <p className="text-xs text-red-700">{t.marginsExceedInline}</p>}
 
-              <Button onClick={crop} disabled={invalid} className="self-start">
+              <Button onClick={crop} disabled={invalid} className="bouton-final self-start">
                 {t.cropButton}
               </Button>
             </div>

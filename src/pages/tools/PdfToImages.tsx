@@ -1055,7 +1055,7 @@ export default function PdfToImages() {
               }
             />
 
-            <Button onClick={convert} className="self-center">
+            <Button onClick={convert} className="bouton-final self-center">
               {t.convertButton}
             </Button>
           </>

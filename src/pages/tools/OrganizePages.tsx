@@ -898,7 +898,7 @@ export default function OrganizePages() {
               }}
             />
 
-            <Button onClick={exportPdf} disabled={keptCount === 0} className="self-center">
+            <Button onClick={exportPdf} disabled={keptCount === 0} className="bouton-final self-center">
               {t.exportButton(keptCount)}
             </Button>
           </>

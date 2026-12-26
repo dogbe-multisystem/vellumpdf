@@ -5,7 +5,7 @@ import { useEffect } from 'react'
 import { toolName, tools } from '../lib/tools'
 import { dict } from '../lib/dict'
 import { SignatureVisiblement } from './SignatureVisiblement'
-import { LANGS, langFromPath, stripLang, withLang } from '../lib/i18n'
+import { LANGS, langFromPath, stripLang, withLang, type Lang } from '../lib/i18n'
 import { cheminPourLangue, pageExiste } from '../lib/pages-limitees'
 import { LIEN_DON } from '../lib/commerce'
 import { LinkButton } from './ui'
@@ -168,6 +168,37 @@ const RESEAUX = [
   },
 ]
 
+/**
+ * Libellé du pied de page pour « Rendre un document lisible » : les mots que les
+ * gens cherchent (Search Console, 28 j au 24.12.2026 : « mejorar calidad de pdf »,
+ * « enhance pdf »), qui sont aussi le titre de la page. Le nom de l'outil, lui,
+ * reste le même partout ailleurs.
+ */
+const LIEN_AMELIORER: Record<Lang, string> = {
+  fr: 'Améliorer la qualité d’un PDF scanné',
+  de: 'PDF-Qualität verbessern: Scan lesbar machen',
+  it: 'Migliorare la qualità di un PDF scansionato',
+  en: 'Enhance PDF quality',
+  es: 'Mejorar la calidad de un PDF escaneado',
+  pt: 'Melhorar a qualidade de um PDF digitalizado',
+  vi: 'Nâng cao chất lượng PDF quét',
+  nl: 'Kwaliteit van een gescande PDF verbeteren',
+  id: 'Tingkatkan kualitas PDF hasil pindai',
+  tr: 'Taranmış PDF kalitesini artır',
+  pl: 'Popraw jakość zeskanowanego PDF',
+  zh: '提高扫描 PDF 的清晰度',
+  ru: 'Улучшить качество скана PDF',
+  ko: '스캔한 PDF 화질 개선',
+  uk: 'Покращити якість скану PDF',
+  ja: 'スキャンしたPDFの画質を改善',
+  th: 'เพิ่มคุณภาพ PDF ที่สแกน',
+  ar: 'تحسين جودة ملف PDF الممسوح ضوئيًا',
+  hi: 'स्कैन की हुई PDF की क्वालिटी बढ़ाएँ',
+}
+
+const libellePied = (tool: (typeof tools)[number], lang: Lang) =>
+  tool.slug === 'ameliorer-scan' ? LIEN_AMELIORER[lang] : toolName(tool, lang)
+
 export function Layout() {
   const [open, setOpen] = useState(false)
   const location = useLocation()
@@ -326,7 +357,7 @@ export function Layout() {
                     to={withLang(`/outils/${tool.slug}`, lang)}
                     className="block py-1 text-sm transition hover:text-vellum-50"
                   >
-                    {toolName(tool, lang)}
+                    {libellePied(tool, lang)}
                   </Link>
                 ))}
             </div>
@@ -347,7 +378,7 @@ export function Layout() {
                     to={withLang(`/outils/${tool.slug}`, lang)}
                     className="block py-1 text-sm transition hover:text-vellum-50"
                   >
-                    {toolName(tool, lang)}
+                    {libellePied(tool, lang)}
                   </Link>
                 ))}
             </div>

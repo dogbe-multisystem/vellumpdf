@@ -997,7 +997,7 @@ export default function BatesNumbers() {
               </ul>
             </div>
 
-            <Button onClick={apply} className="self-center">
+            <Button onClick={apply} className="bouton-final self-center">
               <Stamp className="size-4" />
               {t.applyButton}
             </Button>

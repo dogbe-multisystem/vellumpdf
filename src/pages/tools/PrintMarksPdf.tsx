@@ -818,7 +818,7 @@ export default function PrintMarksPdf() {
         )}
 
         {file && (
-          <Button onClick={build} className="self-center">
+          <Button onClick={build} className="bouton-final self-center">
             {t.buildButton}
           </Button>
         )}

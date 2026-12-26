@@ -31,6 +31,22 @@ const EXTENSIONS_BY_TYPE: Record<string, string[]> = {
   'text/plain': ['.txt'],
 }
 
+/**
+ * Un fichier reçu sans type, ou avec un type générique (partage Android,
+ * certains gestionnaires de fichiers), est accepté sur son extension ; on lui
+ * rend alors le type correspondant. Sans cela, l'outil qui choisit entre PDF et
+ * image d'après `file.type` prenait ces PDF pour des images et refusait de les
+ * ouvrir (constaté le 26.12.2026 sur « Rendre un document lisible » et l'OCR).
+ */
+export function avecType(f: File): File {
+  if (f.type !== '' && f.type !== 'application/octet-stream') return f
+  const nom = f.name.toLowerCase()
+  const type = Object.keys(EXTENSIONS_BY_TYPE).find((t) =>
+    EXTENSIONS_BY_TYPE[t].some((ext) => nom.endsWith(ext)),
+  )
+  return type ? new File([f], f.name, { type, lastModified: f.lastModified }) : f
+}
+
 export interface FileDropzoneProps {
   /** Types acceptés, ex. "application/pdf" ou "image/png,image/jpeg". */
   accept: string
@@ -92,7 +108,7 @@ export function FileDropzone({
   const handle = useCallback(
     (list: FileList | File[] | null) => {
       if (!list || list.length === 0) return
-      const files = [...list].filter(matches)
+      const files = [...list].filter(matches).map(avecType)
       if (files.length > 0) {
         setRejected(false)
         // Point de départ du témoin réseau : tout ce que la page émet à partir

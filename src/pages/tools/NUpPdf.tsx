@@ -1334,7 +1334,7 @@ export default function NUpPdf() {
         )}
 
         {file && (
-          <Button onClick={build} disabled={invalidMargin} className="self-center">
+          <Button onClick={build} disabled={invalidMargin} className="bouton-final self-center">
             {t.buildButton}
           </Button>
         )}

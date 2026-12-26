@@ -546,7 +546,7 @@ export default function RepairPdf() {
               </div>
             </div>
 
-            <Button onClick={repair} className="self-center">
+            <Button onClick={repair} className="bouton-final self-center">
               {t.repairButton}
             </Button>
           </>

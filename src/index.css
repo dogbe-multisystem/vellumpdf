@@ -250,6 +250,19 @@ body {
   color: var(--color-ink-900);
 }
 
+/* Bouton qui lance le traitement, au bas des réglages d'un outil. Mesuré le
+   26.12.2026 au format téléphone : dans une trentaine d'outils il se trouvait
+   sous l'écran après le dépôt, jusqu'à deux écrans plus bas, et rien ne disait
+   qu'il restait un clic à faire. Il reste donc collé au bas de l'écran tant que
+   la carte de l'outil est visible, puis reprend sa place. Inactif, il ne
+   recouvre rien. */
+.bouton-final:not(:disabled) {
+  position: sticky;
+  bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+  z-index: 20;
+  box-shadow: 0 6px 20px rgb(0 0 0 / 0.22);
+}
+
 /* Fine texture de papier sur les fonds sombres */
 .ink-texture {
   background-image: radial-gradient(rgb(246 241 231 / 0.04) 1px, transparent 1px);

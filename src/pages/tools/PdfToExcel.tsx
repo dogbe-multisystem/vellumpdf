@@ -1120,7 +1120,7 @@ export default function PdfToExcel() {
             <Button
               onClick={analyser}
               disabled={targetIndices.length === 0}
-              className="self-center"
+              className="bouton-final self-center"
             >
               <Table2 className="size-4" />
               {t.analyseLabel}

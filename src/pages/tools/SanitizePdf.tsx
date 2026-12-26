@@ -572,7 +572,7 @@ export default function SanitizePdf() {
               </div>
             </div>
 
-            <Button onClick={sanitize} className="self-center">
+            <Button onClick={sanitize} className="bouton-final self-center">
               {t.sanitizeButton}
             </Button>
           </>

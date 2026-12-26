@@ -1703,7 +1703,7 @@ export default function MergePdf() {
         )}
 
         {peutFusionner && (
-          <Button onClick={merge} className="self-center">
+          <Button onClick={merge} className="bouton-final self-center">
             {vue === 'pages' ? t.mergePagesButton(gardees.length) : t.mergeButton(items.length)}
           </Button>
         )}

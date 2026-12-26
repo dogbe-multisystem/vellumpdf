@@ -962,7 +962,7 @@ export default function EditMetadata() {
               </OptionRow>
             </div>
 
-            <Button onClick={save} className="self-center">
+            <Button onClick={save} className="bouton-final self-center">
               {t.saveButton}
             </Button>
           </>

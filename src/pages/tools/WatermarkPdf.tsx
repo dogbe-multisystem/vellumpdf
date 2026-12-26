@@ -1895,7 +1895,7 @@ export default function WatermarkPdf() {
           <Button
             onClick={apply}
             disabled={type === 'image' && !imageDataUrl}
-            className="self-center"
+            className="bouton-final self-center"
           >
             {t.applyButton}
           </Button>

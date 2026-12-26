@@ -1157,7 +1157,7 @@ export default function RemoveWatermarkPdf() {
         )}
 
         {candidats.length > 0 && (
-          <Button onClick={appliquer} disabled={selected.size === 0} className="self-center">
+          <Button onClick={appliquer} disabled={selected.size === 0} className="bouton-final self-center">
             <Eraser className="size-4" />
             {t.applyLabel}
           </Button>

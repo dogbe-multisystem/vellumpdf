@@ -1025,7 +1025,7 @@ export default function PosterPdf() {
         {file && !invalidOverlap && <PosterPreview plan={plan} t={t} />}
 
         {file && (
-          <Button onClick={build} disabled={invalidOverlap} className="self-center">
+          <Button onClick={build} disabled={invalidOverlap} className="bouton-final self-center">
             {t.buildButton}
           </Button>
         )}

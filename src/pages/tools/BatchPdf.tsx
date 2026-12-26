@@ -1733,7 +1733,7 @@ export default function BatchPdf() {
         )}
 
         {items.length > 0 && (
-          <Button onClick={process} disabled={passwordInvalid} className="self-center">
+          <Button onClick={process} disabled={passwordInvalid} className="bouton-final self-center">
             {t.processButton(items.length)}
           </Button>
         )}

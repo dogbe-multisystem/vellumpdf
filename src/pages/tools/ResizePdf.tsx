@@ -1013,7 +1013,7 @@ export default function ResizePdf() {
         )}
 
         {file && (
-          <Button onClick={resize} disabled={invalidScale || invalidCustom} className="self-center">
+          <Button onClick={resize} disabled={invalidScale || invalidCustom} className="bouton-final self-center">
             {t.resizeButton}
           </Button>
         )}

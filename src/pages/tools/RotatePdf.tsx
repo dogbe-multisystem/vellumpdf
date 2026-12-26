@@ -890,7 +890,7 @@ export default function RotatePdf() {
             <Button
               onClick={apply}
               disabled={targetIndices.length === 0}
-              className="self-center"
+              className="bouton-final self-center"
             >
               <RotateCw className="size-4" />
               {t.applyLabel}

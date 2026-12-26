@@ -115,12 +115,15 @@ export function ResultPanel({
   onDownload,
   onReset,
   extra,
+  suite,
 }: {
   filename: string
   size?: number
   onDownload: () => void
   onReset: () => void
   extra?: ReactNode
+  /** Proposition facultative : sous « Télécharger », pour ne pas passer avant lui. */
+  suite?: ReactNode
 }) {
   const t = useToolUiCopy()
   const slug = useContext(OutilCourant)
@@ -152,6 +155,7 @@ export function ResultPanel({
           {t.restart}
         </button>
       </div>
+      {suite}
       {slug && /\.pdf$/i.test(filename) && <ContinuerAvec slug={slug} onDownload={onDownload} />}
       {/* Le seul moment où demander un don ou un partage a du sens : le travail
           est fait et le fichier est prêt. Des liens, pas une fenêtre — et rien

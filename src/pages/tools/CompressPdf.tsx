@@ -1431,7 +1431,7 @@ export default function CompressPdf() {
         )}
 
         {file && (
-          <Button onClick={compress} className="self-center">
+          <Button onClick={compress} className="bouton-final self-center">
             {t.compressButton}
           </Button>
         )}

@@ -345,7 +345,7 @@ export default function OptimiserWeb() {
             <p className="text-sm leading-relaxed text-ink-700">
               {estLinearise(loaded.bytes) ? t.dejaLinearise : t.pasLinearise}
             </p>
-            <Button onClick={optimiser} className="self-center">
+            <Button onClick={optimiser} className="bouton-final self-center">
               {t.optimizeButton}
             </Button>
           </>

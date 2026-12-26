@@ -1003,6 +1003,8 @@ export default function EnhanceScanPdf() {
   const [apercu, setApercu] = useState<{ avant: string; apres: string; ratio: number } | null>(null)
   const [progress, setProgress] = useState({ current: 0, total: 0 })
   const [result, setResult] = useState<Uint8Array | null>(null)
+  /** Vrai entre le dépôt et l'apparition de l'aperçu : plusieurs secondes sur un téléphone lent. */
+  const [ouverture, setOuverture] = useState(false)
 
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const docRef = useRef<any>(null)
@@ -1070,6 +1072,8 @@ export default function EnhanceScanPdf() {
     imageCanvasRef.current = null
     previewSourceRef.current = null
     demandeRef.current++
+    setFileMeta(null)
+    setOuverture(true)
 
     try {
       if (file.type === 'application/pdf') {
@@ -1097,6 +1101,8 @@ export default function EnhanceScanPdf() {
       setFileMeta(null)
       setError(encryptedMessage(e))
       setState('idle')
+    } finally {
+      setOuverture(false)
     }
   }
 
@@ -1183,7 +1189,7 @@ export default function EnhanceScanPdf() {
           size={result.byteLength}
           onDownload={telecharger}
           onReset={reset}
-          extra={
+          suite={
             <div className="flex max-w-sm flex-col items-center gap-3">
               <p className="text-sm text-vellum-300">{t.ocrSuggestion}</p>
               <button
@@ -1214,7 +1220,14 @@ export default function EnhanceScanPdf() {
 
         {error && <ErrorNote message={error} />}
 
-        {!fileMeta && (
+        {ouverture && (
+          <PanneauRamene className="flex flex-col items-center gap-4 rounded-2xl bg-vellum-100 px-8 py-14 text-center">
+            <Loader2 className="size-8 animate-spin text-gold-500" />
+            <p className="text-sm font-medium text-ink-700">{t.busyProcessing}</p>
+          </PanneauRamene>
+        )}
+
+        {!fileMeta && !ouverture && (
           <figure className="flex flex-col gap-3">
             <Comparateur
               avant={`/exemples/lisible/${lang}-avant.webp`}
@@ -1234,7 +1247,7 @@ export default function EnhanceScanPdf() {
 
         {fileMeta && (
           <>
-            <div className="flex items-center gap-3 rounded-xl border border-ink-900/10 bg-vellum-100/60 px-4 py-3">
+            <PanneauRamene className="flex items-center gap-3 rounded-xl border border-ink-900/10 bg-vellum-100/60 px-4 py-3">
               {kind === 'pdf' ? (
                 <FileText className="size-4 shrink-0 text-gold-500" />
               ) : (
@@ -1252,7 +1265,7 @@ export default function EnhanceScanPdf() {
                   )}
                 </p>
               </div>
-            </div>
+            </PanneauRamene>
 
             {apercu && (
               <div className="flex flex-col gap-3">
@@ -1325,7 +1338,7 @@ export default function EnhanceScanPdf() {
 
             <p className="text-xs leading-relaxed text-ink-500">{t.outputNote}</p>
 
-            <Button onClick={apply} className="self-center">
+            <Button onClick={apply} className="bouton-final self-center">
               <Wand2 className="size-4" />
               {t.applyLabel}
             </Button>

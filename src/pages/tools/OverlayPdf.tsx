@@ -842,7 +842,7 @@ export default function OverlayPdf() {
         )}
 
         {base && layer && (
-          <Button onClick={apply} className="self-center">
+          <Button onClick={apply} className="bouton-final self-center">
             {t.applyButton}
           </Button>
         )}

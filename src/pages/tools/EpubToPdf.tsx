@@ -978,7 +978,7 @@ export default function EpubToPdf() {
         <p className="text-xs leading-relaxed text-ink-500">{t.disclaimer}</p>
         <AnnoncePolices besoins={besoinsPolices} lang={lang} />
 
-        <Button onClick={convertir} disabled={items.length === 0} className="self-center">
+        <Button onClick={convertir} disabled={items.length === 0} className="bouton-final self-center">
           {t.convert}
         </Button>
       </div>

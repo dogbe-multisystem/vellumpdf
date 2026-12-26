@@ -535,7 +535,7 @@ export default function ExtractPages() {
 
             <p className="text-center text-sm text-ink-500">{status}</p>
 
-            <Button onClick={extract} disabled={indices.length === 0} className="self-center">
+            <Button onClick={extract} disabled={indices.length === 0} className="bouton-final self-center">
               {t.extractButton}
             </Button>
           </>

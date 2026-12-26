@@ -657,7 +657,7 @@ function ToolBody() {
             <span>{mode === 'conforme' ? t.conformeNotice : t.fideleNotice}</span>
           </div>
 
-          <Button onClick={convert} className="self-center">
+          <Button onClick={convert} className="bouton-final self-center">
             {t.convertButton}
           </Button>
         </>

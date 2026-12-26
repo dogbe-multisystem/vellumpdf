@@ -997,7 +997,7 @@ export default function TocPdf() {
               />
             </div>
 
-            <Button onClick={enregistrer} disabled={!bytes} className="self-center">
+            <Button onClick={enregistrer} disabled={!bytes} className="bouton-final self-center">
               <Save className="size-4" />
               {t.saveLabel}
             </Button>

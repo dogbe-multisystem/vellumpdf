@@ -725,7 +725,7 @@ export default function SplitPdf() {
               {groups.length === 0 ? t.groupsHintEmpty : t.groupsHintCount(groups.length)}
             </p>
 
-            <Button onClick={split} disabled={groups.length === 0} className="self-center">
+            <Button onClick={split} disabled={groups.length === 0} className="bouton-final self-center">
               {t.splitButton}
             </Button>
           </>

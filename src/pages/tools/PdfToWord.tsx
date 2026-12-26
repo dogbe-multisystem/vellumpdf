@@ -663,7 +663,7 @@ export default function PdfToWord() {
             <Button
               onClick={convert}
               disabled={targetIndices.length === 0}
-              className="self-center"
+              className="bouton-final self-center"
             >
               <FileType className="size-4" />
               {t.convertLabel}

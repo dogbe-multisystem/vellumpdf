@@ -959,7 +959,7 @@ export default function GrayscalePdf() {
               </div>
             </div>
 
-            <Button onClick={apply} className="self-center">
+            <Button onClick={apply} className="bouton-final self-center">
               <Contrast className="size-4" />
               {t.applyLabel}
             </Button>

@@ -31,6 +31,24 @@ Four features do use the network, by design:
 The public site counts page views and which tool was used through Vercel
 Analytics. It never records file names or content.
 
+## Self-host it with Docker
+
+```bash
+git clone https://github.com/dogbe-multisystem/vellumpdf.git
+cd vellumpdf
+docker compose up -d --build   # http://localhost:8080
+```
+
+The image is built on your machine (a few minutes); nothing is published on a
+registry yet. The container is a plain nginx serving static files: it runs
+without root, needs no volume or database, and never receives a document.
+Visitor logs are off by default.
+
+Put it behind your usual HTTPS reverse proxy if other devices will use it:
+browsers only allow the camera and some cryptographic functions over HTTPS or on
+`localhost`. Signature timestamps and device-to-device transfer are not included
+in the container, because they rely on the two Vercel functions in `api/`.
+
 ## Run it locally
 
 Requires a recent Node.js (developed with Node 22 or later).
