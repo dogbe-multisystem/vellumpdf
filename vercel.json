@@ -1,0 +1,1195 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.vellumpdf.ch"
+        }
+      ],
+      "destination": "https://vellumpdf.ch/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.vellumpdf.ch"
+        }
+      ],
+      "destination": "https://vellumpdf.ch/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/de/mentions-legales",
+      "destination": "/de/impressum",
+      "permanent": true
+    },
+    {
+      "source": "/de/conditions",
+      "destination": "/de/agb",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils",
+      "destination": "/de/werkzeuge",
+      "permanent": true
+    },
+    {
+      "source": "/de/tarifs",
+      "destination": "/de/preise",
+      "permanent": true
+    },
+    {
+      "source": "/de/confidentialite",
+      "destination": "/de/datenschutz",
+      "permanent": true
+    },
+    {
+      "source": "/de/attestation",
+      "destination": "/de/bescheinigung",
+      "permanent": true
+    },
+    {
+      "source": "/de/metiers/avocats",
+      "destination": "/de/branchen/anwaelte",
+      "permanent": true
+    },
+    {
+      "source": "/de/metiers/fiduciaires",
+      "destination": "/de/branchen/treuhaender",
+      "permanent": true
+    },
+    {
+      "source": "/de/metiers/ressources-humaines",
+      "destination": "/de/branchen/personalwesen",
+      "permanent": true
+    },
+    {
+      "source": "/de/metiers/sante",
+      "destination": "/de/branchen/gesundheitswesen",
+      "permanent": true
+    },
+    {
+      "source": "/de/etude",
+      "destination": "/de/studie",
+      "permanent": true
+    },
+    {
+      "source": "/de/alternatives",
+      "destination": "/de/alternativen",
+      "permanent": true
+    },
+    {
+      "source": "/de/etudiants",
+      "destination": "/de/studierende",
+      "permanent": true
+    },
+    {
+      "source": "/de/ecoles",
+      "destination": "/de/schulen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/lire",
+      "destination": "/de/werkzeuge/pdf-lesen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/formulaire",
+      "destination": "/de/werkzeuge/pdf-formular-ausfuellen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/modifier-texte",
+      "destination": "/de/werkzeuge/pdf-text-bearbeiten",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/caviarder",
+      "destination": "/de/werkzeuge/pdf-schwaerzen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/ocr",
+      "destination": "/de/werkzeuge/pdf-ocr",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/deverrouiller",
+      "destination": "/de/werkzeuge/pdf-passwort-entfernen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/fusionner",
+      "destination": "/de/werkzeuge/pdf-zusammenfuegen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/pdf-a",
+      "destination": "/de/werkzeuge/pdf-a-konvertieren",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/compresser",
+      "destination": "/de/werkzeuge/pdf-komprimieren",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/diviser",
+      "destination": "/de/werkzeuge/pdf-teilen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/extraire-pages",
+      "destination": "/de/werkzeuge/seiten-extrahieren",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/supprimer-pages",
+      "destination": "/de/werkzeuge/seiten-loeschen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/organiser",
+      "destination": "/de/werkzeuge/seiten-sortieren",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/pivoter",
+      "destination": "/de/werkzeuge/pdf-drehen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/redimensionner",
+      "destination": "/de/werkzeuge/pdf-groesse-aendern",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/livret",
+      "destination": "/de/werkzeuge/broschuere-erstellen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/poster",
+      "destination": "/de/werkzeuge/poster-erstellen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/imprimerie",
+      "destination": "/de/werkzeuge/druckvorstufe",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/pdf-vers-images",
+      "destination": "/de/werkzeuge/pdf-in-bilder",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/extraire-images",
+      "destination": "/de/werkzeuge/bilder-extrahieren",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/images-vers-pdf",
+      "destination": "/de/werkzeuge/bilder-in-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/pdf-vers-texte",
+      "destination": "/de/werkzeuge/pdf-in-text",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/pdf-vers-markdown",
+      "destination": "/de/werkzeuge/pdf-in-markdown",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/editer",
+      "destination": "/de/werkzeuge/pdf-bearbeiten",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/filigrane",
+      "destination": "/de/werkzeuge/wasserzeichen-hinzufuegen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/superposer",
+      "destination": "/de/werkzeuge/pdf-ueberlagern",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/numeroter",
+      "destination": "/de/werkzeuge/seitenzahlen-hinzufuegen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/signer",
+      "destination": "/de/werkzeuge/pdf-unterschreiben",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/metadonnees",
+      "destination": "/de/werkzeuge/pdf-metadaten",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/proteger",
+      "destination": "/de/werkzeuge/pdf-schuetzen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/nettoyer",
+      "destination": "/de/werkzeuge/pdf-bereinigen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/comparer",
+      "destination": "/de/werkzeuge/pdf-vergleichen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/lot",
+      "destination": "/de/werkzeuge/pdf-stapelverarbeitung",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/rogner",
+      "destination": "/de/werkzeuge/pdf-zuschneiden",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/aplatir",
+      "destination": "/de/werkzeuge/pdf-verflachen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/reparer",
+      "destination": "/de/werkzeuge/pdf-reparieren",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/ameliorer-scan",
+      "destination": "/de/werkzeuge/scan-verbessern",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/pages-blanches",
+      "destination": "/de/werkzeuge/leere-seiten-entfernen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/pages-en-double",
+      "destination": "/de/werkzeuge/doppelte-seiten-entfernen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/redresser",
+      "destination": "/de/werkzeuge/scan-geraderichten",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/scanner",
+      "destination": "/de/werkzeuge/dokument-scannen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/pdf-vers-word",
+      "destination": "/de/werkzeuge/pdf-in-word",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/pdf-vers-excel",
+      "destination": "/de/werkzeuge/pdf-in-excel",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/office-vers-pdf",
+      "destination": "/de/werkzeuge/office-in-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/numerotation-bates",
+      "destination": "/de/werkzeuge/bates-nummerierung",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/diviser-par-taille",
+      "destination": "/de/werkzeuge/pdf-nach-groesse-teilen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/signets",
+      "destination": "/de/werkzeuge/pdf-lesezeichen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/table-des-matieres",
+      "destination": "/de/werkzeuge/inhaltsverzeichnis",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/pieces-jointes",
+      "destination": "/de/werkzeuge/pdf-anhaenge",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/inspecter",
+      "destination": "/de/werkzeuge/pdf-untersuchen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/inventaire",
+      "destination": "/de/werkzeuge/pdf-inventar",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/niveaux-de-gris",
+      "destination": "/de/werkzeuge/pdf-in-graustufen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/retirer-filigrane",
+      "destination": "/de/werkzeuge/wasserzeichen-entfernen",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/signer-certificat",
+      "destination": "/de/werkzeuge/pdf-mit-zertifikat-signieren",
+      "permanent": true
+    },
+    {
+      "source": "/de/outils/verifier-signature",
+      "destination": "/de/werkzeuge/pdf-signatur-pruefen",
+      "permanent": true
+    },
+    {
+      "source": "/it/mentions-legales",
+      "destination": "/it/note-legali",
+      "permanent": true
+    },
+    {
+      "source": "/it/conditions",
+      "destination": "/it/condizioni",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils",
+      "destination": "/it/strumenti",
+      "permanent": true
+    },
+    {
+      "source": "/it/tarifs",
+      "destination": "/it/prezzi",
+      "permanent": true
+    },
+    {
+      "source": "/it/confidentialite",
+      "destination": "/it/privacy",
+      "permanent": true
+    },
+    {
+      "source": "/it/attestation",
+      "destination": "/it/attestazione",
+      "permanent": true
+    },
+    {
+      "source": "/it/metiers/avocats",
+      "destination": "/it/settori/avvocati",
+      "permanent": true
+    },
+    {
+      "source": "/it/metiers/fiduciaires",
+      "destination": "/it/settori/fiduciarie",
+      "permanent": true
+    },
+    {
+      "source": "/it/metiers/ressources-humaines",
+      "destination": "/it/settori/risorse-umane",
+      "permanent": true
+    },
+    {
+      "source": "/it/metiers/sante",
+      "destination": "/it/settori/sanita",
+      "permanent": true
+    },
+    {
+      "source": "/it/etude",
+      "destination": "/it/studio",
+      "permanent": true
+    },
+    {
+      "source": "/it/alternatives",
+      "destination": "/it/alternative",
+      "permanent": true
+    },
+    {
+      "source": "/it/etudiants",
+      "destination": "/it/studenti",
+      "permanent": true
+    },
+    {
+      "source": "/it/ecoles",
+      "destination": "/it/scuole",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/lire",
+      "destination": "/it/strumenti/leggere-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/formulaire",
+      "destination": "/it/strumenti/compilare-modulo-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/modifier-texte",
+      "destination": "/it/strumenti/modificare-testo-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/caviarder",
+      "destination": "/it/strumenti/oscurare-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/ocr",
+      "destination": "/it/strumenti/ocr-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/deverrouiller",
+      "destination": "/it/strumenti/sbloccare-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/fusionner",
+      "destination": "/it/strumenti/unire-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/pdf-a",
+      "destination": "/it/strumenti/convertire-in-pdf-a",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/compresser",
+      "destination": "/it/strumenti/comprimere-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/diviser",
+      "destination": "/it/strumenti/dividere-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/extraire-pages",
+      "destination": "/it/strumenti/estrarre-pagine",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/supprimer-pages",
+      "destination": "/it/strumenti/eliminare-pagine",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/organiser",
+      "destination": "/it/strumenti/organizzare-pagine",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/pivoter",
+      "destination": "/it/strumenti/ruotare-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/redimensionner",
+      "destination": "/it/strumenti/ridimensionare-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/livret",
+      "destination": "/it/strumenti/creare-libretto",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/poster",
+      "destination": "/it/strumenti/creare-poster",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/imprimerie",
+      "destination": "/it/strumenti/prestampa",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/pdf-vers-images",
+      "destination": "/it/strumenti/pdf-in-immagini",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/extraire-images",
+      "destination": "/it/strumenti/estrarre-immagini",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/images-vers-pdf",
+      "destination": "/it/strumenti/immagini-in-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/pdf-vers-texte",
+      "destination": "/it/strumenti/pdf-in-testo",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/pdf-vers-markdown",
+      "destination": "/it/strumenti/pdf-in-markdown",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/editer",
+      "destination": "/it/strumenti/modificare-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/filigrane",
+      "destination": "/it/strumenti/aggiungere-filigrana",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/superposer",
+      "destination": "/it/strumenti/sovrapporre-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/numeroter",
+      "destination": "/it/strumenti/numerare-pagine",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/signer",
+      "destination": "/it/strumenti/firmare-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/metadonnees",
+      "destination": "/it/strumenti/metadati-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/proteger",
+      "destination": "/it/strumenti/proteggere-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/nettoyer",
+      "destination": "/it/strumenti/pulire-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/comparer",
+      "destination": "/it/strumenti/confrontare-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/lot",
+      "destination": "/it/strumenti/elaborazione-batch-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/rogner",
+      "destination": "/it/strumenti/ritagliare-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/aplatir",
+      "destination": "/it/strumenti/appiattire-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/reparer",
+      "destination": "/it/strumenti/riparare-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/ameliorer-scan",
+      "destination": "/it/strumenti/migliorare-scansione",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/pages-blanches",
+      "destination": "/it/strumenti/rimuovere-pagine-bianche",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/pages-en-double",
+      "destination": "/it/strumenti/rimuovere-pagine-duplicate",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/redresser",
+      "destination": "/it/strumenti/raddrizzare-scansione",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/scanner",
+      "destination": "/it/strumenti/scansionare-documento",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/pdf-vers-word",
+      "destination": "/it/strumenti/pdf-in-word",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/pdf-vers-excel",
+      "destination": "/it/strumenti/pdf-in-excel",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/office-vers-pdf",
+      "destination": "/it/strumenti/office-in-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/numerotation-bates",
+      "destination": "/it/strumenti/numerazione-bates",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/diviser-par-taille",
+      "destination": "/it/strumenti/dividere-pdf-per-dimensione",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/signets",
+      "destination": "/it/strumenti/segnalibri-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/table-des-matieres",
+      "destination": "/it/strumenti/indice-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/pieces-jointes",
+      "destination": "/it/strumenti/allegati-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/inspecter",
+      "destination": "/it/strumenti/ispezionare-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/inventaire",
+      "destination": "/it/strumenti/inventario-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/niveaux-de-gris",
+      "destination": "/it/strumenti/pdf-in-scala-di-grigi",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/retirer-filigrane",
+      "destination": "/it/strumenti/rimuovere-filigrana",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/signer-certificat",
+      "destination": "/it/strumenti/firmare-pdf-con-certificato",
+      "permanent": true
+    },
+    {
+      "source": "/it/outils/verifier-signature",
+      "destination": "/it/strumenti/verificare-firma-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/en/mentions-legales",
+      "destination": "/en/legal-notice",
+      "permanent": true
+    },
+    {
+      "source": "/en/conditions",
+      "destination": "/en/terms",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils",
+      "destination": "/en/tools",
+      "permanent": true
+    },
+    {
+      "source": "/en/tarifs",
+      "destination": "/en/pricing",
+      "permanent": true
+    },
+    {
+      "source": "/en/confidentialite",
+      "destination": "/en/privacy",
+      "permanent": true
+    },
+    {
+      "source": "/en/metiers/avocats",
+      "destination": "/en/industries/lawyers",
+      "permanent": true
+    },
+    {
+      "source": "/en/metiers/fiduciaires",
+      "destination": "/en/industries/accountants",
+      "permanent": true
+    },
+    {
+      "source": "/en/metiers/ressources-humaines",
+      "destination": "/en/industries/human-resources",
+      "permanent": true
+    },
+    {
+      "source": "/en/metiers/sante",
+      "destination": "/en/industries/healthcare",
+      "permanent": true
+    },
+    {
+      "source": "/en/etude",
+      "destination": "/en/study",
+      "permanent": true
+    },
+    {
+      "source": "/en/etudiants",
+      "destination": "/en/students",
+      "permanent": true
+    },
+    {
+      "source": "/en/ecoles",
+      "destination": "/en/schools",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/lire",
+      "destination": "/en/tools/read-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/formulaire",
+      "destination": "/en/tools/fill-pdf-form",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/modifier-texte",
+      "destination": "/en/tools/edit-pdf-text",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/caviarder",
+      "destination": "/en/tools/redact-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/ocr",
+      "destination": "/en/tools/pdf-ocr",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/deverrouiller",
+      "destination": "/en/tools/unlock-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/fusionner",
+      "destination": "/en/tools/merge-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/pdf-a",
+      "destination": "/en/tools/convert-to-pdfa",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/compresser",
+      "destination": "/en/tools/compress-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/diviser",
+      "destination": "/en/tools/split-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/extraire-pages",
+      "destination": "/en/tools/extract-pages",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/supprimer-pages",
+      "destination": "/en/tools/delete-pages",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/organiser",
+      "destination": "/en/tools/organize-pages",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/pivoter",
+      "destination": "/en/tools/rotate-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/redimensionner",
+      "destination": "/en/tools/resize-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/livret",
+      "destination": "/en/tools/make-booklet",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/poster",
+      "destination": "/en/tools/make-poster",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/imprimerie",
+      "destination": "/en/tools/print-ready",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/pdf-vers-images",
+      "destination": "/en/tools/pdf-to-images",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/extraire-images",
+      "destination": "/en/tools/extract-images",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/images-vers-pdf",
+      "destination": "/en/tools/images-to-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/pdf-vers-texte",
+      "destination": "/en/tools/pdf-to-text",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/pdf-vers-markdown",
+      "destination": "/en/tools/pdf-to-markdown",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/editer",
+      "destination": "/en/tools/edit-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/filigrane",
+      "destination": "/en/tools/add-watermark",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/superposer",
+      "destination": "/en/tools/overlay-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/numeroter",
+      "destination": "/en/tools/add-page-numbers",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/signer",
+      "destination": "/en/tools/sign-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/metadonnees",
+      "destination": "/en/tools/pdf-metadata",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/proteger",
+      "destination": "/en/tools/protect-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/nettoyer",
+      "destination": "/en/tools/clean-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/comparer",
+      "destination": "/en/tools/compare-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/lot",
+      "destination": "/en/tools/batch-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/rogner",
+      "destination": "/en/tools/crop-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/aplatir",
+      "destination": "/en/tools/flatten-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/reparer",
+      "destination": "/en/tools/repair-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/ameliorer-scan",
+      "destination": "/en/tools/enhance-scan",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/pages-blanches",
+      "destination": "/en/tools/remove-blank-pages",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/pages-en-double",
+      "destination": "/en/tools/remove-duplicate-pages",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/redresser",
+      "destination": "/en/tools/deskew-scan",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/scanner",
+      "destination": "/en/tools/scan-document",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/pdf-vers-word",
+      "destination": "/en/tools/pdf-to-word",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/pdf-vers-excel",
+      "destination": "/en/tools/pdf-to-excel",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/office-vers-pdf",
+      "destination": "/en/tools/office-to-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/numerotation-bates",
+      "destination": "/en/tools/bates-numbering",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/diviser-par-taille",
+      "destination": "/en/tools/split-pdf-by-size",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/signets",
+      "destination": "/en/tools/pdf-bookmarks",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/table-des-matieres",
+      "destination": "/en/tools/table-of-contents",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/pieces-jointes",
+      "destination": "/en/tools/pdf-attachments",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/inspecter",
+      "destination": "/en/tools/inspect-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/inventaire",
+      "destination": "/en/tools/pdf-inventory",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/niveaux-de-gris",
+      "destination": "/en/tools/grayscale-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/retirer-filigrane",
+      "destination": "/en/tools/remove-watermark",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/signer-certificat",
+      "destination": "/en/tools/sign-pdf-with-certificate",
+      "permanent": true
+    },
+    {
+      "source": "/en/outils/verifier-signature",
+      "destination": "/en/tools/verify-pdf-signature",
+      "permanent": true
+    },
+    {
+      "source": "/es/herramientas/movil-a-ordenador",
+      "destination": "/es/herramientas/telefono-a-computadora",
+      "permanent": true
+    },
+    {
+      "source": "/:chemin(.+),",
+      "destination": "/:chemin",
+      "permanent": true
+    },
+    {
+      "source": "/:chemin(.+)\\.",
+      "destination": "/:chemin",
+      "permanent": true
+    },
+    {
+      "source": "/:chemin(.+);",
+      "destination": "/:chemin",
+      "permanent": true
+    },
+    {
+      "source": "/:chemin(.+)\\:",
+      "destination": "/:chemin",
+      "permanent": true
+    },
+    {
+      "source": "/:chemin(.+)!",
+      "destination": "/:chemin",
+      "permanent": true
+    },
+    {
+      "source": "/:chemin(.+)\\)",
+      "destination": "/:chemin",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://huggingface.co https://*.huggingface.co https://*.hf.co https://raw.githubusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(self), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=(), interest-cohort=()"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/tesseract/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    },
+    {
+      "source": "/pdfjs/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    },
+    {
+      "source": "/qpdf/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    },
+    {
+      "source": "/harfbuzz/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    },
+    {
+      "source": "/og/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    },
+    {
+      "source": "/og.png",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    }
+  ]
+}

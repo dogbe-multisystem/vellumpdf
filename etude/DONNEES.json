@@ -1,0 +1,58 @@
+{
+  "titre": "Où passent vos PDF ? Ce que les outils en ligne font vraiment de vos fichiers",
+  "date_releve": "2026-08-29",
+  "lieu_mesure": "Suisse (Genève)",
+  "protocole": "Un même PDF de test synthétique (8 pages, 21 Ko une fois transmis, contenu explicitement fictif : « DOCUMENT DE TEST », client et montant fictifs) est déposé dans l'outil de compression de chaque service, dans un navigateur instrumenté qui journalise chaque requête réseau sortante (méthode, hôte, taille de la charge utile). L'hôte qui reçoit le fichier est ensuite résolu en adresse IP (DNS) et son hébergeur identifié (whois/RDAP). Aucune donnée réelle n'a été exposée. Méthode reproductible : le code du mouchard et le PDF de test sont conservés.",
+  "limite_methode": "Les services dont la sélection de fichier passe par une boîte système native (et non un champ HTML standard) n'ont pas pu être déclenchés par injection et sont marqués « non mesuré ». Cela ne présume rien de leur comportement.",
+  "services": [
+    {
+      "service": "iLovePDF",
+      "outil": "Compress PDF",
+      "resultat": "fichier transmis",
+      "moment": "dès le dépôt, avant même de cliquer sur « Compress »",
+      "endpoint": "api110.ilovepdf.com/v1/upload",
+      "ip": "57.129.84.252",
+      "hebergeur": "OVH GmbH",
+      "pays_serveur": "Allemagne",
+      "tiers": []
+    },
+    {
+      "service": "PDF2Go",
+      "outil": "Compress PDF",
+      "resultat": "fichier transmis",
+      "moment": "au dépôt du fichier",
+      "endpoint": "www12.pdf2go.com/v2/dl/.../upload-file",
+      "ip": "213.133.98.219",
+      "hebergeur": "Hetzner Online GmbH",
+      "pays_serveur": "Allemagne (Nuremberg)",
+      "tiers": ["Microsoft Clarity (k.clarity.ms) — outil d'enregistrement de session / analyse comportementale, requête émise pendant l'opération"]
+    },
+    {
+      "service": "PDF24 Tools",
+      "outil": "Compress PDF",
+      "resultat": "fichier transmis",
+      "moment": "au dépôt du fichier, malgré la mention « Secure » affichée en bandeau",
+      "endpoint": "filetools14.pdf24.org/client.php?action=upload",
+      "ip": "116.203.221.86",
+      "hebergeur": "Hetzner Online GmbH",
+      "pays_serveur": "Allemagne (Nuremberg)",
+      "tiers": []
+    },
+    {
+      "service": "Smallpdf",
+      "outil": "Compress PDF",
+      "resultat": "non mesuré",
+      "note": "Sélecteur de fichier natif non déclinable par la méthode d'injection. Leur propre page indique « browser-based » ; la mesure n'a pas pu confirmer ni infirmer un envoi. À reprendre par capture manuelle."
+    },
+    {
+      "service": "Vellum",
+      "outil": "Compress PDF",
+      "resultat": "AUCUNE requête réseau — traitement 100 % local",
+      "moment": "compression complète (« Your document is ready ») avec zéro requête sortante enregistrée",
+      "endpoint": "aucun",
+      "pays_serveur": "aucun (l'appareil de l'utilisateur)",
+      "tiers": []
+    }
+  ],
+  "conclusion": "Sur les trois services mesurables, le fichier quitte l'appareil dès le dépôt — avant tout traitement — vers des serveurs situés en Allemagne (OVH, Hetzner). L'un d'eux émet en plus une requête vers un outil d'analyse comportementale tiers pendant l'opération. Vellum, sur le même test, n'émet aucune requête : le fichier est traité sur place. La différence n'est pas une promesse de suppression après coup, c'est l'absence de transmission."
+}

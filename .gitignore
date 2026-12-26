@@ -1,0 +1,9 @@
+node_modules
+dist
+dist-ssr
+*.log
+*.local
+.env*
+.vercel
+.DS_Store
+*.pem

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="VellumPDF — des outils PDF gratuits, 100 % privés. Fusionnez, compressez, signez et convertissez vos PDF directement dans votre navigateur. Aucun fichier envoyé sur un serveur."
+    />
+    <title>VellumPDF — Outils PDF gratuits, 100 % privés</title>
+    <link rel="canonical" href="https://vellumpdf.ch/" />
+    <meta name="theme-color" content="#0d241a" />
+    <meta name="robots" content="index, follow" />
+    <meta name="application-name" content="VellumPDF" />
+    <meta name="apple-mobile-web-app-title" content="VellumPDF" />
+
+    <!-- Partage sur les réseaux et messageries -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="VellumPDF" />
+    <meta property="og:locale" content="fr_CH" />
+    <meta property="og:url" content="https://vellumpdf.ch/" />
+    <meta property="og:title" content="VellumPDF — Outils PDF gratuits, 100 % privés" />
+    <meta
+      property="og:description"
+      content="Des outils PDF gratuits et illimités qui travaillent dans votre navigateur. Vos documents ne quittent jamais votre appareil."
+    />
+    <!-- PNG et non SVG : Facebook, LinkedIn, WhatsApp et X ne rendent pas les images Open Graph en SVG -->
+    <meta property="og:image" content="https://vellumpdf.ch/og.png?v=44" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="VellumPDF — Vos PDF méritent des gants blancs. Outils gratuits et illimités, traitement 100 % local."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@vellumpdf" />
+    <meta name="twitter:title" content="VellumPDF — Outils PDF gratuits, 100 % privés" />
+    <meta
+      name="twitter:description"
+      content="Des outils PDF gratuits et illimités qui travaillent dans votre navigateur. Vos documents ne quittent jamais votre appareil."
+    />
+    <meta name="twitter:image" content="https://vellumpdf.ch/og.png?v=44" />
+
+    <!-- Polices auto-hébergées (Fraunces + Inter) — aucune requête tierce, voir public/fonts/LICENSE.txt -->
+    <link
+      rel="preload"
+      href="/fonts/inter-var-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <!-- Fraunces porte le h1 du hero : préchargée pour éviter un basculement tardif sur le texte le plus visible -->
+    <link
+      rel="preload"
+      href="/fonts/fraunces-var-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="font-family: system-ui, sans-serif; max-width: 36rem; margin: 3rem auto; padding: 0 1rem;">
+        VellumPDF a besoin de JavaScript : c’est lui qui traite vos PDF localement,
+        dans votre navigateur, sans jamais les envoyer sur un serveur.
+        Activez-le puis rechargez la page. —
+        VellumPDF requires JavaScript: it processes your PDFs locally in your
+        browser, without ever sending them to a server. Please enable it and reload.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

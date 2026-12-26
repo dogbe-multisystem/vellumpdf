@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0d241a"/>
+  <g fill="#c2a05c" opacity="0.10">
+    <circle cx="80" cy="80" r="2"/><circle cx="200" cy="80" r="2"/><circle cx="320" cy="80" r="2"/>
+    <circle cx="80" cy="200" r="2"/><circle cx="1120" cy="550" r="2"/><circle cx="1000" cy="550" r="2"/>
+  </g>
+
+  <!-- Marque -->
+  <g transform="translate(88, 84)">
+    <rect width="64" height="64" rx="14" fill="#f6f1e7"/>
+    <path d="M18 14h18l10 10v26H18z" fill="#0d241a"/>
+    <path d="M36 14l10 10H36z" fill="#c2a05c"/>
+    <path d="M22 32h20v3H22zm0 7h20v3H22zm0 7h13v3H22z" fill="#f6f1e7"/>
+    <text x="84" y="44" font-family="Georgia, serif" font-size="38" font-weight="600" fill="#f6f1e7">VellumPDF</text>
+  </g>
+
+  <!-- Accroche -->
+  <text x="88" y="300" font-family="Georgia, serif" font-size="72" font-weight="600" fill="#f6f1e7">Vos PDF méritent</text>
+  <text x="88" y="386" font-family="Georgia, serif" font-size="72" font-weight="600" fill="#d9bc82">des gants blancs.</text>
+
+  <text x="88" y="460" font-family="Helvetica, Arial, sans-serif" font-size="28" fill="#cfc0a0">
+    Des outils gratuits et illimités — traitement 100 % local
+  </text>
+
+  <!-- Bandeau confidentialité -->
+  <g transform="translate(88, 506)">
+    <rect width="560" height="56" rx="28" fill="#c2a05c" opacity="0.14"/>
+    <rect x="0.5" y="0.5" width="559" height="55" rx="27.5" fill="none" stroke="#d9bc82" stroke-opacity="0.42"/>
+    <text x="34" y="36" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#d9bc82">
+      Vos fichiers ne quittent jamais votre appareil
+    </text>
+  </g>
+
+  <text x="1112" y="566" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#5f7a6b">vellumpdf.ch</text>
+</svg>

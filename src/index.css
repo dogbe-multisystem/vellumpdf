@@ -1,0 +1,339 @@
+@import 'tailwindcss';
+
+/* Polices auto-hébergées (Fraunces + Inter, fontes variables) — voir public/fonts/LICENSE.txt */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/fraunces-var-latin.woff2') format('woff2-variations');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/fraunces-var-latin-ext.woff2') format('woff2-variations');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329,
+    U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* Sous-ensemble vietnamien (voyelles à tons U+1EA0-1EF9), servi seulement si la page en contient. */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/fraunces-var-vietnamese.woff2') format('woff2-variations');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309,
+    U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/inter-var-latin.woff2') format('woff2-variations');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/inter-var-latin-ext.woff2') format('woff2-variations');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329,
+    U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* Sous-ensemble vietnamien (voyelles à tons U+1EA0-1EF9), servi seulement si la page en contient. */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/inter-var-vietnamese.woff2') format('woff2-variations');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309,
+    U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+/* Cyrillique (russe, ukrainien) : sous-ensembles Google Fonts d'Inter. Fraunces
+   n'a pas de cyrillique : les titres cyrilliques passent en police système. */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/inter-var-cyrillic.woff2') format('woff2-variations');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/inter-var-cyrillic-ext.woff2') format('woff2-variations');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+
+@theme {
+  /* Vellum design tokens — vert forêt, vélin, or */
+  --color-ink-950: #071510;
+  --color-ink-900: #0d241a;
+  --color-ink-800: #1c3526;
+  --color-ink-700: #2c4936;
+  --color-ink-600: #40604d;
+  /* 5.2:1 sur vélin, 5.5:1 sur blanc — l'ancien #5f7a6b plafonnait à 4.42:1 et
+     passait sous le seuil WCAG AA du texte courant. */
+  --color-ink-500: #576e60;
+
+  --color-vellum-50: #fbf8f1;
+  --color-vellum-100: #f6f1e7;
+  --color-vellum-200: #efe7d6;
+  --color-vellum-300: #e3d7bf;
+  --color-vellum-400: #cfc0a0;
+
+  --color-gold-300: #d9bc82;
+  --color-gold-400: #c2a05c;
+  --color-gold-500: #b08d4f;
+  --color-gold-600: #96753d;
+  /* Or lisible : 5.8:1 sur vélin, 5.4:1 sur le fond teinté du badge
+     (gold-400/10 sur blanc) — l'ancien #8a6b33 y plafonnait à 4.33:1, sous
+     le seuil AA. Réservé au TEXTE en or (surtitres, liens, badge) ; les 500
+     et 600 restent pour les icônes et les bordures. */
+  --color-gold-700: #7a5d2a;
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+
+  --shadow-card: 0 1px 2px rgb(20 17 11 / 0.05), 0 8px 24px -8px rgb(20 17 11 / 0.12);
+  --shadow-card-hover: 0 2px 4px rgb(20 17 11 / 0.06), 0 16px 40px -12px rgb(20 17 11 / 0.22);
+}
+
+/* Arabe, devanagari (hindi), thaï : sous-ensembles woff2 tirés des TTF que le
+   site sert déjà pour les PDF (public/fonts/noto/). Chargés seulement si la
+   page contient ces lettres (unicode-range) ; Fraunces et Inter n'ont aucune
+   de ces écritures. */
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/plex-arabic-regular.woff2') format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-089F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF;
+}
+@font-face {
+  font-family: 'IBM Plex Sans Arabic';
+  font-style: normal;
+  font-weight: 500 900;
+  font-display: swap;
+  src: url('/fonts/plex-arabic-bold.woff2') format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-089F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF;
+}
+@font-face {
+  font-family: 'Noto Sans Devanagari';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/noto-devanagari-regular.woff2') format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FF;
+}
+@font-face {
+  font-family: 'Noto Sans Devanagari';
+  font-style: normal;
+  font-weight: 500 900;
+  font-display: swap;
+  src: url('/fonts/noto-devanagari-bold.woff2') format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FF;
+}
+@font-face {
+  font-family: 'Noto Sans Thai';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/noto-thai-regular.woff2') format('woff2');
+  unicode-range: U+0E01-0E5B, U+25CC;
+}
+@font-face {
+  font-family: 'Noto Sans Thai';
+  font-style: normal;
+  font-weight: 500 900;
+  font-display: swap;
+  src: url('/fonts/noto-thai-bold.woff2') format('woff2');
+  unicode-range: U+0E01-0E5B, U+25CC;
+}
+
+/* Japonais, coréen, chinois : ni Fraunces ni Inter n'ont ces écritures. Chaque
+   langue reçoit la police système de sa région, avant le générique, car un
+   même sinogramme se dessine différemment en japonais et en chinois. */
+:root[lang='ja'] {
+  --font-display: 'Fraunces', Georgia, 'Hiragino Sans', 'Yu Gothic', 'Noto Sans CJK JP', serif;
+  --font-sans: 'Inter', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans CJK JP', system-ui, sans-serif;
+}
+:root[lang='ko'] {
+  --font-display: 'Fraunces', Georgia, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans CJK KR', serif;
+  --font-sans: 'Inter', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans CJK KR', system-ui, sans-serif;
+}
+:root[lang='zh-Hans'] {
+  --font-display: 'Fraunces', Georgia, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', serif;
+  --font-sans: 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif;
+}
+
+:root[lang='ar'] {
+  --font-display: 'Fraunces', Georgia, 'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', serif;
+  --font-sans: 'Inter', 'IBM Plex Sans Arabic', 'Geeza Pro', 'Segoe UI', system-ui, sans-serif;
+}
+:root[lang='hi'] {
+  --font-display: 'Fraunces', Georgia, 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Nirmala UI', serif;
+  --font-sans: 'Inter', 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Nirmala UI', system-ui, sans-serif;
+}
+:root[lang='th'] {
+  --font-display: 'Fraunces', Georgia, 'Noto Sans Thai', 'Thonburi', 'Leelawadee UI', serif;
+  --font-sans: 'Inter', 'Noto Sans Thai', 'Thonburi', 'Leelawadee UI', system-ui, sans-serif;
+}
+
+/* Interface de droite à gauche (arabe, `dir="rtl"` posé par le prérendu et
+   par Seo.tsx). Les utilitaires Tailwind d'espacement (gap, space-x, divide-x)
+   sont déjà logiques ; on retourne seulement les quelques classes physiques
+   employées : alignement, positions absolues, retraits des champs à icône,
+   et les flèches et chevrons de lucide. Règles hors @layer : elles l'emportent
+   sur les utilitaires sans !important. */
+[dir='rtl'] .text-left { text-align: right; }
+[dir='rtl'] .text-right { text-align: left; }
+[dir='rtl'] .left-0 { left: auto; right: 0; }
+[dir='rtl'] .right-0 { right: auto; left: 0; }
+[dir='rtl'] .left-4 { left: auto; right: 1rem; }
+[dir='rtl'] .left-6 { left: auto; right: 1.5rem; }
+[dir='rtl'] .right-2 { right: auto; left: 0.5rem; }
+[dir='rtl'] .right-6 { right: auto; left: 1.5rem; }
+[dir='rtl'] .pl-5 { padding-left: 0; padding-right: 1.25rem; }
+[dir='rtl'] .pl-11 { padding-left: 1rem; padding-right: 2.75rem; }
+[dir='rtl'] .mr-1 { margin-right: 0; margin-left: 0.25rem; }
+[dir='rtl'] :is(.lucide-chevron-right, .lucide-chevron-left, .lucide-arrow-right, .lucide-arrow-left, .lucide-arrow-up-right, .lucide-corner-down-right) { transform: scaleX(-1); }
+/* Décor du héros (Home.tsx) : feuillets, image de repli et voile en miroir. */
+[dir='rtl'] .hero-decor { transform: scaleX(-1); }
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Vestibule sensible, troubles de l'attention : on coupe les animations quand
+   le système le demande (WCAG 2.3.3). */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  @apply bg-vellum-50 text-ink-800 font-sans antialiased;
+}
+
+::selection {
+  background: var(--color-gold-300);
+  color: var(--color-ink-900);
+}
+
+/* Fine texture de papier sur les fonds sombres */
+.ink-texture {
+  background-image: radial-gradient(rgb(246 241 231 / 0.04) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Couche de texte de la visionneuse (pages/tools/ViewPdf.tsx) : extrait des
+   règles `.textLayer` de pdfjs-dist/web/pdf_viewer.css, sans le reste de la
+   feuille (6000 lignes). Les `span` sont transparents et posés sur chaque mot
+   du canevas : la sélection, le copier-coller et la recherche du navigateur
+   portent sur le vrai texte du document. */
+.textLayer {
+  --user-unit: 1;
+  --total-scale-factor: calc(var(--scale-factor) * var(--user-unit));
+  --scale-round-x: 1px;
+  --scale-round-y: 1px;
+  --min-font-size: 1;
+  --text-scale-factor: calc(var(--total-scale-factor) * var(--min-font-size));
+  --min-font-size-inv: calc(1 / var(--min-font-size));
+  color-scheme: only light;
+  position: absolute;
+  text-align: initial;
+  inset: 0;
+  overflow: clip;
+  opacity: 1;
+  line-height: 1;
+  letter-spacing: normal;
+  word-spacing: normal;
+  text-size-adjust: none;
+  forced-color-adjust: none;
+  transform-origin: 0 0;
+  caret-color: CanvasText;
+  z-index: 0;
+}
+.textLayer :is(span, br) {
+  color: transparent;
+  position: absolute;
+  white-space: pre;
+  cursor: text;
+  transform-origin: 0% 0%;
+  user-select: text;
+}
+.textLayer > :not(.markedContent),
+.textLayer .markedContent span:not(.markedContent) {
+  z-index: 1;
+  --font-height: 0;
+  font-size: calc(var(--text-scale-factor) * var(--font-height));
+  --scale-x: 1;
+  --rotate: 0deg;
+  transform: rotate(var(--rotate)) scaleX(var(--scale-x)) scale(var(--min-font-size-inv));
+}
+.textLayer .markedContent {
+  display: contents;
+}
+.textLayer span[role='img'] {
+  user-select: none;
+  cursor: default;
+}
+.textLayer ::selection {
+  background: rgba(0 0 255 / 0.25);
+  background: color-mix(in srgb, AccentColor, transparent 50%);
+  color: transparent;
+}
+/* Signature Visiblement : à placer dans la dernière ligne du pied de page.
+   Hérite de la couleur du pied ; marche sur fond clair comme sur fond sombre. */
+/* « a.sig-visiblement » : plus fort qu'un « footer a { display:block } » courant. */
+a.sig-visiblement {
+  display: inline-flex;
+  margin: 0;
+  align-items: center;
+  gap: 8px;
+  color: inherit;
+  text-decoration: none;
+  font-size: 0.86em;
+  opacity: 0.82;
+  transition: opacity 0.2s ease;
+}
+.sig-visiblement:hover,
+.sig-visiblement:focus-visible { opacity: 1; }
+.sig-visiblement:hover span,
+.sig-visiblement:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
+.sig-visiblement strong { font-weight: 600; }
+.sig-visiblement-marque {
+  flex: none;
+  border-radius: 5px;
+  box-shadow: 0 0 0 1px rgba(127, 127, 127, 0.35);
+}
