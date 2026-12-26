@@ -107,7 +107,7 @@ const COPY: Record<Lang, Copy> = {
     ip: {
       eyebrow: '03 — Propriété intellectuelle',
       title: 'Propriété intellectuelle',
-      body: 'Le code source, le nom « VellumPDF » et l’identité visuelle de ce site sont la propriété de l’éditeur mentionné ci-dessus. Toute reproduction ou réutilisation sans autorisation est interdite.',
+      body: 'L’éditeur publie le code source de VellumPDF sous la licence GNU AGPL, version 3, qui régit l’utilisation, la modification et la redistribution de ce code. Il en conserve les droits d’auteur et peut aussi l’accorder sous une licence commerciale. Le nom « VellumPDF » et l’identité visuelle du site restent sa propriété et ne sont pas couverts par la licence AGPL.',
       librariesNote:
         'Certains outils s’appuient sur des bibliothèques open source — pdf-lib, pdf.js, qpdf et Tesseract — qui restent chacune régies par leur propre licence.',
       userDocsNote:
@@ -138,7 +138,7 @@ const COPY: Record<Lang, Copy> = {
       title: 'Droit applicable',
       body: 'Le présent site et son utilisation sont soumis au droit suisse. Le for est à Genève, sous réserve des fors impératifs prévus par le droit suisse.',
     },
-    versionNote: 'Version du 10 août 2026.',
+    versionNote: 'Version du 26 décembre 2026.',
   },
   de: {
     badge: 'Impressum',
@@ -170,7 +170,7 @@ const COPY: Record<Lang, Copy> = {
     ip: {
       eyebrow: '03 — Geistiges Eigentum',
       title: 'Geistiges Eigentum',
-      body: 'Der Quellcode, der Name «VellumPDF» und die visuelle Identität dieser Website sind Eigentum des oben genannten Anbieters. Jede Vervielfältigung oder Weiterverwendung ohne Genehmigung ist untersagt.',
+      body: 'Der Anbieter veröffentlicht den Quellcode von VellumPDF unter der Lizenz GNU AGPL, Version 3, welche die Nutzung, Änderung und Weitergabe dieses Codes regelt. Er behält die Urheberrechte daran und kann den Code auch unter einer kommerziellen Lizenz anbieten. Der Name «VellumPDF» und die visuelle Identität der Website bleiben sein Eigentum und sind von der AGPL nicht erfasst.',
       librariesNote:
         'Einzelne Werkzeuge greifen auf Open-Source-Bibliotheken zurück — pdf-lib, pdf.js, qpdf und Tesseract —, die jeweils ihrer eigenen Lizenz unterstehen.',
       userDocsNote:
@@ -201,7 +201,7 @@ const COPY: Record<Lang, Copy> = {
       title: 'Anwendbares Recht',
       body: 'Diese Website und ihre Nutzung unterstehen Schweizer Recht. Gerichtsstand ist Genf; zwingende Gerichtsstände des Schweizer Rechts bleiben vorbehalten.',
     },
-    versionNote: 'Fassung vom 10. August 2026.',
+    versionNote: 'Fassung vom 26. Dezember 2026.',
   },
   it: {
     badge: 'Note legali',
@@ -233,7 +233,7 @@ const COPY: Record<Lang, Copy> = {
     ip: {
       eyebrow: '03 — Proprietà intellettuale',
       title: 'Proprietà intellettuale',
-      body: 'Il codice sorgente, il nome «VellumPDF» e l’identità visiva di questo sito sono di proprietà dell’editore sopra indicato. È vietata qualsiasi riproduzione o riutilizzo non autorizzato.',
+      body: 'L’editore pubblica il codice sorgente di VellumPDF con licenza GNU AGPL, versione 3, che disciplina l’utilizzo, la modifica e la ridistribuzione di tale codice. Ne conserva i diritti d’autore e può concederlo anche con una licenza commerciale. Il nome «VellumPDF» e l’identità visiva del sito restano di sua proprietà e non sono coperti dalla licenza AGPL.',
       librariesNote:
         'Alcuni strumenti si basano su librerie open source — pdf-lib, pdf.js, qpdf e Tesseract — ciascuna soggetta alla propria licenza.',
       userDocsNote:
@@ -264,7 +264,7 @@ const COPY: Record<Lang, Copy> = {
       title: 'Diritto applicabile',
       body: 'Il presente sito e il suo utilizzo sono soggetti al diritto svizzero. Il foro è a Ginevra, fatti salvi i fori imperativi previsti dal diritto svizzero.',
     },
-    versionNote: 'Versione del 10 agosto 2026.',
+    versionNote: 'Versione del 26 dicembre 2026.',
   },
   en: {
     badge: 'Legal Notice',
@@ -296,7 +296,7 @@ const COPY: Record<Lang, Copy> = {
     ip: {
       eyebrow: '03 — Intellectual property',
       title: 'Intellectual property',
-      body: 'The source code, the name “VellumPDF,” and the visual identity of this site are the property of the publisher named above. Any reproduction or reuse without authorization is prohibited.',
+      body: 'The publisher releases the VellumPDF source code under the GNU AGPL, version 3, which governs the use, modification, and redistribution of that code. The publisher keeps the copyright and may also offer the code under a commercial license. The name “VellumPDF” and the visual identity of the site remain the publisher’s property and are not covered by the AGPL.',
       librariesNote:
         'Certain tools rely on open-source libraries — pdf-lib, pdf.js, qpdf, and Tesseract — each governed by its own license.',
       userDocsNote:
@@ -327,7 +327,7 @@ const COPY: Record<Lang, Copy> = {
       title: 'Applicable law',
       body: 'This site and its use are governed by Swiss law. The place of jurisdiction is Geneva, subject to any mandatory forums provided for by Swiss law.',
     },
-    versionNote: 'Version dated August 10, 2026.',
+    versionNote: 'Version dated December 26, 2026.',
   },
   es: {
     badge: 'Aviso legal',
@@ -359,7 +359,7 @@ const COPY: Record<Lang, Copy> = {
     ip: {
       eyebrow: '03 — Propiedad intelectual',
       title: 'Propiedad intelectual',
-      body: 'El código fuente, el nombre «VellumPDF» y la identidad visual de este sitio son propiedad del editor mencionado arriba. Queda prohibida cualquier reproducción o reutilización sin autorización.',
+      body: 'El editor publica el código fuente de VellumPDF bajo la licencia GNU AGPL, versión 3, que rige el uso, la modificación y la redistribución de ese código. Conserva los derechos de autor y también puede ofrecerlo bajo una licencia comercial. El nombre «VellumPDF» y la identidad visual del sitio siguen siendo de su propiedad y no están cubiertos por la licencia AGPL.',
       librariesNote:
         'Algunas herramientas se apoyan en bibliotecas de código abierto — pdf-lib, pdf.js, qpdf y Tesseract — cada una regida por su propia licencia.',
       userDocsNote:
@@ -390,7 +390,7 @@ const COPY: Record<Lang, Copy> = {
       title: 'Derecho aplicable',
       body: 'El presente sitio y su uso están sujetos al derecho suizo. El fuero es Ginebra, sin perjuicio de los fueros imperativos previstos por el derecho suizo.',
     },
-    versionNote: 'Versión del 10 de agosto de 2026.',
+    versionNote: 'Versión del 26 de diciembre de 2026.',
   },
   pt: {
     badge: 'Aviso legal',
@@ -422,7 +422,7 @@ const COPY: Record<Lang, Copy> = {
     ip: {
       eyebrow: '03 — Propriedade intelectual',
       title: 'Propriedade intelectual',
-      body: 'O código-fonte, o nome «VellumPDF» e a identidade visual deste site são propriedade do editor mencionado acima. Qualquer reprodução ou reutilização sem autorização é proibida.',
+      body: 'O editor publica o código-fonte do VellumPDF sob a licença GNU AGPL, versão 3, que rege o uso, a modificação e a redistribuição desse código. Ele conserva os direitos autorais e também pode oferecê-lo sob uma licença comercial. O nome «VellumPDF» e a identidade visual do site continuam sendo de sua propriedade e não são cobertos pela licença AGPL.',
       librariesNote:
         'Algumas ferramentas se apoiam em bibliotecas de código aberto — pdf-lib, pdf.js, qpdf e Tesseract — cada uma regida pela própria licença.',
       userDocsNote:
@@ -453,7 +453,7 @@ const COPY: Record<Lang, Copy> = {
       title: 'Direito aplicável',
       body: 'O presente site e o seu uso estão sujeitos ao direito suíço. O foro é Genebra, ressalvados os foros imperativos previstos pelo direito suíço.',
     },
-    versionNote: 'Versão de 10 de agosto de 2026.',
+    versionNote: 'Versão de 26 de diciembre de 2026.',
   },
   hi: {
     badge: 'क़ानूनी सूचना',
@@ -485,7 +485,7 @@ const COPY: Record<Lang, Copy> = {
     ip: {
       eyebrow: '03 — बौद्धिक संपदा',
       title: 'बौद्धिक संपदा',
-      body: 'इस साइट का सोर्स कोड, “VellumPDF” नाम और दृश्य पहचान ऊपर बताए गए प्रकाशक की संपत्ति हैं। अनुमति के बिना किसी भी तरह का पुनरुत्पादन या पुन: उपयोग निषिद्ध है।',
+      body: 'प्रकाशक VellumPDF का सोर्स कोड GNU AGPL लाइसेंस, संस्करण 3 के तहत प्रकाशित करता है, जो इस कोड के उपयोग, संशोधन और पुनर्वितरण को नियंत्रित करता है। कॉपीराइट प्रकाशक के पास रहता है और वह इस कोड को व्यावसायिक लाइसेंस के तहत भी दे सकता है। “VellumPDF” नाम और साइट की दृश्य पहचान प्रकाशक की संपत्ति बनी रहती है और AGPL लाइसेंस के दायरे में नहीं आती।',
       librariesNote:
         'कुछ टूल ओपन सोर्स लाइब्रेरी पर आधारित हैं — pdf-lib, pdf.js, qpdf और Tesseract — जिनमें से हर एक अपने-अपने लाइसेंस के अधीन रहती है।',
       userDocsNote:
@@ -516,7 +516,7 @@ const COPY: Record<Lang, Copy> = {
       title: 'लागू क़ानून',
       body: 'यह साइट और उसका उपयोग स्विस क़ानून के अधीन हैं। स्विस क़ानून में निर्धारित अनिवार्य क्षेत्राधिकार को छोड़कर, क्षेत्राधिकार जिनेवा में है।',
     },
-    versionNote: '10 अगस्त 2026 का संस्करण।',
+    versionNote: '26 दिसंबर 2026 का संस्करण।',
   },
   ar: {
     badge: 'الإشعارات القانونية',
@@ -548,7 +548,7 @@ const COPY: Record<Lang, Copy> = {
     ip: {
       eyebrow: '03 — الملكية الفكرية',
       title: 'الملكية الفكرية',
-      body: 'الشيفرة المصدرية والاسم «VellumPDF» والهوية البصرية لهذا الموقع ملك للناشر المذكور أعلاه. ويُحظر أي نسخ أو إعادة استخدام دون إذن.',
+      body: 'ينشر الناشر الشيفرة المصدرية لـ VellumPDF بموجب رخصة GNU AGPL، الإصدار 3، التي تنظّم استخدام هذه الشيفرة وتعديلها وإعادة توزيعها. ويحتفظ الناشر بحقوق المؤلف، ويمكنه أيضًا منحها بموجب رخصة تجارية. ويبقى الاسم «VellumPDF» والهوية البصرية للموقع ملكًا له ولا تشملهما رخصة AGPL.',
       librariesNote:
         'تعتمد بعض الأدوات على مكتبات مفتوحة المصدر — pdf-lib وpdf.js وqpdf وTesseract — وتبقى كل منها خاضعة لرخصتها الخاصة.',
       userDocsNote:
@@ -579,7 +579,7 @@ const COPY: Record<Lang, Copy> = {
       title: 'القانون الواجب التطبيق',
       body: 'يخضع هذا الموقع واستخدامه للقانون السويسري. والاختصاص القضائي في جنيف، مع مراعاة جهات الاختصاص الإلزامية المنصوص عليها في القانون السويسري.',
     },
-    versionNote: 'نسخة 10 أغسطس 2026.',
+    versionNote: 'نسخة 26 ديسمبر 2026.',
   },
   th: {
     badge: 'ข้อมูลทางกฎหมาย',
@@ -611,7 +611,7 @@ const COPY: Record<Lang, Copy> = {
     ip: {
       eyebrow: '03 — ทรัพย์สินทางปัญญา',
       title: 'ทรัพย์สินทางปัญญา',
-      body: 'ซอร์สโค้ด ชื่อ “VellumPDF” และอัตลักษณ์ภาพของเว็บไซต์นี้เป็นทรัพย์สินของผู้จัดทำที่ระบุไว้ข้างต้น ห้ามทำซ้ำหรือนำกลับมาใช้โดยไม่ได้รับอนุญาต',
+      body: 'ผู้จัดทำเผยแพร่ซอร์สโค้ดของ VellumPDF ภายใต้ใบอนุญาต GNU AGPL เวอร์ชัน 3 ซึ่งกำกับการใช้ การแก้ไข และการเผยแพร่ต่อของโค้ดนี้ ผู้จัดทำยังคงถือลิขสิทธิ์และอาจให้ใช้โค้ดภายใต้ใบอนุญาตเชิงพาณิชย์ได้ด้วย ชื่อ “VellumPDF” และอัตลักษณ์ภาพของเว็บไซต์ยังคงเป็นทรัพย์สินของผู้จัดทำและไม่อยู่ภายใต้ใบอนุญาต AGPL',
       librariesNote:
         'เครื่องมือบางอย่างอาศัยไลบรารีโอเพนซอร์ส ได้แก่ pdf-lib, pdf.js, qpdf และ Tesseract ซึ่งแต่ละไลบรารียังอยู่ภายใต้ใบอนุญาตของตนเอง',
       userDocsNote:
@@ -642,7 +642,7 @@ const COPY: Record<Lang, Copy> = {
       title: 'กฎหมายที่ใช้บังคับ',
       body: 'เว็บไซต์นี้และการใช้งานอยู่ภายใต้กฎหมายสวิส ศาลที่มีเขตอำนาจอยู่ที่เจนีวา โดยไม่กระทบต่อเขตอำนาจศาลบังคับที่กฎหมายสวิสกำหนด',
     },
-    versionNote: 'เวอร์ชันวันที่ 10 สิงหาคม 2026',
+    versionNote: 'เวอร์ชันวันที่ 26 ธันวาคม 2026',
   },
   ja: {
     badge: '法的表示',
@@ -674,7 +674,7 @@ const COPY: Record<Lang, Copy> = {
     ip: {
       eyebrow: '03 — 知的財産',
       title: '知的財産',
-      body: 'このサイトのソースコード、「VellumPDF」という名称、ビジュアルアイデンティティは、上記の発行者の所有に属します。許可のない複製や再利用は、禁止されています。',
+      body: '発行者は、VellumPDFのソースコードをGNU AGPLバージョン3のもとで公開しており、このコードの使用、改変、再配布には同ライセンスが適用されます。著作権は発行者が保持し、商用ライセンスで提供することもあります。「VellumPDF」という名称とサイトのビジュアルアイデンティティは発行者の所有に属し、AGPLの対象ではありません。',
       librariesNote:
         'いくつかのツールは、オープンソースのライブラリ（pdf-lib、pdf.js、qpdf、Tesseract）を利用しており、それぞれがそれぞれのライセンスに従っています。',
       userDocsNote:
@@ -705,7 +705,7 @@ const COPY: Record<Lang, Copy> = {
       title: '準拠法',
       body: '本サイトとその利用は、スイス法に準拠します。裁判管轄は、ジュネーブですが、スイス法が定める強行的な管轄がある場合は、それに従います。',
     },
-    versionNote: '2026年8月10日版。',
+    versionNote: '2026年12月26日版。',
   },
   uk: {
     badge: 'Правова інформація',
@@ -737,7 +737,7 @@ const COPY: Record<Lang, Copy> = {
     ip: {
       eyebrow: '03 — Інтелектуальна власність',
       title: 'Інтелектуальна власність',
-      body: 'Вихідний код, назва «VellumPDF» і візуальна ідентичність цього сайту є власністю зазначеного вище видавця. Будь-яке відтворення чи повторне використання без дозволу заборонено.',
+      body: 'Видавець публікує вихідний код VellumPDF за ліцензією GNU AGPL версії 3, яка регулює використання, зміну та поширення цього коду. Він зберігає авторські права й може також надавати код за комерційною ліцензією. Назва «VellumPDF» і візуальна ідентичність сайту залишаються його власністю, і ліцензія AGPL на них не поширюється.',
       librariesNote:
         'Деякі інструменти спираються на бібліотеки з відкритим кодом: pdf-lib, pdf.js, qpdf і Tesseract. Кожна з них підпорядковується власній ліцензії.',
       userDocsNote:
@@ -768,7 +768,7 @@ const COPY: Record<Lang, Copy> = {
       title: 'Застосовне право',
       body: 'Цей сайт і його використання підпадають під швейцарське право. Місцем юрисдикції є Женева, без шкоди для імперативних підсудностей, передбачених швейцарським правом.',
     },
-    versionNote: 'Редакція від 10 серпня 2026 року.',
+    versionNote: 'Редакція від 26 грудня 2026 року.',
   },
   ko: {
     badge: '법적 고지',
@@ -800,7 +800,7 @@ const COPY: Record<Lang, Copy> = {
     ip: {
       eyebrow: '03 — 지적 재산권',
       title: '지적 재산권',
-      body: '이 사이트의 소스 코드, 「VellumPDF」라는 이름, 시각적 정체성은 위에 명시된 발행인의 재산입니다. 허가 없는 복제나 재사용은 금지됩니다.',
+      body: '발행인은 VellumPDF의 소스 코드를 GNU AGPL 버전 3 라이선스로 공개하며, 이 코드의 사용, 수정, 재배포에는 해당 라이선스가 적용됩니다. 저작권은 발행인이 보유하며, 상용 라이선스로도 제공할 수 있습니다. 「VellumPDF」라는 이름과 사이트의 시각적 정체성은 발행인의 재산이며 AGPL 라이선스의 적용을 받지 않습니다.',
       librariesNote:
         '일부 도구는 pdf-lib, pdf.js, qpdf, Tesseract 등 오픈 소스 라이브러리를 기반으로 하며, 각 라이브러리는 자체 라이선스를 따릅니다.',
       userDocsNote:
@@ -831,7 +831,7 @@ const COPY: Record<Lang, Copy> = {
       title: '준거법',
       body: '이 사이트와 그 이용은 스위스법의 적용을 받습니다. 재판관할은 제네바이며, 스위스법이 규정하는 강행적 재판관할은 그대로 유지됩니다.',
     },
-    versionNote: '2026년 8월 10일 버전.',
+    versionNote: '2026년 12월 26일 버전.',
   },
   ru: {
     badge: 'Правовая информация',
@@ -863,7 +863,7 @@ const COPY: Record<Lang, Copy> = {
     ip: {
       eyebrow: '03 — Интеллектуальная собственность',
       title: 'Интеллектуальная собственность',
-      body: 'Исходный код, название «VellumPDF» и визуальная идентичность этого сайта являются собственностью указанного выше издателя. Любое воспроизведение или повторное использование без разрешения запрещено.',
+      body: 'Издатель публикует исходный код VellumPDF по лицензии GNU AGPL версии 3, которая регулирует использование, изменение и распространение этого кода. Он сохраняет авторские права и может также предоставлять код по коммерческой лицензии. Название «VellumPDF» и визуальная идентичность сайта остаются его собственностью, и лицензия AGPL на них не распространяется.',
       librariesNote:
         'Некоторые инструменты опираются на библиотеки с открытым исходным кодом — pdf-lib, pdf.js, qpdf и Tesseract, — каждая из которых по-прежнему регулируется собственной лицензией.',
       userDocsNote:
@@ -894,7 +894,7 @@ const COPY: Record<Lang, Copy> = {
       title: 'Применимое право',
       body: 'Настоящий сайт и его использование подчиняются швейцарскому праву. Место рассмотрения споров — Женева, с оговоркой об обязательной подсудности, предусмотренной швейцарским правом.',
     },
-    versionNote: 'Редакция от 10 августа 2026 года.',
+    versionNote: 'Редакция от 26 декабря 2026 года.',
   },
   zh: {
     badge: '法律声明',
@@ -926,7 +926,7 @@ const COPY: Record<Lang, Copy> = {
     ip: {
       eyebrow: '03——知识产权',
       title: '知识产权',
-      body: '本网站的源代码、“VellumPDF”这一名称和视觉形象，均为上述出版方的财产。未经许可，禁止任何复制或再利用。',
+      body: '出版方以 GNU AGPL 第 3 版许可证发布 VellumPDF 的源代码，该许可证规范此代码的使用、修改和再分发。出版方保留著作权，也可以以商业许可证提供该代码。“VellumPDF”这一名称和网站的视觉形象仍然是出版方的财产，不在 AGPL 许可证的范围内。',
       librariesNote:
         '部分工具依托开源库——pdf-lib、pdf.js、qpdf 和 Tesseract——它们各自仍受其自身许可证的约束。',
       userDocsNote:
@@ -957,7 +957,7 @@ const COPY: Record<Lang, Copy> = {
       title: '适用法律',
       body: '本网站及其使用均适用瑞士法律。管辖地为日内瓦，但瑞士法律规定的强制性管辖地除外。',
     },
-    versionNote: '版本日期：2026 年 8 月 10 日。',
+    versionNote: '版本日期：2026 年 12 月 26 日。',
   },
   pl: {
     badge: 'Nota prawna',
@@ -989,7 +989,7 @@ const COPY: Record<Lang, Copy> = {
     ip: {
       eyebrow: '03 — Własność intelektualna',
       title: 'Własność intelektualna',
-      body: 'Kod źródłowy, nazwa „VellumPDF” oraz identyfikacja wizualna tej strony są własnością wymienionego powyżej wydawcy. Jakiekolwiek powielanie lub ponowne wykorzystanie bez zgody jest zabronione.',
+      body: 'Wydawca publikuje kod źródłowy VellumPDF na licencji GNU AGPL w wersji 3, która reguluje używanie, modyfikowanie i rozpowszechnianie tego kodu. Zachowuje prawa autorskie i może również udostępniać kod na licencji komercyjnej. Nazwa „VellumPDF” oraz identyfikacja wizualna strony pozostają jego własnością i nie są objęte licencją AGPL.',
       librariesNote:
         'Niektóre narzędzia opierają się na bibliotekach open source — pdf-lib, pdf.js, qpdf i Tesseract — każda podlegająca własnej licencji.',
       userDocsNote:
@@ -1020,7 +1020,7 @@ const COPY: Record<Lang, Copy> = {
       title: 'Prawo właściwe',
       body: 'Niniejsza strona i jej użytkowanie podlegają prawu szwajcarskiemu. Sądem właściwym jest Genewa, z zastrzeżeniem obowiązkowych sądów przewidzianych przez prawo szwajcarskie.',
     },
-    versionNote: 'Wersja z 10 sierpnia 2026.',
+    versionNote: 'Wersja z 26 grudnia 2026.',
   },
   tr: {
     badge: 'Yasal bilgiler',
@@ -1052,7 +1052,7 @@ const COPY: Record<Lang, Copy> = {
     ip: {
       eyebrow: '03 — Fikri mülkiyet',
       title: 'Fikri mülkiyet',
-      body: 'Kaynak kod, «VellumPDF» adı ve bu sitenin görsel kimliği, yukarıda belirtilen yayıncının mülkiyetindedir. İzinsiz her türlü çoğaltma veya yeniden kullanım yasaktır.',
+      body: 'Yayıncı, VellumPDF’in kaynak kodunu GNU AGPL sürüm 3 lisansıyla yayımlar; bu kodun kullanımı, değiştirilmesi ve yeniden dağıtılması bu lisansa tabidir. Telif hakları yayıncıda kalır ve yayıncı kodu ticari bir lisansla da sunabilir. «VellumPDF» adı ve sitenin görsel kimliği yayıncının mülkiyetinde kalır ve AGPL lisansının kapsamında değildir.',
       librariesNote:
         'Bazı araçlar açık kaynak kütüphanelere dayanır — pdf-lib, pdf.js, qpdf ve Tesseract — her biri kendi lisansına tabidir.',
       userDocsNote:
@@ -1083,7 +1083,7 @@ const COPY: Record<Lang, Copy> = {
       title: 'Uygulanacak hukuk',
       body: 'Bu site ve kullanımı İsviçre hukukuna tabidir. Yetkili mahkeme, İsviçre hukukunun öngördüğü zorunlu yetki alanları saklı kalmak kaydıyla, Cenevre’dir.',
     },
-    versionNote: '10 Ağustos 2026 sürümü.',
+    versionNote: '26 Aralık 2026 sürümü.',
   },
   id: {
     badge: 'Pemberitahuan hukum',
@@ -1115,7 +1115,7 @@ const COPY: Record<Lang, Copy> = {
     ip: {
       eyebrow: '03 — Kekayaan intelektual',
       title: 'Kekayaan intelektual',
-      body: 'Kode sumber, nama «VellumPDF», dan identitas visual situs ini adalah milik penerbit yang disebutkan di atas. Segala bentuk reproduksi atau penggunaan ulang tanpa izin dilarang.',
+      body: 'Penerbit merilis kode sumber VellumPDF di bawah lisensi GNU AGPL versi 3, yang mengatur penggunaan, modifikasi, dan distribusi ulang kode tersebut. Penerbit tetap memegang hak cipta dan juga dapat menawarkan kode tersebut dengan lisensi komersial. Nama «VellumPDF» dan identitas visual situs tetap menjadi milik penerbit dan tidak dicakup oleh lisensi AGPL.',
       librariesNote:
         'Beberapa alat bergantung pada pustaka sumber terbuka — pdf-lib, pdf.js, qpdf, dan Tesseract — masing-masing tunduk pada lisensinya sendiri.',
       userDocsNote:
@@ -1146,7 +1146,7 @@ const COPY: Record<Lang, Copy> = {
       title: 'Hukum yang berlaku',
       body: 'Situs ini dan penggunaannya tunduk pada hukum Swiss. Yurisdiksi adalah Jenewa, kecuali yurisdiksi wajib yang ditetapkan oleh hukum Swiss.',
     },
-    versionNote: 'Versi 10 Agustus 2026.',
+    versionNote: 'Versi 26 Desember 2026.',
   },
   nl: {
     badge: 'Colofon',
@@ -1178,7 +1178,7 @@ const COPY: Record<Lang, Copy> = {
     ip: {
       eyebrow: '03 — Intellectuele eigendom',
       title: 'Intellectuele eigendom',
-      body: 'De broncode, de naam «VellumPDF» en de visuele identiteit van deze site zijn eigendom van de hierboven vermelde uitgever. Elke reproductie of hergebruik zonder toestemming is verboden.',
+      body: 'De uitgever publiceert de broncode van VellumPDF onder de licentie GNU AGPL, versie 3, die het gebruik, de wijziging en de verspreiding van die code regelt. De uitgever behoudt het auteursrecht en kan de code ook onder een commerciële licentie aanbieden. De naam «VellumPDF» en de visuele identiteit van de site blijven eigendom van de uitgever en vallen niet onder de AGPL.',
       librariesNote:
         'Sommige tools steunen op opensourcebibliotheken — pdf-lib, pdf.js, qpdf en Tesseract — elk onderworpen aan hun eigen licentie.',
       userDocsNote:
@@ -1209,7 +1209,7 @@ const COPY: Record<Lang, Copy> = {
       title: 'Toepasselijk recht',
       body: 'Deze site en het gebruik ervan zijn onderworpen aan Zwitsers recht. De bevoegde rechtbank is Genève, onder voorbehoud van de dwingende bevoegdheden waarin het Zwitserse recht voorziet.',
     },
-    versionNote: 'Versie van 10 augustus 2026.',
+    versionNote: 'Versie van 26 december 2026.',
   },
   vi: {
     badge: 'Thông tin pháp lý',
@@ -1241,7 +1241,7 @@ const COPY: Record<Lang, Copy> = {
     ip: {
       eyebrow: '03 — Sở hữu trí tuệ',
       title: 'Sở hữu trí tuệ',
-      body: 'Mã nguồn, tên gọi « VellumPDF » và bản sắc hình ảnh của trang web này thuộc quyền sở hữu của đơn vị xuất bản nêu trên. Mọi sao chép hoặc sử dụng lại khi chưa được phép đều bị cấm.',
+      body: 'Đơn vị xuất bản công bố mã nguồn của VellumPDF theo giấy phép GNU AGPL, phiên bản 3; giấy phép này điều chỉnh việc sử dụng, sửa đổi và phân phối lại mã nguồn đó. Đơn vị xuất bản giữ bản quyền và cũng có thể cung cấp mã nguồn theo giấy phép thương mại. Tên gọi « VellumPDF » và bản sắc hình ảnh của trang web vẫn thuộc quyền sở hữu của đơn vị xuất bản và không thuộc phạm vi của giấy phép AGPL.',
       librariesNote:
         'Một số công cụ dựa trên các thư viện mã nguồn mở — pdf-lib, pdf.js, qpdf và Tesseract — mỗi thư viện tuân theo giấy phép riêng của mình.',
       userDocsNote:
@@ -1272,7 +1272,7 @@ const COPY: Record<Lang, Copy> = {
       title: 'Luật áp dụng',
       body: 'Trang web này và việc sử dụng nó tuân theo pháp luật Thụy Sĩ. Tòa án có thẩm quyền là Genève, trừ những trường hợp thẩm quyền bắt buộc khác theo pháp luật Thụy Sĩ.',
     },
-    versionNote: 'Phiên bản ngày 10 tháng 8 năm 2026.',
+    versionNote: 'Phiên bản ngày 26 tháng 12 năm 2026.',
   },
 }
 

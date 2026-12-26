@@ -16,8 +16,8 @@ import { SupportNudge } from './SupportNudge'
 import { UpdateToast } from './UpdateToast'
 import { getCabinetConfig, subscribeCabinet } from '../lib/cabinet'
 
-/** Dépôt public du moteur de traitement (MIT), publié le 17.09.2026. */
-const DEPOT_MOTEUR = 'https://github.com/dogbe-multisystem/vellum-engine'
+/** Code source de l'application (GNU AGPL v3). */
+const DEPOT_CODE = 'https://github.com/dogbe-multisystem/vellumpdf'
 
 /** Charte du cabinet (installation interne) : null sur le site public. */
 function useCabinet() {
@@ -376,10 +376,10 @@ export function Layout() {
                   {item.label}
                 </Link>
               ))}
-              {/* Le moteur est publié sous licence MIT : n'importe qui peut
+              {/* Le code est publié sous licence AGPL : n'importe qui peut
                   vérifier qu'aucune requête ne part pendant un traitement. */}
               <a
-                href={DEPOT_MOTEUR}
+                href={DEPOT_CODE}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block py-1 text-sm transition hover:text-vellum-50"

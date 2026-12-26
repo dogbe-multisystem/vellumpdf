@@ -42,7 +42,7 @@ const COPY: Record<Lang, Copy> = {
     badge: 'Conditions générales',
     title: 'Conditions générales',
     subtitle:
-      'Version du 10 août 2026. Les présentes conditions régissent l’utilisation du site vellumpdf.ch et la souscription de la licence annuelle VellumPDF Cabinet ; elles sont soumises au droit suisse.',
+      'Version du 26 décembre 2026. Les présentes conditions régissent l’utilisation du site vellumpdf.ch et la souscription de la licence annuelle VellumPDF Cabinet ; elles sont soumises au droit suisse.',
     articleLabel: 'Article',
     parties: {
       title: 'Cocontractant',
@@ -80,7 +80,7 @@ const COPY: Record<Lang, Copy> = {
         ],
         list: [
           'une attestation écrite de traitement local, établie et signée par l’éditeur au nom de l’organisation indiqué lors du paiement, destinée à votre registre nLPD / RGPD ;',
-          'une version installable sur votre réseau interne, sans accès à internet ;',
+          'une version préparée pour votre réseau interne, sans accès à internet, avec une aide écrite à l’installation ;',
           'la personnalisation de l’outil à vos couleurs et à votre logo ;',
           'un support par écrit, avec réponse sous un jour ouvré ;',
           'les mises à jour et les nouveaux outils pendant toute la durée de la licence.',
@@ -132,7 +132,7 @@ const COPY: Record<Lang, Copy> = {
       {
         title: 'Propriété intellectuelle',
         paragraphs: [
-          'Le code source, le nom « VellumPDF » et l’identité visuelle du site restent la propriété de l’éditeur. La licence confère un droit d’usage, non un transfert de propriété. Certains outils s’appuient sur des bibliothèques open source — pdf-lib, pdf.js, qpdf et Tesseract — régies par leurs propres licences.',
+          'L’éditeur publie le code source de VellumPDF sous la licence GNU AGPL, version 3, qui régit l’utilisation, la modification et la redistribution de ce code. Il en conserve les droits d’auteur et peut aussi l’accorder sous une licence commerciale. Le nom « VellumPDF » et l’identité visuelle du site restent sa propriété et ne sont pas couverts par la licence AGPL. La licence Cabinet porte sur les prestations décrites plus haut ; elle ne restreint pas les droits accordés par la licence AGPL. Certains outils s’appuient sur des bibliothèques open source — pdf-lib, pdf.js, qpdf et Tesseract — régies par leurs propres licences.',
           'Vos documents vous appartiennent : l’éditeur n’acquiert aucun droit sur les fichiers que vous traitez avec les outils.',
         ],
       },
@@ -161,7 +161,7 @@ const COPY: Record<Lang, Copy> = {
     badge: 'AGB',
     title: 'Allgemeine Geschäftsbedingungen',
     subtitle:
-      'Fassung vom 10. August 2026. Diese Bedingungen regeln die Nutzung der Website vellumpdf.ch und den Abschluss der Jahreslizenz VellumPDF Cabinet; sie unterstehen Schweizer Recht.',
+      'Fassung vom 26. Dezember 2026. Diese Bedingungen regeln die Nutzung der Website vellumpdf.ch und den Abschluss der Jahreslizenz VellumPDF Cabinet; sie unterstehen Schweizer Recht.',
     articleLabel: 'Ziffer',
     parties: {
       title: 'Vertragspartner',
@@ -199,7 +199,7 @@ const COPY: Record<Lang, Copy> = {
         ],
         list: [
           'eine schriftliche Bestätigung der lokalen Verarbeitung, vom Anbieter ausgestellt und unterzeichnet auf den beim Bezahlvorgang angegebenen Namen der Organisation, für Ihr Verzeichnis nach revDSG / DSGVO;',
-          'eine installierbare Version für Ihr internes Netzwerk, ganz ohne Internetzugang;',
+          'eine für Ihr internes Netzwerk vorbereitete Version, ganz ohne Internetzugang, mit schriftlicher Hilfe bei der Installation;',
           'die Anpassung des Werkzeugs an Ihre Farben und Ihr Logo;',
           'schriftlichen Support, mit Antwort innerhalb eines Werktags;',
           'Updates und neue Werkzeuge während der gesamten Laufzeit.',
@@ -251,7 +251,7 @@ const COPY: Record<Lang, Copy> = {
       {
         title: 'Geistiges Eigentum',
         paragraphs: [
-          'Der Quellcode, der Name «VellumPDF» und die visuelle Identität der Website bleiben Eigentum des Anbieters. Die Lizenz gewährt ein Nutzungsrecht, keine Eigentumsübertragung. Einzelne Werkzeuge greifen auf Open-Source-Bibliotheken zurück — pdf-lib, pdf.js, qpdf und Tesseract —, die ihren eigenen Lizenzen unterstehen.',
+          'Der Anbieter veröffentlicht den Quellcode von VellumPDF unter der Lizenz GNU AGPL, Version 3, welche die Nutzung, Änderung und Weitergabe dieses Codes regelt. Er behält die Urheberrechte daran und kann den Code auch unter einer kommerziellen Lizenz anbieten. Der Name «VellumPDF» und die visuelle Identität der Website bleiben sein Eigentum und sind von der AGPL nicht erfasst. Die Cabinet-Lizenz betrifft die oben beschriebenen Leistungen; sie schränkt die durch die AGPL gewährten Rechte nicht ein. Einzelne Werkzeuge greifen auf Open-Source-Bibliotheken zurück — pdf-lib, pdf.js, qpdf und Tesseract —, die ihren eigenen Lizenzen unterstehen.',
           'Ihre Dokumente gehören Ihnen: Der Anbieter erwirbt keinerlei Rechte an den Dateien, die Sie mit den Werkzeugen bearbeiten.',
         ],
       },
@@ -280,7 +280,7 @@ const COPY: Record<Lang, Copy> = {
     badge: 'Condizioni generali',
     title: 'Condizioni generali',
     subtitle:
-      'Versione del 10 agosto 2026. Le presenti condizioni disciplinano l’utilizzo del sito vellumpdf.ch e la sottoscrizione della licenza annuale VellumPDF Cabinet; sono soggette al diritto svizzero.',
+      'Versione del 26 dicembre 2026. Le presenti condizioni disciplinano l’utilizzo del sito vellumpdf.ch e la sottoscrizione della licenza annuale VellumPDF Cabinet; sono soggette al diritto svizzero.',
     articleLabel: 'Articolo',
     parties: {
       title: 'Controparte contrattuale',
@@ -318,7 +318,7 @@ const COPY: Record<Lang, Copy> = {
         ],
         list: [
           'un’attestazione scritta di trattamento locale, redatta e firmata dall’editore a nome dell’organizzazione indicato al momento del pagamento, per il Suo registro nLPD / GDPR;',
-          'una versione installabile sulla Sua rete interna, senza accesso a internet;',
+          'una versione preparata per la Sua rete interna, senza accesso a internet, con assistenza scritta per l’installazione;',
           'la personalizzazione dello strumento con i Suoi colori e il Suo logo;',
           'un supporto per iscritto, con risposta entro un giorno lavorativo;',
           'gli aggiornamenti e i nuovi strumenti per tutta la durata della licenza.',
@@ -370,7 +370,7 @@ const COPY: Record<Lang, Copy> = {
       {
         title: 'Proprietà intellettuale',
         paragraphs: [
-          'Il codice sorgente, il nome «VellumPDF» e l’identità visiva del sito restano di proprietà dell’editore. La licenza conferisce un diritto d’uso, non un trasferimento di proprietà. Alcuni strumenti si basano su librerie open source — pdf-lib, pdf.js, qpdf e Tesseract — soggette alle proprie licenze.',
+          'L’editore pubblica il codice sorgente di VellumPDF con licenza GNU AGPL, versione 3, che disciplina l’utilizzo, la modifica e la ridistribuzione di tale codice. Ne conserva i diritti d’autore e può concederlo anche con una licenza commerciale. Il nome «VellumPDF» e l’identità visiva del sito restano di sua proprietà e non sono coperti dalla licenza AGPL. La licenza Cabinet riguarda le prestazioni descritte sopra e non limita i diritti concessi dalla licenza AGPL. Alcuni strumenti si basano su librerie open source — pdf-lib, pdf.js, qpdf e Tesseract — soggette alle proprie licenze.',
           'I Suoi documenti Le appartengono: l’editore non acquisisce alcun diritto sui file che Lei elabora con gli strumenti.',
         ],
       },
@@ -399,7 +399,7 @@ const COPY: Record<Lang, Copy> = {
     badge: 'Terms & Conditions',
     title: 'Terms and Conditions',
     subtitle:
-      'Version dated August 10, 2026. These terms govern the use of vellumpdf.ch and the subscription to the annual VellumPDF Cabinet license; they are governed by Swiss law.',
+      'Version dated December 26, 2026. These terms govern the use of vellumpdf.ch and the subscription to the annual VellumPDF Cabinet license; they are governed by Swiss law.',
     articleLabel: 'Section',
     parties: {
       title: 'Contracting party',
@@ -437,7 +437,7 @@ const COPY: Record<Lang, Copy> = {
         ],
         list: [
           'a written confirmation of local processing, issued and signed by the publisher in the organization name provided at checkout, for your Swiss FADP / GDPR register;',
-          'a version installable on your internal network, with no internet access required;',
+          'a version prepared for your internal network, with no internet access required and written help with installation;',
           'the customization of the tool with your colors and your logo;',
           'written support, with a reply within one business day;',
           'updates and new tools for the full term of the license.',
@@ -489,7 +489,7 @@ const COPY: Record<Lang, Copy> = {
       {
         title: 'Intellectual property',
         paragraphs: [
-          'The source code, the name “VellumPDF,” and the visual identity of the site remain the property of the publisher. The license grants a right of use, not a transfer of ownership. Certain tools rely on open-source libraries — pdf-lib, pdf.js, qpdf, and Tesseract — each governed by its own license.',
+          'The publisher releases the VellumPDF source code under the GNU AGPL, version 3, which governs the use, modification, and redistribution of that code. The publisher keeps the copyright and may also offer the code under a commercial license. The name “VellumPDF” and the visual identity of the site remain the publisher’s property and are not covered by the AGPL. The Cabinet license concerns the services described above; it does not restrict the rights granted by the AGPL. Certain tools rely on open-source libraries — pdf-lib, pdf.js, qpdf, and Tesseract — each governed by its own license.',
           'Your documents are yours: the publisher acquires no rights over the files you process with the tools.',
         ],
       },
@@ -518,7 +518,7 @@ const COPY: Record<Lang, Copy> = {
     badge: 'Condiciones generales',
     title: 'Condiciones generales',
     subtitle:
-      'Versión del 10 de agosto de 2026. Las presentes condiciones rigen el uso del sitio vellumpdf.ch y la suscripción de la licencia anual VellumPDF Cabinet; están sujetas al derecho suizo.',
+      'Versión del 26 de diciembre de 2026. Las presentes condiciones rigen el uso del sitio vellumpdf.ch y la suscripción de la licencia anual VellumPDF Cabinet; están sujetas al derecho suizo.',
     articleLabel: 'Artículo',
     parties: {
       title: 'Contraparte contractual',
@@ -556,7 +556,7 @@ const COPY: Record<Lang, Copy> = {
         ],
         list: [
           'una constancia escrita de tratamiento local, redactada y firmada por el editor a nombre de la organización indicada en el momento del pago, destinada a su registro nLPD / RGPD;',
-          'una versión instalable en su red interna, sin acceso a internet;',
+          'una versión preparada para su red interna, sin acceso a internet, con ayuda por escrito para la instalación;',
           'la personalización de la herramienta con sus colores y su logotipo;',
           'un soporte por escrito, con respuesta en el plazo de un día hábil;',
           'las actualizaciones y las nuevas herramientas durante toda la vigencia de la licencia.',
@@ -608,7 +608,7 @@ const COPY: Record<Lang, Copy> = {
       {
         title: 'Propiedad intelectual',
         paragraphs: [
-          'El código fuente, el nombre «VellumPDF» y la identidad visual del sitio siguen siendo propiedad del editor. La licencia confiere un derecho de uso, no una transferencia de propiedad. Algunas herramientas se apoyan en bibliotecas de código abierto — pdf-lib, pdf.js, qpdf y Tesseract — regidas por sus propias licencias.',
+          'El editor publica el código fuente de VellumPDF bajo la licencia GNU AGPL, versión 3, que rige el uso, la modificación y la redistribución de ese código. Conserva los derechos de autor y también puede ofrecerlo bajo una licencia comercial. El nombre «VellumPDF» y la identidad visual del sitio siguen siendo de su propiedad y no están cubiertos por la licencia AGPL. La licencia Cabinet se refiere a las prestaciones descritas más arriba y no restringe los derechos que concede la licencia AGPL. Algunas herramientas se apoyan en bibliotecas de código abierto — pdf-lib, pdf.js, qpdf y Tesseract — regidas por sus propias licencias.',
           'Sus documentos le pertenecen: el editor no adquiere ningún derecho sobre los archivos que usted trata con las herramientas.',
         ],
       },
@@ -637,7 +637,7 @@ const COPY: Record<Lang, Copy> = {
     badge: 'Condições gerais',
     title: 'Condições gerais',
     subtitle:
-      'Versão de 10 de agosto de 2026. As presentes condições regem o uso do site vellumpdf.ch e a contratação da licença anual VellumPDF Cabinet; estão sujeitas ao direito suíço.',
+      'Versão de 26 de dezembro de 2026. As presentes condições regem o uso do site vellumpdf.ch e a contratação da licença anual VellumPDF Cabinet; estão sujeitas ao direito suíço.',
     articleLabel: 'Artigo',
     parties: {
       title: 'Contraparte contratual',
@@ -675,7 +675,7 @@ const COPY: Record<Lang, Copy> = {
         ],
         list: [
           'uma declaração escrita de processamento local, redigida e assinada pelo editor em nome da organização indicada no momento do pagamento, destinada ao seu registro nLPD / RGPD;',
-          'uma versão instalável na sua rede interna, sem acesso à internet;',
+          'uma versão preparada para a sua rede interna, sem acesso à internet, com ajuda por escrito na instalação;',
           'a personalização da ferramenta com as suas cores e o seu logotipo;',
           'um suporte por escrito, com resposta em um dia útil;',
           'as atualizações e as novas ferramentas durante toda a vigência da licença.',
@@ -727,7 +727,7 @@ const COPY: Record<Lang, Copy> = {
       {
         title: 'Propriedade intelectual',
         paragraphs: [
-          'O código-fonte, o nome «VellumPDF» e a identidade visual do site continuam sendo propriedade do editor. A licença confere um direito de uso, não uma transferência de propriedade. Algumas ferramentas se apoiam em bibliotecas de código aberto — pdf-lib, pdf.js, qpdf e Tesseract — regidas pelas próprias licenças.',
+          'O editor publica o código-fonte do VellumPDF sob a licença GNU AGPL, versão 3, que rege o uso, a modificação e a redistribuição desse código. Ele conserva os direitos autorais e também pode oferecê-lo sob uma licença comercial. O nome «VellumPDF» e a identidade visual do site continuam sendo de sua propriedade e não são cobertos pela licença AGPL. A licença Cabinet diz respeito aos serviços descritos acima e não restringe os direitos concedidos pela licença AGPL. Algumas ferramentas se apoiam em bibliotecas de código aberto — pdf-lib, pdf.js, qpdf e Tesseract — regidas pelas próprias licenças.',
           'Os seus documentos pertencem a você: o editor não adquire nenhum direito sobre os arquivos que você processa com as ferramentas.',
         ],
       },
@@ -756,7 +756,7 @@ const COPY: Record<Lang, Copy> = {
     badge: 'सामान्य शर्तें',
     title: 'सामान्य शर्तें',
     subtitle:
-      '10 अगस्त 2026 का संस्करण। ये शर्तें vellumpdf.ch साइट के उपयोग और VellumPDF Cabinet वार्षिक लाइसेंस की सदस्यता को नियंत्रित करती हैं; वे स्विस क़ानून के अधीन हैं।',
+      '26 दिसंबर 2026 का संस्करण। ये शर्तें vellumpdf.ch साइट के उपयोग और VellumPDF Cabinet वार्षिक लाइसेंस की सदस्यता को नियंत्रित करती हैं; वे स्विस क़ानून के अधीन हैं।',
     articleLabel: 'अनुच्छेद',
     parties: {
       title: 'अनुबंध पक्ष',
@@ -794,7 +794,7 @@ const COPY: Record<Lang, Copy> = {
         ],
         list: [
           'स्थानीय प्रोसेसिंग का एक लिखित सत्यापन पत्र, जो प्रकाशक द्वारा भुगतान के समय बताए गए संगठन के नाम से बनाया और हस्ताक्षरित किया जाता है, आपके nLPD / GDPR रजिस्टर के लिए;',
-          'आपके आंतरिक नेटवर्क पर इंस्टॉल होने वाला संस्करण, इंटरनेट पहुँच के बिना;',
+          'आपके आंतरिक नेटवर्क के लिए तैयार किया गया संस्करण, इंटरनेट पहुँच के बिना, इंस्टॉल करने में लिखित सहायता के साथ;',
           'टूल को आपके रंगों और आपके लोगो के अनुसार ढालना;',
           'लिखित सहायता, एक कार्य-दिवस के भीतर उत्तर के साथ;',
           'लाइसेंस की पूरी अवधि में अपडेट और नए टूल।',
@@ -846,7 +846,7 @@ const COPY: Record<Lang, Copy> = {
       {
         title: 'बौद्धिक संपदा',
         paragraphs: [
-          'सोर्स कोड, “VellumPDF” नाम और साइट की दृश्य पहचान प्रकाशक की संपत्ति बनी रहती है। लाइसेंस उपयोग का अधिकार देता है, स्वामित्व का हस्तांतरण नहीं। कुछ टूल ओपन सोर्स लाइब्रेरी पर आधारित हैं — pdf-lib, pdf.js, qpdf और Tesseract — जो अपने-अपने लाइसेंस के अधीन हैं।',
+          'प्रकाशक VellumPDF का सोर्स कोड GNU AGPL लाइसेंस, संस्करण 3 के तहत प्रकाशित करता है, जो इस कोड के उपयोग, संशोधन और पुनर्वितरण को नियंत्रित करता है। कॉपीराइट प्रकाशक के पास रहता है और वह इस कोड को व्यावसायिक लाइसेंस के तहत भी दे सकता है। “VellumPDF” नाम और साइट की दृश्य पहचान प्रकाशक की संपत्ति बनी रहती है और AGPL लाइसेंस के दायरे में नहीं आती। Cabinet लाइसेंस ऊपर बताई गई सेवाओं के लिए है; यह AGPL लाइसेंस से मिले अधिकारों को सीमित नहीं करता। कुछ टूल ओपन सोर्स लाइब्रेरी पर आधारित हैं — pdf-lib, pdf.js, qpdf और Tesseract — जो अपने-अपने लाइसेंस के अधीन हैं।',
           'आपके दस्तावेज़ आपके हैं: जिन फ़ाइलों को आप टूल से प्रोसेस करते हैं, उन पर प्रकाशक कोई अधिकार नहीं पाता।',
         ],
       },
@@ -875,7 +875,7 @@ const COPY: Record<Lang, Copy> = {
     badge: 'الشروط العامة',
     title: 'الشروط العامة',
     subtitle:
-      'نسخة 10 أغسطس 2026. تنظّم هذه الشروط استخدام موقع vellumpdf.ch والاشتراك في ترخيص VellumPDF Cabinet السنوي؛ وهي خاضعة للقانون السويسري.',
+      'نسخة 26 ديسمبر 2026. تنظّم هذه الشروط استخدام موقع vellumpdf.ch والاشتراك في ترخيص VellumPDF Cabinet السنوي؛ وهي خاضعة للقانون السويسري.',
     articleLabel: 'المادة',
     parties: {
       title: 'الطرف المتعاقد',
@@ -913,7 +913,7 @@ const COPY: Record<Lang, Copy> = {
         ],
         list: [
           'شهادة مكتوبة بالمعالجة المحلية، يصدرها الناشر ويوقّعها باسم الجهة المذكورة عند الدفع، وهي مخصصة لسجلك وفق nLPD / GDPR؛',
-          'نسخة قابلة للتثبيت على شبكتك الداخلية، دون وصول إلى الإنترنت؛',
+          'نسخة مُعدّة لشبكتك الداخلية، دون وصول إلى الإنترنت، مع مساعدة مكتوبة في التثبيت؛',
           'تخصيص الأداة بألوانك وشعارك؛',
           'دعم مكتوب، مع رد خلال يوم عمل؛',
           'التحديثات والأدوات الجديدة طوال مدة الترخيص.',
@@ -965,7 +965,7 @@ const COPY: Record<Lang, Copy> = {
       {
         title: 'الملكية الفكرية',
         paragraphs: [
-          'تبقى الشيفرة المصدرية والاسم «VellumPDF» والهوية البصرية للموقع ملكًا للناشر. ويمنح الترخيص حق الاستخدام، لا نقل الملكية. وتعتمد بعض الأدوات على مكتبات مفتوحة المصدر — pdf-lib وpdf.js وqpdf وTesseract — تخضع لرخصها الخاصة.',
+          'ينشر الناشر الشيفرة المصدرية لـ VellumPDF بموجب رخصة GNU AGPL، الإصدار 3، التي تنظّم استخدام هذه الشيفرة وتعديلها وإعادة توزيعها. ويحتفظ الناشر بحقوق المؤلف، ويمكنه أيضًا منحها بموجب رخصة تجارية. ويبقى الاسم «VellumPDF» والهوية البصرية للموقع ملكًا له ولا تشملهما رخصة AGPL. أما رخصة Cabinet فتتعلق بالخدمات الموصوفة أعلاه، ولا تقيّد الحقوق التي تمنحها رخصة AGPL. وتعتمد بعض الأدوات على مكتبات مفتوحة المصدر — pdf-lib وpdf.js وqpdf وTesseract — تخضع لرخصها الخاصة.',
           'مستنداتك ملك لك: لا يكتسب الناشر أي حق على الملفات التي تعالجها بالأدوات.',
         ],
       },
@@ -994,7 +994,7 @@ const COPY: Record<Lang, Copy> = {
     badge: 'ข้อกำหนดและเงื่อนไข',
     title: 'ข้อกำหนดและเงื่อนไข',
     subtitle:
-      'เวอร์ชันวันที่ 10 สิงหาคม 2026 ข้อกำหนดเหล่านี้ควบคุมการใช้เว็บไซต์ vellumpdf.ch และการสมัครใบอนุญาตรายปี VellumPDF Cabinet และอยู่ภายใต้กฎหมายสวิส',
+      'เวอร์ชันวันที่ 26 ธันวาคม 2026 ข้อกำหนดเหล่านี้ควบคุมการใช้เว็บไซต์ vellumpdf.ch และการสมัครใบอนุญาตรายปี VellumPDF Cabinet และอยู่ภายใต้กฎหมายสวิส',
     articleLabel: 'ข้อ',
     parties: {
       title: 'คู่สัญญา',
@@ -1032,7 +1032,7 @@ const COPY: Record<Lang, Copy> = {
         ],
         list: [
           'ใบรับรองเป็นลายลักษณ์อักษรว่าประมวลผลในเครื่อง ที่ผู้จัดทำจัดทำและลงนามในนามองค์กรที่ระบุขณะชำระเงิน เพื่อใช้กับทะเบียน nLPD / GDPR ของคุณ',
-          'เวอร์ชันที่ติดตั้งบนเครือข่ายภายในของคุณ โดยไม่ต้องเข้าถึงอินเทอร์เน็ต',
+          'เวอร์ชันที่จัดเตรียมไว้สำหรับเครือข่ายภายในของคุณ โดยไม่ต้องเข้าถึงอินเทอร์เน็ต พร้อมความช่วยเหลือในการติดตั้งเป็นลายลักษณ์อักษร',
           'การปรับแต่งเครื่องมือให้เป็นสีและโลโก้ของคุณ',
           'การสนับสนุนเป็นลายลักษณ์อักษร ตอบภายในหนึ่งวันทำการ',
           'การอัปเดตและเครื่องมือใหม่ตลอดอายุของใบอนุญาต',
@@ -1084,7 +1084,7 @@ const COPY: Record<Lang, Copy> = {
       {
         title: 'ทรัพย์สินทางปัญญา',
         paragraphs: [
-          'ซอร์สโค้ด ชื่อ “VellumPDF” และอัตลักษณ์ภาพของเว็บไซต์ยังคงเป็นทรัพย์สินของผู้จัดทำ ใบอนุญาตให้สิทธิ์ในการใช้งาน ไม่ใช่การโอนความเป็นเจ้าของ เครื่องมือบางอย่างอาศัยไลบรารีโอเพนซอร์ส ได้แก่ pdf-lib, pdf.js, qpdf และ Tesseract ซึ่งอยู่ภายใต้ใบอนุญาตของตนเอง',
+          'ผู้จัดทำเผยแพร่ซอร์สโค้ดของ VellumPDF ภายใต้ใบอนุญาต GNU AGPL เวอร์ชัน 3 ซึ่งกำกับการใช้ การแก้ไข และการเผยแพร่ต่อของโค้ดนี้ ผู้จัดทำยังคงถือลิขสิทธิ์และอาจให้ใช้โค้ดภายใต้ใบอนุญาตเชิงพาณิชย์ได้ด้วย ชื่อ “VellumPDF” และอัตลักษณ์ภาพของเว็บไซต์ยังคงเป็นทรัพย์สินของผู้จัดทำและไม่อยู่ภายใต้ใบอนุญาต AGPL ใบอนุญาต Cabinet ครอบคลุมบริการที่อธิบายไว้ข้างต้น และไม่จำกัดสิทธิ์ที่ใบอนุญาต AGPL ให้ไว้ เครื่องมือบางอย่างอาศัยไลบรารีโอเพนซอร์ส ได้แก่ pdf-lib, pdf.js, qpdf และ Tesseract ซึ่งอยู่ภายใต้ใบอนุญาตของตนเอง',
           'เอกสารของคุณเป็นของคุณ ผู้จัดทำไม่ได้รับสิทธิ์ใดในไฟล์ที่คุณประมวลผลด้วยเครื่องมือ',
         ],
       },
@@ -1113,7 +1113,7 @@ const COPY: Record<Lang, Copy> = {
     badge: '利用規約',
     title: '利用規約',
     subtitle:
-      '2026年8月10日版。本規約は、サイトvellumpdf.chの利用、および年間ライセンス「VellumPDF Cabinet」の契約に適用されます。スイス法に準拠します。',
+      '2026年12月26日版。本規約は、サイトvellumpdf.chの利用、および年間ライセンス「VellumPDF Cabinet」の契約に適用されます。スイス法に準拠します。',
     articleLabel: '条項',
     parties: {
       title: 'ご契約の相手方',
@@ -1151,7 +1151,7 @@ const COPY: Record<Lang, Copy> = {
         ],
         list: [
           'お支払いの際に指定された組織の名義で、発行者が作成し署名する、ローカル処理についての書面による宣言書。スイス連邦データ保護法（nLPD）／GDPRの処理記録用です。',
-          '社内ネットワークにインストールできる、インターネットへのアクセスが不要な版。',
+          '社内ネットワーク向けに準備した、インターネットへのアクセスが不要な版（書面での導入支援付き）。',
           'ツールへの、貴組織の色とロゴの反映。',
           '営業日1日以内に回答する、書面でのサポート。',
           'ライセンスの有効期間中の、アップデートと新しいツール。',
@@ -1203,7 +1203,7 @@ const COPY: Record<Lang, Copy> = {
       {
         title: '知的財産',
         paragraphs: [
-          'ソースコード、「VellumPDF」という名称、サイトのビジュアルアイデンティティは、発行者の所有に属します。ライセンスは、使用の権利を与えるもので、所有権の移転ではありません。一部のツールは、オープンソースのライブラリ（pdf-lib、pdf.js、qpdf、Tesseract）を利用しており、それぞれのライセンスに従います。',
+          '発行者は、VellumPDFのソースコードをGNU AGPLバージョン3のもとで公開しており、このコードの使用、改変、再配布には同ライセンスが適用されます。著作権は発行者が保持し、商用ライセンスで提供することもあります。「VellumPDF」という名称とサイトのビジュアルアイデンティティは発行者の所有に属し、AGPLの対象ではありません。Cabinetライセンスは上記のサービスを対象とし、AGPLが与える権利を制限するものではありません。一部のツールは、オープンソースのライブラリ（pdf-lib、pdf.js、qpdf、Tesseract）を利用しており、それぞれのライセンスに従います。',
           'ドキュメントは、あなたのものです。発行者は、あなたがツールで処理するファイルについて、いかなる権利も取得しません。',
         ],
       },
@@ -1232,7 +1232,7 @@ const COPY: Record<Lang, Copy> = {
     badge: 'Загальні умови',
     title: 'Загальні умови',
     subtitle:
-      'Редакція від 10 серпня 2026 року. Ці умови регулюють використання сайту vellumpdf.ch та придбання річної ліцензії VellumPDF Cabinet; вони підпадають під швейцарське право.',
+      'Редакція від 26 грудня 2026 року. Ці умови регулюють використання сайту vellumpdf.ch та придбання річної ліцензії VellumPDF Cabinet; вони підпадають під швейцарське право.',
     articleLabel: 'Стаття',
     parties: {
       title: 'Договірна сторона',
@@ -1270,7 +1270,7 @@ const COPY: Record<Lang, Copy> = {
         ],
         list: [
           'письмову довідку про локальну обробку, складену й підписану видавцем на імʼя організації, указаної під час оплати, для її реєстру nLPD / GDPR;',
-          'версію для встановлення у Вашій внутрішній мережі, без доступу до інтернету;',
+          'версію, підготовлену для Вашої внутрішньої мережі, без доступу до інтернету, з письмовою допомогою під час встановлення;',
           'персоналізацію інструмента Вашими кольорами та Вашим логотипом;',
           'письмову підтримку з відповіддю протягом одного робочого дня;',
           'оновлення та нові інструменти протягом усього строку дії ліцензії.',
@@ -1322,7 +1322,7 @@ const COPY: Record<Lang, Copy> = {
       {
         title: 'Інтелектуальна власність',
         paragraphs: [
-          'Вихідний код, назва «VellumPDF» і візуальна ідентичність сайту залишаються власністю видавця. Ліцензія надає право використання, а не передачу власності. Деякі інструменти спираються на бібліотеки з відкритим кодом: pdf-lib, pdf.js, qpdf і Tesseract, які підпорядковуються власним ліцензіям.',
+          'Видавець публікує вихідний код VellumPDF за ліцензією GNU AGPL версії 3, яка регулює використання, зміну та поширення цього коду. Він зберігає авторські права й може також надавати код за комерційною ліцензією. Назва «VellumPDF» і візуальна ідентичність сайту залишаються його власністю, і ліцензія AGPL на них не поширюється. Ліцензія Cabinet стосується описаних вище послуг і не обмежує прав, наданих ліцензією AGPL. Деякі інструменти спираються на бібліотеки з відкритим кодом: pdf-lib, pdf.js, qpdf і Tesseract, які підпорядковуються власним ліцензіям.',
           'Ваші документи належать Вам: видавець не набуває жодних прав на файли, які Ви обробляєте за допомогою інструментів.',
         ],
       },
@@ -1351,7 +1351,7 @@ const COPY: Record<Lang, Copy> = {
     badge: '일반 약관',
     title: '일반 약관',
     subtitle:
-      '2026년 8월 10일 버전입니다. 이 약관은 vellumpdf.ch 사이트의 이용과 연간 라이선스 VellumPDF Cabinet의 구독에 적용되며, 스위스법의 적용을 받습니다.',
+      '2026년 12월 26일 버전입니다. 이 약관은 vellumpdf.ch 사이트의 이용과 연간 라이선스 VellumPDF Cabinet의 구독에 적용되며, 스위스법의 적용을 받습니다.',
     articleLabel: '제',
     parties: {
       title: '계약 상대방',
@@ -1389,7 +1389,7 @@ const COPY: Record<Lang, Copy> = {
         ],
         list: [
           '결제 시점에 입력한 조직 명의로 발행인이 작성하고 서명하는, nLPD / GDPR 처리 기록부용 로컬 처리 서면 확인서',
-          '인터넷에 접속하지 않는 내부 네트워크에 설치할 수 있는 버전',
+          '인터넷에 접속하지 않는 내부 네트워크용으로 준비된 버전과 서면 설치 지원',
           '조직의 색상과 로고를 적용한 도구 맞춤 설정',
           '영업일 기준 하루 안에 답변하는 서면 지원',
           '라이선스 유효 기간 동안의 업데이트와 새 도구',
@@ -1441,7 +1441,7 @@ const COPY: Record<Lang, Copy> = {
       {
         title: '지적 재산권',
         paragraphs: [
-          '소스 코드, 「VellumPDF」라는 이름, 사이트의 시각적 정체성은 발행인의 재산입니다. 라이선스는 이용권을 부여하는 것이지 소유권을 이전하는 것이 아닙니다. 일부 도구는 pdf-lib, pdf.js, qpdf, Tesseract 등 오픈 소스 라이브러리를 기반으로 하며, 이들은 각자의 라이선스를 따릅니다.',
+          '발행인은 VellumPDF의 소스 코드를 GNU AGPL 버전 3 라이선스로 공개하며, 이 코드의 사용, 수정, 재배포에는 해당 라이선스가 적용됩니다. 저작권은 발행인이 보유하며, 상용 라이선스로도 제공할 수 있습니다. 「VellumPDF」라는 이름과 사이트의 시각적 정체성은 발행인의 재산이며 AGPL 라이선스의 적용을 받지 않습니다. Cabinet 라이선스는 위에서 설명한 서비스에 관한 것이며, AGPL 라이선스가 부여하는 권리를 제한하지 않습니다. 일부 도구는 pdf-lib, pdf.js, qpdf, Tesseract 등 오픈 소스 라이브러리를 기반으로 하며, 이들은 각자의 라이선스를 따릅니다.',
           '사용자의 문서는 사용자의 것입니다. 발행인은 도구로 처리하는 파일에 대한 어떠한 권리도 취득하지 않습니다.',
         ],
       },
@@ -1470,7 +1470,7 @@ const COPY: Record<Lang, Copy> = {
     badge: 'Общие условия',
     title: 'Общие условия',
     subtitle:
-      'Редакция от 10 августа 2026 года. Настоящие условия регулируют использование сайта vellumpdf.ch и оформление годовой лицензии VellumPDF Cabinet; они подчиняются швейцарскому праву.',
+      'Редакция от 26 декабря 2026 года. Настоящие условия регулируют использование сайта vellumpdf.ch и оформление годовой лицензии VellumPDF Cabinet; они подчиняются швейцарскому праву.',
     articleLabel: 'Статья',
     parties: {
       title: 'Контрагент',
@@ -1508,7 +1508,7 @@ const COPY: Record<Lang, Copy> = {
         ],
         list: [
           'письменное подтверждение локальной обработки, оформленное и подписанное издателем на имя организации, указанное при оплате, для вашего реестра nLPD / GDPR;',
-          'версию для установки во внутренней сети, без доступа в интернет;',
+          'версию, подготовленную для внутренней сети, без доступа в интернет, с письменной помощью при установке;',
           'оформление инструмента в ваших цветах и с вашим логотипом;',
           'поддержку в письменном виде с ответом в течение одного рабочего дня;',
           'обновления и новые инструменты в течение всего срока действия лицензии.',
@@ -1560,7 +1560,7 @@ const COPY: Record<Lang, Copy> = {
       {
         title: 'Интеллектуальная собственность',
         paragraphs: [
-          'Исходный код, название «VellumPDF» и визуальная идентичность сайта остаются собственностью издателя. Лицензия даёт право использования, а не передачу собственности. Некоторые инструменты опираются на библиотеки с открытым исходным кодом — pdf-lib, pdf.js, qpdf и Tesseract, — на которые распространяются их собственные лицензии.',
+          'Издатель публикует исходный код VellumPDF по лицензии GNU AGPL версии 3, которая регулирует использование, изменение и распространение этого кода. Он сохраняет авторские права и может также предоставлять код по коммерческой лицензии. Название «VellumPDF» и визуальная идентичность сайта остаются его собственностью, и лицензия AGPL на них не распространяется. Лицензия Cabinet касается описанных выше услуг и не ограничивает права, предоставленные лицензией AGPL. Некоторые инструменты опираются на библиотеки с открытым исходным кодом — pdf-lib, pdf.js, qpdf и Tesseract, — на которые распространяются их собственные лицензии.',
           'ваши документы принадлежат вам: издатель не приобретает никаких прав на файлы, которые вы обрабатываете с помощью инструментов.',
         ],
       },
@@ -1589,7 +1589,7 @@ const COPY: Record<Lang, Copy> = {
     badge: '使用条款',
     title: '使用条款',
     subtitle:
-      '2026 年 8 月 10 日版本。本条款规范 vellumpdf.ch 网站的使用，以及 VellumPDF Cabinet 年度许可证的订阅；它们受瑞士法律约束。',
+      '2026 年 12 月 26 日版本。本条款规范 vellumpdf.ch 网站的使用，以及 VellumPDF Cabinet 年度许可证的订阅；它们受瑞士法律约束。',
     articleLabel: '条款',
     parties: {
       title: '合同相对方',
@@ -1627,7 +1627,7 @@ const COPY: Record<Lang, Copy> = {
         ],
         list: [
           '一份关于本地处理的书面证明，由出版方以付款时填写的机构名称出具并签署，供您的 nLPD / GDPR 记录册使用；',
-          '一个可安装在您内部网络上的版本，无需访问互联网；',
+          '一个为您的内部网络准备好的版本，无需访问互联网，并附书面安装协助；',
           '按您的配色和标志定制工具；',
           '书面支持，一个工作日内回复；',
           '许可证有效期内的更新和新工具。',
@@ -1679,7 +1679,7 @@ const COPY: Record<Lang, Copy> = {
       {
         title: '知识产权',
         paragraphs: [
-          '本网站的源代码、“VellumPDF”这一名称和视觉形象，仍然是出版方的财产。许可证赋予的是使用权，而不是所有权的转移。部分工具依托开源库——pdf-lib、pdf.js、qpdf 和 Tesseract——它们受各自的许可证约束。',
+          '出版方以 GNU AGPL 第 3 版许可证发布 VellumPDF 的源代码，该许可证规范此代码的使用、修改和再分发。出版方保留著作权，也可以以商业许可证提供该代码。“VellumPDF”这一名称和网站的视觉形象仍然是出版方的财产，不在 AGPL 许可证的范围内。Cabinet 许可证涉及上文所述的服务，不限制 AGPL 许可证授予的权利。部分工具依托开源库——pdf-lib、pdf.js、qpdf 和 Tesseract——它们受各自的许可证约束。',
           '您的文档属于您：出版方不会取得对您用这些工具处理的文件的任何权利。',
         ],
       },
@@ -1708,7 +1708,7 @@ const COPY: Record<Lang, Copy> = {
     badge: 'Ogólne warunki',
     title: 'Ogólne warunki',
     subtitle:
-      'Wersja z 10 sierpnia 2026. Niniejsze warunki regulują korzystanie ze strony vellumpdf.ch oraz zawarcie rocznej licencji VellumPDF Cabinet; podlegają prawu szwajcarskiemu.',
+      'Wersja z 26 grudnia 2026. Niniejsze warunki regulują korzystanie ze strony vellumpdf.ch oraz zawarcie rocznej licencji VellumPDF Cabinet; podlegają prawu szwajcarskiemu.',
     articleLabel: 'Artykuł',
     parties: {
       title: 'Strona umowy',
@@ -1746,7 +1746,7 @@ const COPY: Record<Lang, Copy> = {
         ],
         list: [
           'pisemne oświadczenie o lokalnym przetwarzaniu, sporządzone i podpisane przez wydawcę na nazwę organizacji wskazanej w momencie płatności, przeznaczone do Twojego rejestru nLPD / RODO;',
-          'wersję instalowalną w Twojej sieci wewnętrznej, bez dostępu do internetu;',
+          'wersję przygotowaną dla Twojej sieci wewnętrznej, bez dostępu do internetu, z pisemną pomocą przy instalacji;',
           'personalizację narzędzia Twoimi kolorami i logo;',
           'wsparcie na piśmie, z odpowiedzią w ciągu jednego dnia roboczego;',
           'aktualizacje i nowe narzędzia przez cały okres obowiązywania licencji.',
@@ -1798,7 +1798,7 @@ const COPY: Record<Lang, Copy> = {
       {
         title: 'Własność intelektualna',
         paragraphs: [
-          'Kod źródłowy, nazwa „VellumPDF” oraz identyfikacja wizualna strony pozostają własnością wydawcy. Licencja przyznaje prawo do użytkowania, a nie przeniesienie własności. Niektóre narzędzia opierają się na bibliotekach open source — pdf-lib, pdf.js, qpdf i Tesseract — podlegających własnym licencjom.',
+          'Wydawca publikuje kod źródłowy VellumPDF na licencji GNU AGPL w wersji 3, która reguluje używanie, modyfikowanie i rozpowszechnianie tego kodu. Zachowuje prawa autorskie i może również udostępniać kod na licencji komercyjnej. Nazwa „VellumPDF” oraz identyfikacja wizualna strony pozostają jego własnością i nie są objęte licencją AGPL. Licencja Cabinet dotyczy świadczeń opisanych powyżej i nie ogranicza praw przyznanych przez licencję AGPL. Niektóre narzędzia opierają się na bibliotekach open source — pdf-lib, pdf.js, qpdf i Tesseract — podlegających własnym licencjom.',
           'Twoje dokumenty należą do Ciebie: wydawca nie nabywa żadnych praw do plików, które przetwarzasz za pomocą narzędzi.',
         ],
       },
@@ -1827,7 +1827,7 @@ const COPY: Record<Lang, Copy> = {
     badge: 'Genel şartlar',
     title: 'Genel şartlar',
     subtitle:
-      '10 Ağustos 2026 sürümü. Bu şartlar, vellumpdf.ch sitesinin kullanımını ve yıllık VellumPDF Cabinet lisansının satın alınmasını düzenler; İsviçre hukukuna tabidir.',
+      '26 Aralık 2026 sürümü. Bu şartlar, vellumpdf.ch sitesinin kullanımını ve yıllık VellumPDF Cabinet lisansının satın alınmasını düzenler; İsviçre hukukuna tabidir.',
     articleLabel: 'Madde',
     parties: {
       title: 'Sözleşme tarafı',
@@ -1865,7 +1865,7 @@ const COPY: Record<Lang, Copy> = {
         ],
         list: [
           'nLPD / GDPR kaydınız için, ödeme sırasında belirtilen kuruluş adına yayıncı tarafından yazılıp imzalanan yazılı bir yerel işleme beyanı;',
-          'internet erişimi olmadan iç ağınıza kurulabilen bir sürüm;',
+          'iç ağınız için hazırlanmış, internet erişimi gerektirmeyen bir sürüm ve kurulum için yazılı yardım;',
           'aracın kendi renkleriniz ve logonuzla kişiselleştirilmesi;',
           'bir iş günü içinde yanıt veren yazılı destek;',
           'lisans süresi boyunca güncellemeler ve yeni araçlar.',
@@ -1917,7 +1917,7 @@ const COPY: Record<Lang, Copy> = {
       {
         title: 'Fikri mülkiyet',
         paragraphs: [
-          'Kaynak kod, «VellumPDF» adı ve sitenin görsel kimliği yayıncının mülkiyetinde kalır. Lisans bir kullanım hakkı verir, mülkiyet devri değil. Bazı araçlar açık kaynak kütüphanelere dayanır — pdf-lib, pdf.js, qpdf ve Tesseract — kendi lisanslarına tabidir.',
+          'Yayıncı, VellumPDF’in kaynak kodunu GNU AGPL sürüm 3 lisansıyla yayımlar; bu kodun kullanımı, değiştirilmesi ve yeniden dağıtılması bu lisansa tabidir. Telif hakları yayıncıda kalır ve yayıncı kodu ticari bir lisansla da sunabilir. «VellumPDF» adı ve sitenin görsel kimliği yayıncının mülkiyetinde kalır ve AGPL lisansının kapsamında değildir. Cabinet lisansı yukarıda açıklanan hizmetlerle ilgilidir ve AGPL lisansının verdiği hakları kısıtlamaz. Bazı araçlar açık kaynak kütüphanelere dayanır — pdf-lib, pdf.js, qpdf ve Tesseract — kendi lisanslarına tabidir.',
           'Belgeleriniz size aittir: yayıncı, araçlarla işlediğiniz dosyalar üzerinde hiçbir hak elde etmez.',
         ],
       },
@@ -1946,7 +1946,7 @@ const COPY: Record<Lang, Copy> = {
     badge: 'Syarat dan ketentuan umum',
     title: 'Syarat dan ketentuan umum',
     subtitle:
-      'Versi 10 Agustus 2026. Ketentuan ini mengatur penggunaan situs vellumpdf.ch dan pembelian lisensi tahunan VellumPDF Cabinet; tunduk pada hukum Swiss.',
+      'Versi 26 Desember 2026. Ketentuan ini mengatur penggunaan situs vellumpdf.ch dan pembelian lisensi tahunan VellumPDF Cabinet; tunduk pada hukum Swiss.',
     articleLabel: 'Pasal',
     parties: {
       title: 'Pihak kontrak',
@@ -1984,7 +1984,7 @@ const COPY: Record<Lang, Copy> = {
         ],
         list: [
           'pernyataan tertulis pemrosesan lokal, ditulis dan ditandatangani oleh penerbit atas nama organisasi yang ditunjukkan saat pembayaran, untuk registrasi nLPD / RGPD Anda;',
-          'versi yang dapat dipasang di jaringan internal Anda, tanpa akses internet;',
+          'versi yang disiapkan untuk jaringan internal Anda, tanpa akses internet, dengan bantuan tertulis untuk pemasangan;',
           'personalisasi alat dengan warna dan logo Anda;',
           'dukungan tertulis, dengan respons dalam satu hari kerja;',
           'pembaruan dan alat baru selama masa berlaku lisensi.',
@@ -2036,7 +2036,7 @@ const COPY: Record<Lang, Copy> = {
       {
         title: 'Kekayaan intelektual',
         paragraphs: [
-          'Kode sumber, nama «VellumPDF», dan identitas visual situs tetap menjadi milik penerbit. Lisensi ini memberikan hak penggunaan, bukan pengalihan kepemilikan. Beberapa alat bergantung pada pustaka sumber terbuka — pdf-lib, pdf.js, qpdf, dan Tesseract — yang tunduk pada lisensinya masing-masing.',
+          'Penerbit merilis kode sumber VellumPDF di bawah lisensi GNU AGPL versi 3, yang mengatur penggunaan, modifikasi, dan distribusi ulang kode tersebut. Penerbit tetap memegang hak cipta dan juga dapat menawarkan kode tersebut dengan lisensi komersial. Nama «VellumPDF» dan identitas visual situs tetap menjadi milik penerbit dan tidak dicakup oleh lisensi AGPL. Lisensi Cabinet berkaitan dengan layanan yang dijelaskan di atas dan tidak membatasi hak yang diberikan oleh lisensi AGPL. Beberapa alat bergantung pada pustaka sumber terbuka — pdf-lib, pdf.js, qpdf, dan Tesseract — yang tunduk pada lisensinya masing-masing.',
           'Dokumen Anda tetap menjadi milik Anda: penerbit tidak memperoleh hak apa pun atas berkas yang Anda proses dengan alat-alat ini.',
         ],
       },
@@ -2065,7 +2065,7 @@ const COPY: Record<Lang, Copy> = {
     badge: 'Algemene voorwaarden',
     title: 'Algemene voorwaarden',
     subtitle:
-      'Versie van 10 augustus 2026. Deze voorwaarden regelen het gebruik van de site vellumpdf.ch en het afsluiten van de jaarlijkse VellumPDF Cabinet-licentie; ze zijn onderworpen aan Zwitsers recht.',
+      'Versie van 26 december 2026. Deze voorwaarden regelen het gebruik van de site vellumpdf.ch en het afsluiten van de jaarlijkse VellumPDF Cabinet-licentie; ze zijn onderworpen aan Zwitsers recht.',
     articleLabel: 'Artikel',
     parties: {
       title: 'Contractpartij',
@@ -2103,7 +2103,7 @@ const COPY: Record<Lang, Copy> = {
         ],
         list: [
           'een schriftelijke verklaring van lokale verwerking, opgesteld en ondertekend door de uitgever namens de organisatie die bij de betaling is opgegeven, bestemd voor uw nLPD-/AVG-register;',
-          'een installeerbare versie voor uw interne netwerk, zonder internettoegang;',
+          'een voor uw interne netwerk voorbereide versie, zonder internettoegang, met schriftelijke hulp bij de installatie;',
           'de aanpassing van de tool met uw kleuren en uw logo;',
           'schriftelijke ondersteuning, met antwoord binnen één werkdag;',
           'de updates en nieuwe tools gedurende de hele looptijd van de licentie.',
@@ -2155,7 +2155,7 @@ const COPY: Record<Lang, Copy> = {
       {
         title: 'Intellectuele eigendom',
         paragraphs: [
-          'De broncode, de naam «VellumPDF» en de visuele identiteit van de site blijven eigendom van de uitgever. De licentie verleent een gebruiksrecht, geen eigendomsoverdracht. Sommige tools steunen op opensourcebibliotheken — pdf-lib, pdf.js, qpdf en Tesseract — die onder hun eigen licenties vallen.',
+          'De uitgever publiceert de broncode van VellumPDF onder de licentie GNU AGPL, versie 3, die het gebruik, de wijziging en de verspreiding van die code regelt. De uitgever behoudt het auteursrecht en kan de code ook onder een commerciële licentie aanbieden. De naam «VellumPDF» en de visuele identiteit van de site blijven eigendom van de uitgever en vallen niet onder de AGPL. De Cabinet-licentie betreft de hierboven beschreven diensten en beperkt de rechten die de AGPL verleent niet. Sommige tools steunen op opensourcebibliotheken — pdf-lib, pdf.js, qpdf en Tesseract — die onder hun eigen licenties vallen.',
           'Uw documenten zijn van u: de uitgever verwerft geen enkel recht op de bestanden die u met de tools verwerkt.',
         ],
       },
@@ -2184,7 +2184,7 @@ const COPY: Record<Lang, Copy> = {
     badge: 'Điều khoản chung',
     title: 'Điều khoản chung',
     subtitle:
-      'Phiên bản ngày 10 tháng 8 năm 2026. Các điều khoản này quy định việc sử dụng trang web vellumpdf.ch và việc đăng ký giấy phép hằng năm VellumPDF Cabinet; chúng tuân theo pháp luật Thụy Sĩ.',
+      'Phiên bản ngày 26 tháng 12 năm 2026. Các điều khoản này quy định việc sử dụng trang web vellumpdf.ch và việc đăng ký giấy phép hằng năm VellumPDF Cabinet; chúng tuân theo pháp luật Thụy Sĩ.',
     articleLabel: 'Điều',
     parties: {
       title: 'Bên đối tác hợp đồng',
@@ -2222,7 +2222,7 @@ const COPY: Record<Lang, Copy> = {
         ],
         list: [
           'một giấy xác nhận bằng văn bản về việc xử lý cục bộ, do đơn vị xuất bản lập và ký theo tên tổ chức đã khai khi thanh toán, dùng cho sổ theo dõi xử lý dữ liệu nLPD / GDPR của bạn;',
-          'một phiên bản có thể cài đặt trên mạng nội bộ của bạn, không cần truy cập internet;',
+          'một phiên bản được chuẩn bị cho mạng nội bộ của bạn, không cần truy cập internet, kèm hỗ trợ cài đặt bằng văn bản;',
           'việc tùy chỉnh công cụ theo màu sắc và logo của bạn;',
           'hỗ trợ bằng văn bản, phản hồi trong vòng một ngày làm việc;',
           'các bản cập nhật và công cụ mới trong suốt thời hạn giấy phép.',
@@ -2274,7 +2274,7 @@ const COPY: Record<Lang, Copy> = {
       {
         title: 'Sở hữu trí tuệ',
         paragraphs: [
-          'Mã nguồn, tên gọi « VellumPDF » và bản sắc hình ảnh của trang web vẫn thuộc quyền sở hữu của đơn vị xuất bản. Giấy phép trao quyền sử dụng, không phải chuyển giao quyền sở hữu. Một số công cụ dựa trên các thư viện mã nguồn mở — pdf-lib, pdf.js, qpdf và Tesseract — tuân theo giấy phép riêng của mình.',
+          'Đơn vị xuất bản công bố mã nguồn của VellumPDF theo giấy phép GNU AGPL, phiên bản 3; giấy phép này điều chỉnh việc sử dụng, sửa đổi và phân phối lại mã nguồn đó. Đơn vị xuất bản giữ bản quyền và cũng có thể cung cấp mã nguồn theo giấy phép thương mại. Tên gọi « VellumPDF » và bản sắc hình ảnh của trang web vẫn thuộc quyền sở hữu của đơn vị xuất bản và không thuộc phạm vi của giấy phép AGPL. Giấy phép Cabinet liên quan đến các dịch vụ mô tả ở trên và không hạn chế các quyền mà giấy phép AGPL trao. Một số công cụ dựa trên các thư viện mã nguồn mở — pdf-lib, pdf.js, qpdf và Tesseract — tuân theo giấy phép riêng của mình.',
           'Tài liệu của bạn thuộc về bạn: đơn vị xuất bản không giành bất kỳ quyền nào đối với các tệp bạn xử lý bằng công cụ.',
         ],
       },

@@ -163,7 +163,7 @@ const fr: Dict = {
     legalNotice: 'Mentions légales',
     terms: 'Conditions générales',
     support: 'Soutenir VellumPDF',
-    sourceCode: 'Code source du moteur',
+    sourceCode: 'Code source',
   },
   common: {
     homeAria: 'VellumPDF — accueil',
@@ -242,7 +242,7 @@ const de: Dict = {
     legalNotice: 'Impressum',
     terms: 'AGB',
     support: 'VellumPDF unterstützen',
-    sourceCode: 'Quellcode der Engine',
+    sourceCode: 'Quellcode',
   },
   common: {
     homeAria: 'VellumPDF — Startseite',
@@ -320,7 +320,7 @@ const it: Dict = {
     legalNotice: 'Note legali',
     terms: 'Condizioni generali',
     support: 'Sostenere VellumPDF',
-    sourceCode: 'Codice sorgente del motore',
+    sourceCode: 'Codice sorgente',
   },
   common: {
     homeAria: 'VellumPDF — home',
@@ -401,7 +401,7 @@ const en: Dict = {
     legalNotice: 'Legal notice',
     terms: 'Terms & Conditions',
     support: 'Support VellumPDF',
-    sourceCode: 'Engine source code',
+    sourceCode: 'Source code',
   },
   common: {
     homeAria: 'VellumPDF — home',
@@ -480,7 +480,7 @@ const es: Dict = {
     legalNotice: 'Aviso legal',
     terms: 'Condiciones generales',
     support: 'Apoyar a VellumPDF',
-    sourceCode: 'Código fuente del motor',
+    sourceCode: 'Código fuente',
   },
   common: {
     homeAria: 'VellumPDF — inicio',
@@ -558,7 +558,7 @@ const pt: Dict = {
     legalNotice: 'Aviso legal',
     terms: 'Termos de uso',
     support: 'Apoiar o VellumPDF',
-    sourceCode: 'Código-fonte do motor',
+    sourceCode: 'Código-fonte',
   },
   common: {
     homeAria: 'VellumPDF — início',
@@ -636,7 +636,7 @@ const vi: Dict = {
     legalNotice: 'Thông tin pháp lý',
     terms: 'Điều khoản sử dụng',
     support: 'Ủng hộ VellumPDF',
-    sourceCode: 'Mã nguồn của bộ máy xử lý',
+    sourceCode: 'Mã nguồn',
   },
   common: {
     homeAria: 'VellumPDF — trang chủ',
@@ -714,7 +714,7 @@ const nl: Dict = {
     legalNotice: 'Juridische vermeldingen',
     terms: 'Gebruiksvoorwaarden',
     support: 'Steun VellumPDF',
-    sourceCode: 'Broncode van de motor',
+    sourceCode: 'Broncode',
   },
   common: {
     homeAria: 'VellumPDF — startpagina',
@@ -792,7 +792,7 @@ const id: Dict = {
     legalNotice: 'Ketentuan hukum',
     terms: 'Syarat dan ketentuan',
     support: 'Dukung VellumPDF',
-    sourceCode: 'Kode sumber mesin',
+    sourceCode: 'Kode sumber',
   },
   common: {
     homeAria: 'VellumPDF — beranda',
@@ -870,7 +870,7 @@ const tr: Dict = {
     legalNotice: 'Yasal uyarı',
     terms: 'Kullanım koşulları',
     support: 'VellumPDF’i destekleyin',
-    sourceCode: 'Motorun kaynak kodu',
+    sourceCode: 'Kaynak kodu',
   },
   common: {
     homeAria: 'VellumPDF — ana sayfa',
@@ -948,7 +948,7 @@ const pl: Dict = {
     legalNotice: 'Nota prawna',
     terms: 'Regulamin',
     support: 'Wesprzyj VellumPDF',
-    sourceCode: 'Kod źródłowy silnika',
+    sourceCode: 'Kod źródłowy',
   },
   common: {
     homeAria: 'VellumPDF — strona główna',
@@ -1025,7 +1025,7 @@ const zh: Dict = {
     legalNotice: '法律声明',
     terms: '使用条款',
     support: '支持 VellumPDF',
-    sourceCode: '引擎源代码',
+    sourceCode: '源代码',
   },
   common: {
     homeAria: 'VellumPDF——首页',
@@ -1103,7 +1103,7 @@ const ru: Dict = {
     legalNotice: 'Правовая информация',
     terms: 'Общие условия',
     support: 'Поддержать VellumPDF',
-    sourceCode: 'Исходный код движка',
+    sourceCode: 'Исходный код',
   },
   common: {
     homeAria: 'VellumPDF — главная страница',
@@ -1181,7 +1181,7 @@ const ko: Dict = {
     legalNotice: '법적 고지',
     terms: '이용 약관',
     support: 'VellumPDF 후원하기',
-    sourceCode: '엔진 소스 코드',
+    sourceCode: '소스 코드',
   },
   common: {
     homeAria: 'VellumPDF — 홈',
@@ -1259,7 +1259,7 @@ const uk: Dict = {
     legalNotice: 'Правова інформація',
     terms: 'Умови використання',
     support: 'Підтримати VellumPDF',
-    sourceCode: 'Вихідний код рушія',
+    sourceCode: 'Вихідний код',
   },
   common: {
     homeAria: 'VellumPDF — на головну',
@@ -1337,7 +1337,7 @@ const ja: Dict = {
     legalNotice: '法的表示',
     terms: '利用規約',
     support: 'VellumPDFを応援する',
-    sourceCode: 'エンジンのソースコード',
+    sourceCode: 'ソースコード',
   },
   common: {
     homeAria: 'VellumPDF — ホーム',
@@ -1414,7 +1414,7 @@ const th: Dict = {
     legalNotice: 'ข้อมูลทางกฎหมาย',
     terms: 'ข้อกำหนดและเงื่อนไข',
     support: 'สนับสนุน VellumPDF',
-    sourceCode: 'ซอร์สโค้ดของเอนจิน',
+    sourceCode: 'ซอร์สโค้ด',
   },
   common: {
     homeAria: 'VellumPDF — หน้าแรก',
@@ -1492,7 +1492,7 @@ const ar: Dict = {
     legalNotice: 'الإشعارات القانونية',
     terms: 'الشروط العامة',
     support: 'ادعم VellumPDF',
-    sourceCode: 'الشيفرة المصدرية للمحرك',
+    sourceCode: 'الشيفرة المصدرية',
   },
   common: {
     homeAria: 'VellumPDF — الرئيسية',
@@ -1570,7 +1570,7 @@ const hi: Dict = {
     legalNotice: 'क़ानूनी सूचना',
     terms: 'सामान्य शर्तें',
     support: 'VellumPDF का समर्थन करें',
-    sourceCode: 'इंजन का सोर्स कोड',
+    sourceCode: 'सोर्स कोड',
   },
   common: {
     homeAria: 'VellumPDF — मुखपृष्ठ',

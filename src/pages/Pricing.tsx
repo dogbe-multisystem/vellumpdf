@@ -92,8 +92,7 @@ const content: Record<Lang, PricingContent> = {
       subtitle: 'Licence annuelle. Le même contenu à chaque palier — seule la taille de votre structure change le prix.',
       features: [
         'Attestation écrite de traitement local, pour votre registre nLPD / RGPD',
-        'Application installable, utilisable hors connexion internet',
-        'Version installable sur votre réseau interne, sans accès internet',
+        'Version préparée pour votre réseau interne, sans accès internet, avec aide écrite à l’installation',
         'Vos couleurs et votre logo sur l’outil',
         'Support par écrit, réponse sous un jour ouvré',
         'Mises à jour et nouveaux outils inclus — livrés chaque trimestre pour la version réseau interne',
@@ -128,6 +127,10 @@ const content: Record<Lang, PricingContent> = {
       {
         q: 'Alors que vend exactement la licence Cabinet ?',
         a: 'Elle ne débloque aucune fonction : les outils sont déjà tous ouverts. Elle vend ce dont une organisation soumise au secret professionnel a besoin autour de l’outil — une attestation écrite qu’elle peut verser à son registre de traitement, une version qui tourne sur son propre réseau sans dépendre d’internet, sa charte graphique, et un interlocuteur qui répond par écrit.',
+      },
+      {
+        q: 'Puis-je installer VellumPDF moi-même, sans licence Cabinet ?',
+        a: 'Oui. Le code est publié sous la licence GNU AGPL, version 3 : vous pouvez l’installer et l’adapter gratuitement, en respectant cette licence. La licence Cabinet vous épargne ce travail et y ajoute l’attestation signée et le support par écrit. Pour intégrer VellumPDF à un produit dont le code reste fermé, écrivez-nous : une licence commerciale est possible.',
       },
       {
         q: 'Pourquoi une attestation a-t-elle de la valeur ?',
@@ -166,8 +169,7 @@ const content: Record<Lang, PricingContent> = {
       subtitle: 'Jahreslizenz. Derselbe Inhalt auf jeder Stufe — nur die Grösse Ihres Unternehmens ändert den Preis.',
       features: [
         'Schriftliche Bestätigung der lokalen Verarbeitung, für Ihr Verarbeitungsverzeichnis nach revDSG / DSGVO',
-        'Installierbare App, nutzbar ohne Internetverbindung',
-        'Installierbare Version für Ihr internes Netzwerk, ganz ohne Internetzugang',
+        'Für Ihr internes Netzwerk vorbereitete Version, ganz ohne Internetzugang, mit schriftlicher Installationshilfe',
         'Ihre Farben und Ihr Logo auf dem Werkzeug',
         'Support schriftlich, Antwort innerhalb eines Werktags',
         'Updates und neue Werkzeuge inklusive — für die interne Installation vierteljährlich geliefert',
@@ -202,6 +204,10 @@ const content: Record<Lang, PricingContent> = {
       {
         q: 'Was genau verkauft die Cabinet-Lizenz dann?',
         a: 'Sie schaltet keine einzige Funktion frei: Alle Werkzeuge stehen bereits offen zur Verfügung. Sie deckt vielmehr das ab, was eine dem Berufsgeheimnis unterstellte Organisation rund um das Werkzeug benötigt — eine schriftliche Bestätigung für Ihr Verarbeitungsverzeichnis, eine Version für den Betrieb im eigenen internen Netzwerk ohne Internetzugang, Ihre eigene Optik mit Logo sowie eine feste Ansprechperson, die schriftlich antwortet.',
+      },
+      {
+        q: 'Kann ich VellumPDF ohne Cabinet-Lizenz selbst installieren?',
+        a: 'Ja. Der Code ist unter der Lizenz GNU AGPL, Version 3, veröffentlicht: Sie können ihn kostenlos installieren und anpassen, sofern Sie diese Lizenz einhalten. Die Cabinet-Lizenz nimmt Ihnen diese Arbeit ab und umfasst zusätzlich die unterzeichnete Bestätigung und den schriftlichen Support. Möchten Sie VellumPDF in ein Produkt einbauen, dessen Code geschlossen bleibt, schreiben Sie uns: Eine kommerzielle Lizenz ist möglich.',
       },
       {
         q: 'Wieso hat eine solche Bestätigung überhaupt einen Wert?',
@@ -240,8 +246,7 @@ const content: Record<Lang, PricingContent> = {
       subtitle: 'Licenza annuale. Lo stesso contenuto per ogni livello — a cambiare è solo la dimensione della Sua struttura.',
       features: [
         'Attestazione scritta di trattamento locale, per il Suo registro nLPD / GDPR',
-        'Applicazione installabile, utilizzabile senza connessione a internet',
-        'Versione installabile sulla Sua rete interna, senza accesso a internet',
+        'Versione preparata per la Sua rete interna, senza accesso a internet, con assistenza scritta per l’installazione',
         'I Suoi colori e il Suo logo sullo strumento',
         'Supporto per iscritto, risposta entro un giorno lavorativo',
         'Aggiornamenti e nuovi strumenti inclusi — consegnati ogni trimestre per la versione su rete interna',
@@ -276,6 +281,10 @@ const content: Record<Lang, PricingContent> = {
       {
         q: 'Cosa vende esattamente allora la licenza Cabinet?',
         a: 'Non sblocca alcuna funzione: gli strumenti sono già tutti disponibili. Vende ciò di cui un’organizzazione soggetta al segreto professionale ha bisogno attorno allo strumento — un’attestazione scritta da inserire nel Suo registro dei trattamenti, una versione installabile sulla Sua rete interna senza bisogno di internet, la Sua immagine grafica con logo, e un referente che risponde per iscritto.',
+      },
+      {
+        q: 'Posso installare VellumPDF da solo, senza licenza Cabinet?',
+        a: 'Sì. Il codice è pubblicato con licenza GNU AGPL, versione 3: può installarlo e adattarlo gratuitamente, nel rispetto di tale licenza. La licenza Cabinet Le evita questo lavoro e aggiunge l’attestazione firmata e l’assistenza scritta. Per integrare VellumPDF in un prodotto il cui codice resta chiuso, ci scriva: è possibile una licenza commerciale.',
       },
       {
         q: 'Perché un’attestazione ha valore?',
@@ -314,8 +323,7 @@ const content: Record<Lang, PricingContent> = {
       subtitle: 'Annual license. Same content at every tier — only the size of your organization changes the price.',
       features: [
         'Written GDPR / Swiss FADP processing record, confirming local processing',
-        'Installable app, usable without an internet connection',
-        'Installable on your internal network, no internet access required',
+        'Version prepared for your internal network, no internet access required, with written installation help',
         'Your colors and your logo on the tool',
         'Written support, with replies within one business day',
         'Updates and new tools included — delivered quarterly for the internal-network version',
@@ -350,6 +358,10 @@ const content: Record<Lang, PricingContent> = {
       {
         q: 'So what does the VellumPDF Cabinet license actually sell?',
         a: 'It doesn’t unlock any feature — every tool is already open to everyone. It sells what an organization bound by professional confidentiality needs around the tool: a written processing record it can add to its compliance register, a version that runs on its own network without depending on the internet, its own branding, and a point of contact who replies in writing.',
+      },
+      {
+        q: 'Can I install VellumPDF myself, without a Cabinet license?',
+        a: 'Yes. The code is released under the GNU AGPL, version 3: you can install and adapt it for free, as long as you comply with that license. The Cabinet license saves you that work and adds the signed confirmation and written support. To build VellumPDF into a product whose code stays closed, write to us: a commercial license is possible.',
       },
       {
         q: 'Why does a processing record matter?',
@@ -388,8 +400,7 @@ const content: Record<Lang, PricingContent> = {
       subtitle: 'Licencia anual. El mismo contenido en cada nivel — solo el tamaño de su estructura cambia el precio.',
       features: [
         'Certificación escrita de procesamiento local, para su registro nLPD / RGPD',
-        'Aplicación instalable, utilizable sin conexión a internet',
-        'Versión instalable en su red interna, sin acceso a internet',
+        'Versión preparada para su red interna, sin acceso a internet, con ayuda por escrito para la instalación',
         'Sus colores y su logotipo en la herramienta',
         'Soporte por escrito, respuesta en un día laborable',
         'Actualizaciones y nuevas herramientas incluidas — entregadas cada trimestre para la versión de red interna',
@@ -424,6 +435,10 @@ const content: Record<Lang, PricingContent> = {
       {
         q: 'Entonces, ¿qué vende exactamente la licencia Cabinet?',
         a: 'No desbloquea ninguna función: todas las herramientas ya están abiertas. Vende lo que una organización sujeta al secreto profesional necesita alrededor de la herramienta — una certificación escrita que puede incorporar a su registro de tratamiento, una versión que funciona en su propia red sin depender de internet, su identidad gráfica, y un interlocutor que responde por escrito.',
+      },
+      {
+        q: '¿Puedo instalar VellumPDF por mi cuenta, sin licencia Cabinet?',
+        a: 'Sí. El código está publicado bajo la licencia GNU AGPL, versión 3: puede instalarlo y adaptarlo gratis, respetando esa licencia. La licencia Cabinet le ahorra ese trabajo y añade la certificación firmada y el soporte por escrito. Para integrar VellumPDF en un producto cuyo código siga cerrado, escríbanos: es posible una licencia comercial.',
       },
       {
         q: '¿Por qué tiene valor una certificación?',
@@ -462,8 +477,7 @@ const content: Record<Lang, PricingContent> = {
       subtitle: 'Licença anual. O mesmo conteúdo em cada nível — só o tamanho da sua estrutura muda o preço.',
       features: [
         'Declaração escrita de processamento local, para o seu registro nLPD / RGPD',
-        'Aplicativo instalável, utilizável sem conexão à internet',
-        'Versão instalável na sua rede interna, sem acesso à internet',
+        'Versão preparada para a sua rede interna, sem acesso à internet, com ajuda por escrito na instalação',
         'As suas cores e o seu logotipo na ferramenta',
         'Suporte por escrito, resposta em um dia útil',
         'Atualizações e novas ferramentas incluídas — entregues a cada trimestre para a versão de rede interna',
@@ -498,6 +512,10 @@ const content: Record<Lang, PricingContent> = {
       {
         q: 'Então, o que exatamente a licença Cabinet vende?',
         a: 'Ela não desbloqueia nenhuma função: todas as ferramentas já estão abertas. Ela vende o que uma organização sujeita ao sigilo profissional precisa em torno da ferramenta — uma declaração escrita que pode ser incluída no seu registro de tratamentos, uma versão que funciona na sua própria rede sem depender da internet, a sua identidade visual e um interlocutor que responde por escrito.',
+      },
+      {
+        q: 'Posso instalar o VellumPDF por conta própria, sem licença Cabinet?',
+        a: 'Sim. O código é publicado sob a licença GNU AGPL, versão 3: você pode instalá-lo e adaptá-lo gratuitamente, respeitando essa licença. A licença Cabinet poupa esse trabalho e acrescenta a declaração assinada e o suporte por escrito. Para integrar o VellumPDF a um produto cujo código permaneça fechado, escreva para nós: uma licença comercial é possível.',
       },
       {
         q: 'Por que uma declaração tem valor?',
@@ -536,8 +554,7 @@ const content: Record<Lang, PricingContent> = {
       subtitle: 'वार्षिक लाइसेंस। हर स्तर पर वही सामग्री — सिर्फ़ आपकी संस्था का आकार कीमत बदलता है।',
       features: [
         'आपके nLPD / GDPR रजिस्टर के लिए स्थानीय प्रोसेसिंग का लिखित सत्यापन पत्र',
-        'इंस्टॉल होने वाला ऐप, इंटरनेट कनेक्शन के बिना भी इस्तेमाल योग्य',
-        'आपके आंतरिक नेटवर्क पर इंस्टॉल होने वाला संस्करण, इंटरनेट पहुँच के बिना',
+        'आपके आंतरिक नेटवर्क के लिए तैयार किया गया संस्करण, इंटरनेट पहुँच के बिना, इंस्टॉल करने में लिखित सहायता के साथ',
         'टूल पर आपके रंग और आपका लोगो',
         'लिखित सहायता, एक कार्य-दिवस के भीतर उत्तर',
         'अपडेट और नए टूल शामिल — आंतरिक नेटवर्क संस्करण के लिए हर तिमाही भेजे जाते हैं',
@@ -572,6 +589,10 @@ const content: Record<Lang, PricingContent> = {
       {
         q: 'तो Cabinet लाइसेंस असल में क्या बेचता है?',
         a: 'वह कोई फ़ीचर नहीं खोलता: टूल पहले से सब खुले हैं। वह वह बेचता है जिसकी पेशेवर गोपनीयता से बंधे संगठन को टूल के इर्द-गिर्द ज़रूरत है — एक लिखित सत्यापन पत्र जिसे वह अपने प्रोसेसिंग रजिस्टर में जोड़ सके, एक संस्करण जो इंटरनेट पर निर्भर हुए बिना उसके अपने नेटवर्क पर चले, उसकी ग्राफ़िक पहचान, और एक संपर्क जो लिखित में जवाब दे।',
+      },
+      {
+        q: 'क्या मैं Cabinet लाइसेंस के बिना VellumPDF खुद इंस्टॉल कर सकता हूँ?',
+        a: 'हाँ। कोड GNU AGPL लाइसेंस, संस्करण 3 के तहत प्रकाशित है: इस लाइसेंस का पालन करते हुए आप इसे मुफ़्त में इंस्टॉल और अनुकूलित कर सकते हैं। Cabinet लाइसेंस आपको इस काम से बचाता है और हस्ताक्षरित सत्यापन पत्र तथा लिखित सहायता जोड़ता है। VellumPDF को किसी ऐसे उत्पाद में जोड़ने के लिए जिसका कोड बंद रहे, हमें लिखें: व्यावसायिक लाइसेंस संभव है।',
       },
       {
         q: 'सत्यापन पत्र का मूल्य क्यों है?',
@@ -610,8 +631,7 @@ const content: Record<Lang, PricingContent> = {
       subtitle: 'ترخيص سنوي. المحتوى نفسه في كل شريحة — وحجم جهتك وحده يغيّر السعر.',
       features: [
         'شهادة مكتوبة بالمعالجة المحلية، لسجلك وفق nLPD / GDPR',
-        'تطبيق قابل للتثبيت، يعمل دون اتصال بالإنترنت',
-        'نسخة قابلة للتثبيت على شبكتك الداخلية، دون وصول إلى الإنترنت',
+        'نسخة مُعدّة لشبكتك الداخلية، دون وصول إلى الإنترنت، مع مساعدة مكتوبة في التثبيت',
         'ألوانك وشعارك على الأداة',
         'دعم مكتوب، مع رد خلال يوم عمل',
         'التحديثات والأدوات الجديدة مشمولة — وتُسلَّم كل فصل لنسخة الشبكة الداخلية',
@@ -646,6 +666,10 @@ const content: Record<Lang, PricingContent> = {
       {
         q: 'فماذا تبيع رخصة Cabinet بالضبط؟',
         a: 'لا تفتح أي ميزة: فالأدوات كلها مفتوحة بالفعل. إنها تبيع ما تحتاجه جهة خاضعة للسر المهني حول الأداة — شهادة مكتوبة يمكنها أن تضيفها إلى سجل معالجاتها، ونسخة تعمل على شبكتها الخاصة دون الاعتماد على الإنترنت، وهويتها البصرية، ومحاورًا يردّ كتابةً.',
+      },
+      {
+        q: 'هل يمكنني تثبيت VellumPDF بنفسي دون رخصة Cabinet؟',
+        a: 'نعم. الشيفرة منشورة بموجب رخصة GNU AGPL، الإصدار 3: يمكنك تثبيتها وتكييفها مجانًا مع الالتزام بهذه الرخصة. توفّر عليك رخصة Cabinet هذا العمل، وتضيف الشهادة الموقّعة والدعم المكتوب. ولدمج VellumPDF في منتج تبقى شيفرته مغلقة، راسلنا: يمكن منح رخصة تجارية.',
       },
       {
         q: 'لماذا تكون للشهادة قيمة؟',
@@ -684,8 +708,7 @@ const content: Record<Lang, PricingContent> = {
       subtitle: 'ใบอนุญาตรายปี เนื้อหาเดียวกันในทุกระดับ มีเพียงขนาดขององค์กรที่เปลี่ยนราคา',
       features: [
         'ใบรับรองเป็นลายลักษณ์อักษรว่าประมวลผลในเครื่อง สำหรับทะเบียน nLPD / GDPR ของคุณ',
-        'แอปพลิเคชันที่ติดตั้งได้ ใช้งานได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ต',
-        'เวอร์ชันที่ติดตั้งบนเครือข่ายภายในของคุณ โดยไม่ต้องเข้าถึงอินเทอร์เน็ต',
+        'เวอร์ชันที่จัดเตรียมไว้สำหรับเครือข่ายภายในของคุณ โดยไม่ต้องเข้าถึงอินเทอร์เน็ต พร้อมความช่วยเหลือในการติดตั้งเป็นลายลักษณ์อักษร',
         'สีและโลโก้ของคุณบนเครื่องมือ',
         'การสนับสนุนเป็นลายลักษณ์อักษร ตอบภายในหนึ่งวันทำการ',
         'รวมการอัปเดตและเครื่องมือใหม่ ส่งมอบทุกไตรมาสสำหรับเวอร์ชันเครือข่ายภายใน',
@@ -720,6 +743,10 @@ const content: Record<Lang, PricingContent> = {
       {
         q: 'แล้วใบอนุญาต Cabinet ขายอะไรกันแน่',
         a: 'ไม่ได้ปลดล็อกฟังก์ชันใด เพราะเครื่องมือเปิดให้ใช้ทั้งหมดอยู่แล้ว สิ่งที่ขายคือสิ่งที่องค์กรซึ่งต้องรักษาความลับทางวิชาชีพต้องการรอบ ๆ เครื่องมือ ได้แก่ ใบรับรองเป็นลายลักษณ์อักษรที่นำไปเก็บในทะเบียนการประมวลผลได้ เวอร์ชันที่ทำงานบนเครือข่ายของตนเองโดยไม่ต้องพึ่งอินเทอร์เน็ต อัตลักษณ์ภาพขององค์กร และผู้ติดต่อที่ตอบเป็นลายลักษณ์อักษร',
+      },
+      {
+        q: 'ฉันติดตั้ง VellumPDF เองโดยไม่มีใบอนุญาต Cabinet ได้หรือไม่',
+        a: 'ได้ โค้ดเผยแพร่ภายใต้ใบอนุญาต GNU AGPL เวอร์ชัน 3 คุณติดตั้งและปรับแต่งได้ฟรีโดยปฏิบัติตามใบอนุญาตนี้ ใบอนุญาต Cabinet ช่วยให้คุณไม่ต้องทำงานส่วนนี้เอง และเพิ่มใบรับรองที่ลงนามแล้วกับการสนับสนุนเป็นลายลักษณ์อักษร หากต้องการนำ VellumPDF ไปรวมในผลิตภัณฑ์ที่ไม่เปิดเผยโค้ด โปรดเขียนถึงเรา เราสามารถให้ใบอนุญาตเชิงพาณิชย์ได้',
       },
       {
         q: 'ทำไมใบรับรองจึงมีคุณค่า',
@@ -758,8 +785,7 @@ const content: Record<Lang, PricingContent> = {
       subtitle: '年間ライセンスです。どの段階でも内容は同じで、組織の規模によってだけ、料金が変わります。',
       features: [
         'ローカル処理の書面による宣言書。スイス連邦データ保護法（nLPD）／GDPRの処理記録に使えます',
-        'インストールして使えるアプリ。インターネットに接続しなくても使えます',
-        '社内ネットワークにインストールできる版。インターネットへのアクセスは不要です',
+        '社内ネットワーク向けに準備した版。インターネットへのアクセスは不要で、書面での導入支援が付きます',
         '貴社の色とロゴを、ツールに反映できます',
         '書面でのサポート。営業日1日以内にお返事します',
         'アップデートと新しいツールを含みます。社内ネットワーク版には、四半期ごとにお届けします',
@@ -794,6 +820,10 @@ const content: Record<Lang, PricingContent> = {
       {
         q: 'では、Cabinetライセンスは、具体的に何を売っているのですか？',
         a: '機能は何も解除しません。すべてのツールは、すでに開かれています。販売しているのは、守秘義務を負う組織が、ツールの周りに必要とするものです。処理記録に添付できる書面の宣言書、インターネットに依存せず、ご自身のネットワーク内で動く版、貴社のビジュアルアイデンティティ、そして書面で答えてくれる窓口です。',
+      },
+      {
+        q: 'Cabinetライセンスなしで、自分でVellumPDFをインストールできますか？',
+        a: 'はい。コードはGNU AGPLバージョン3で公開されており、このライセンスを守れば、無料でインストールし、調整できます。Cabinetライセンスは、その手間を省き、署名入りの宣言書と書面でのサポートを加えるものです。コードを公開しない製品にVellumPDFを組み込む場合は、ご連絡ください。商用ライセンスをご用意できます。',
       },
       {
         q: 'なぜ、宣言書に価値があるのですか？',
@@ -832,8 +862,7 @@ const content: Record<Lang, PricingContent> = {
       subtitle: 'Річна ліцензія. Однаковий набір можливостей на кожному рівні: ціна залежить лише від розміру Вашої організації.',
       features: [
         'Письмова довідка про локальну обробку для Вашого реєстру nLPD / GDPR',
-        'Застосунок, який можна встановити й користуватися ним без підключення до інтернету',
-        'Версія для встановлення у Вашій внутрішній мережі, без доступу до інтернету',
+        'Версія, підготовлена для Вашої внутрішньої мережі, без доступу до інтернету, з письмовою допомогою під час встановлення',
         'Ваші кольори та Ваш логотип в інструменті',
         'Письмова підтримка, відповідь протягом одного робочого дня',
         'Оновлення та нові інструменти включено: для версії внутрішньої мережі вони надходять щокварталу',
@@ -868,6 +897,10 @@ const content: Record<Lang, PricingContent> = {
       {
         q: 'Що ж тоді саме продає ліцензія Cabinet?',
         a: 'Вона не відкриває жодної функції: усі інструменти вже доступні. Вона пропонує те, що потрібно організації, яка зобовʼязана дотримуватися професійної таємниці, навколо самого інструмента: письмову довідку, яку можна додати до Вашого реєстру обробки даних, версію, що працює у Вашій власній мережі без залежності від інтернету, Вашу візуальну ідентичність і співрозмовника, який відповідає письмово.',
+      },
+      {
+        q: 'Чи можна встановити VellumPDF самостійно, без ліцензії Cabinet?',
+        a: 'Так. Код опубліковано за ліцензією GNU AGPL версії 3: Ви можете безкоштовно встановити й адаптувати його, дотримуючись цієї ліцензії. Ліцензія Cabinet позбавляє Вас цієї роботи й додає підписану довідку та письмову підтримку. Щоб вбудувати VellumPDF у продукт із закритим кодом, напишіть нам: можлива комерційна ліцензія.',
       },
       {
         q: 'Чому довідка має цінність?',
@@ -906,8 +939,7 @@ const content: Record<Lang, PricingContent> = {
       subtitle: '연간 라이선스입니다. 모든 등급의 구성은 같으며, 조직 규모에 따라 가격만 달라집니다.',
       features: [
         'nLPD / GDPR 처리 기록부에 넣을 수 있는, 로컬 처리에 관한 서면 확인서',
-        '인터넷 연결 없이 사용할 수 있는 설치형 앱',
-        '인터넷에 접속하지 않는 내부 네트워크에 설치하는 버전',
+        '인터넷에 접속하지 않는 내부 네트워크용으로 준비된 버전, 서면 설치 지원 포함',
         '도구에 적용되는 조직의 색상과 로고',
         '서면 지원, 영업일 기준 하루 안에 답변',
         '업데이트와 새 도구 포함 — 내부 네트워크 버전에는 분기마다 제공',
@@ -942,6 +974,10 @@ const content: Record<Lang, PricingContent> = {
       {
         q: '그렇다면 Cabinet 라이선스는 정확히 무엇을 판매하나요?',
         a: '어떤 기능도 잠금 해제하지 않습니다. 모든 도구가 이미 열려 있습니다. 라이선스가 제공하는 것은 직업상 비밀 유지 의무가 있는 조직이 도구 주변에서 필요로 하는 것들입니다: 처리 기록부에 포함할 수 있는 서면 확인서, 인터넷에 의존하지 않고 자체 네트워크에서 작동하는 버전, 조직의 시각적 정체성, 그리고 서면으로 답변하는 담당자입니다.',
+      },
+      {
+        q: 'Cabinet 라이선스 없이 VellumPDF를 직접 설치할 수 있나요?',
+        a: '네. 코드는 GNU AGPL 버전 3 라이선스로 공개되어 있어, 이 라이선스를 준수하면 무료로 설치하고 수정할 수 있습니다. Cabinet 라이선스는 그 작업을 대신해 드리고 서명된 확인서와 서면 지원을 더해 드립니다. 코드를 공개하지 않는 제품에 VellumPDF를 통합하려면 저희에게 문의해 주세요. 상용 라이선스가 가능합니다.',
       },
       {
         q: '확인서는 왜 가치가 있나요?',
@@ -980,8 +1016,7 @@ const content: Record<Lang, PricingContent> = {
       subtitle: 'Годовая лицензия. На каждом уровне одно и то же содержание — цену меняет только размер вашей организации.',
       features: [
         'Письменное подтверждение локальной обработки для вашего реестра nLPD / GDPR',
-        'Устанавливаемое приложение, которым можно пользоваться без подключения к интернету',
-        'Версия для установки во внутренней сети, без доступа в интернет',
+        'Версия, подготовленная для внутренней сети, без доступа в интернет, с письменной помощью при установке',
         'ваши цвета и ваш логотип на инструменте',
         'Поддержка в письменном виде, ответ в течение одного рабочего дня',
         'Обновления и новые инструменты включены — для версии во внутренней сети поставляются каждый квартал',
@@ -1016,6 +1051,10 @@ const content: Record<Lang, PricingContent> = {
       {
         q: 'Что же именно продаёт лицензия Cabinet?',
         a: 'Она не открывает никаких функций: все инструменты и так открыты. Она продаёт то, что нужно организации, связанной профессиональной тайной, вокруг инструмента, — письменное подтверждение, которое можно приобщить к реестру обработки данных, версию, работающую в собственной сети без зависимости от интернета, фирменный стиль и собеседника, который отвечает в письменном виде.',
+      },
+      {
+        q: 'Можно ли установить VellumPDF самостоятельно, без лицензии Cabinet?',
+        a: 'Да. Код опубликован по лицензии GNU AGPL версии 3: его можно бесплатно установить и доработать, соблюдая эту лицензию. Лицензия Cabinet избавляет от этой работы и добавляет подписанное подтверждение и письменную поддержку. Чтобы встроить VellumPDF в продукт с закрытым кодом, напишите нам: возможна коммерческая лицензия.',
       },
       {
         q: 'Чем ценно такое подтверждение?',
@@ -1054,8 +1093,7 @@ const content: Record<Lang, PricingContent> = {
       subtitle: '年度许可。每一档的内容都相同——只有您机构的规模会影响价格。',
       features: [
         '本地处理的书面证明，供您的 nLPD / GDPR 记录册使用',
-        '可安装的应用，无需联网即可使用',
-        '可安装在您内部网络上的版本，无需访问互联网',
+        '为您的内部网络准备好的版本，无需访问互联网，并附书面安装协助',
         '工具上使用您的配色和标志',
         '书面支持，一个工作日内回复',
         '包含更新和新工具——内部网络版本按季度交付',
@@ -1090,6 +1128,10 @@ const content: Record<Lang, PricingContent> = {
       {
         q: '那么 Cabinet 许可证究竟卖的是什么？',
         a: '它不会解锁任何功能：所有工具本来就都是开放的。它出售的，是一家受职业保密义务约束的机构在工具之外所需要的东西——一份可以归入其处理记录册的书面证明、一个在自己的内部网络上运行而不依赖互联网的版本、它自己的视觉形象，以及一位以书面方式回复的联系人。',
+      },
+      {
+        q: '没有 Cabinet 许可证，我可以自己安装 VellumPDF 吗？',
+        a: '可以。代码以 GNU AGPL 第 3 版许可证发布：只要遵守该许可证，您就可以免费安装和修改。Cabinet 许可证为您省去这项工作，并附加经签署的证明和书面支持。如需将 VellumPDF 集成到不公开代码的产品中，请写信给我们：可以提供商业许可证。',
       },
       {
         q: '为什么证明有价值？',
@@ -1128,8 +1170,7 @@ const content: Record<Lang, PricingContent> = {
       subtitle: 'Licencja roczna. Ta sama zawartość na każdym poziomie — tylko wielkość Twojej struktury zmienia cenę.',
       features: [
         'Pisemne oświadczenie o lokalnym przetwarzaniu, do Twojego rejestru nLPD / RODO',
-        'Instalowalna aplikacja, działająca bez połączenia z internetem',
-        'Wersja instalowalna w Twojej sieci wewnętrznej, bez dostępu do internetu',
+        'Wersja przygotowana dla Twojej sieci wewnętrznej, bez dostępu do internetu, z pisemną pomocą przy instalacji',
         'Twoje kolory i logo w narzędziu',
         'Wsparcie na piśmie, odpowiedź w ciągu jednego dnia roboczego',
         'Aktualizacje i nowe narzędzia w zestawie — dostarczane co kwartał dla wersji sieci wewnętrznej',
@@ -1164,6 +1205,10 @@ const content: Record<Lang, PricingContent> = {
       {
         q: 'Więc co dokładnie sprzedaje licencja Cabinet?',
         a: 'Nie odblokowuje żadnej funkcji: wszystkie narzędzia są już otwarte. Sprzedaje to, czego potrzebuje organizacja objęta tajemnicą zawodową wokół narzędzia — pisemne oświadczenie, które można włączyć do Twojego rejestru czynności przetwarzania, wersję działającą w Twojej własnej sieci bez zależności od internetu, Twoją identyfikację wizualną oraz rozmówcę, który odpowiada na piśmie.',
+      },
+      {
+        q: 'Czy mogę samodzielnie zainstalować VellumPDF, bez licencji Cabinet?',
+        a: 'Tak. Kod jest opublikowany na licencji GNU AGPL w wersji 3: możesz go bezpłatnie zainstalować i dostosować, przestrzegając tej licencji. Licencja Cabinet oszczędza Ci tej pracy oraz dodaje podpisane oświadczenie i pisemne wsparcie. Aby włączyć VellumPDF do produktu z zamkniętym kodem, napisz do nas: możliwa jest licencja komercyjna.',
       },
       {
         q: 'Dlaczego oświadczenie ma wartość?',
@@ -1202,8 +1247,7 @@ const content: Record<Lang, PricingContent> = {
       subtitle: 'Yıllık lisans. Her düzeyde aynı içerik — yalnızca kuruluşunuzun büyüklüğü fiyatı değiştirir.',
       features: [
         'nLPD / GDPR kaydınız için yazılı yerel işleme beyanı',
-        'İnternet bağlantısı olmadan kullanılabilen, kurulabilir uygulama',
-        'İnternet erişimi olmadan iç ağınıza kurulabilen sürüm',
+        'İç ağınız için hazırlanmış, internet erişimi gerektirmeyen sürüm, kurulum için yazılı yardımla birlikte',
         'Araçta kendi renkleriniz ve logonuz',
         'Yazılı destek, bir iş günü içinde yanıt',
         'Güncellemeler ve yeni araçlar dahil — iç ağ sürümü için her çeyrekte teslim edilir',
@@ -1238,6 +1282,10 @@ const content: Record<Lang, PricingContent> = {
       {
         q: 'Peki Cabinet lisansı tam olarak ne satıyor?',
         a: 'Hiçbir işlevin kilidini açmaz: tüm araçlar zaten açık. Mesleki sır yükümlülüğüne tabi bir kuruluşun araç etrafında ihtiyaç duyduğu şeyi satar — işleme kaydınıza eklenebilecek yazılı bir beyan, internete bağlı olmadan kendi ağınızda çalışan bir sürüm, görsel kimliğiniz ve yazılı olarak yanıt veren bir muhatap.',
+      },
+      {
+        q: 'Cabinet lisansı olmadan VellumPDF’i kendim kurabilir miyim?',
+        a: 'Evet. Kod GNU AGPL sürüm 3 lisansıyla yayımlanmıştır: bu lisansa uyarak kodu ücretsiz kurabilir ve uyarlayabilirsiniz. Cabinet lisansı sizi bu işten kurtarır, imzalı beyanı ve yazılı desteği ekler. VellumPDF’i kodu kapalı kalan bir ürüne eklemek için bize yazın: ticari lisans mümkündür.',
       },
       {
         q: 'Bir beyanın neden değeri var?',
@@ -1276,8 +1324,7 @@ const content: Record<Lang, PricingContent> = {
       subtitle: 'Lisensi tahunan. Isi yang sama di setiap tingkat — hanya ukuran struktur Anda yang mengubah harga.',
       features: [
         'Pernyataan tertulis pemrosesan lokal, untuk registrasi nLPD / RGPD Anda',
-        'Aplikasi yang dapat dipasang, dapat digunakan tanpa koneksi internet',
-        'Versi yang dapat dipasang di jaringan internal Anda, tanpa akses internet',
+        'Versi yang disiapkan untuk jaringan internal Anda, tanpa akses internet, dengan bantuan tertulis untuk pemasangan',
         'Warna dan logo Anda sendiri pada alat',
         'Dukungan tertulis, respons dalam satu hari kerja',
         'Pembaruan dan alat baru termasuk — dikirim setiap kuartal untuk versi jaringan internal',
@@ -1312,6 +1359,10 @@ const content: Record<Lang, PricingContent> = {
       {
         q: 'Jadi, apa sebenarnya yang dijual lisensi Cabinet?',
         a: 'Lisensi ini tidak membuka fungsi apa pun: semua alat sudah terbuka. Lisensi ini menjual apa yang diperlukan organisasi yang tunduk pada kerahasiaan profesional di sekitar alat — pernyataan tertulis yang dapat dimasukkan ke dalam registrasi pemrosesan Anda, versi yang berjalan di jaringan Anda sendiri tanpa bergantung pada internet, identitas visual Anda, dan kontak yang merespons secara tertulis.',
+      },
+      {
+        q: 'Bisakah saya memasang VellumPDF sendiri, tanpa lisensi Cabinet?',
+        a: 'Ya. Kodenya dirilis di bawah lisensi GNU AGPL versi 3: Anda dapat memasang dan menyesuaikannya secara gratis dengan mematuhi lisensi tersebut. Lisensi Cabinet menghemat pekerjaan itu dan menambahkan pernyataan yang ditandatangani serta dukungan tertulis. Untuk mengintegrasikan VellumPDF ke dalam produk yang kodenya tetap tertutup, hubungi kami secara tertulis: lisensi komersial dimungkinkan.',
       },
       {
         q: 'Mengapa sebuah pernyataan memiliki nilai?',
@@ -1350,8 +1401,7 @@ const content: Record<Lang, PricingContent> = {
       subtitle: 'Jaarlijkse licentie. Dezelfde inhoud op elk niveau — alleen de grootte van uw organisatie bepaalt de prijs.',
       features: [
         'Schriftelijke verklaring van lokale verwerking, voor uw verwerkingsregister nLPD / AVG',
-        'Installeerbare app, te gebruiken zonder internetverbinding',
-        'Installeerbare versie voor uw interne netwerk, zonder internettoegang',
+        'Voor uw interne netwerk voorbereide versie, zonder internettoegang, met schriftelijke hulp bij de installatie',
         'Uw kleuren en uw logo op de tool',
         'Schriftelijke ondersteuning, antwoord binnen een werkdag',
         'Updates en nieuwe tools inbegrepen — elk kwartaal geleverd voor de versie voor het interne netwerk',
@@ -1386,6 +1436,10 @@ const content: Record<Lang, PricingContent> = {
       {
         q: 'Wat verkoopt de Cabinet-licentie dan precies?',
         a: 'Ze ontgrendelt geen enkele functie: alle tools staan al open. Ze biedt wat een organisatie met een beroepsgeheim rond de tool nodig heeft — een schriftelijke verklaring die u aan uw verwerkingsregister kunt toevoegen, een versie die op uw eigen netwerk draait zonder van internet afhankelijk te zijn, uw eigen huisstijl, en een aanspreekpunt dat schriftelijk antwoordt.',
+      },
+      {
+        q: 'Kan ik VellumPDF zelf installeren, zonder Cabinet-licentie?',
+        a: 'Ja. De code is gepubliceerd onder de licentie GNU AGPL, versie 3: u kunt hem gratis installeren en aanpassen, zolang u die licentie naleeft. De Cabinet-licentie bespaart u dat werk en voegt de ondertekende verklaring en schriftelijke ondersteuning toe. Wilt u VellumPDF inbouwen in een product waarvan de code gesloten blijft, schrijf ons dan: een commerciële licentie is mogelijk.',
       },
       {
         q: 'Waarom heeft een verklaring waarde?',
@@ -1424,8 +1478,7 @@ const content: Record<Lang, PricingContent> = {
       subtitle: 'Giấy phép hằng năm. Cùng một nội dung ở mọi mức — chỉ quy mô tổ chức của bạn làm thay đổi giá.',
       features: [
         'Xác nhận bằng văn bản về việc xử lý cục bộ, dùng cho sổ theo dõi xử lý dữ liệu nLPD / GDPR của bạn',
-        'Ứng dụng có thể cài đặt, dùng được khi không có kết nối internet',
-        'Phiên bản cài đặt trên mạng nội bộ của bạn, không cần truy cập internet',
+        'Phiên bản được chuẩn bị cho mạng nội bộ của bạn, không cần truy cập internet, kèm hỗ trợ cài đặt bằng văn bản',
         'Màu sắc và logo của bạn trên công cụ',
         'Hỗ trợ bằng văn bản, phản hồi trong vòng một ngày làm việc',
         'Bao gồm cập nhật và công cụ mới — được giao mỗi quý cho phiên bản mạng nội bộ',
@@ -1460,6 +1513,10 @@ const content: Record<Lang, PricingContent> = {
       {
         q: 'Vậy giấy phép Cabinet thực sự bán cái gì?',
         a: 'Nó không mở khóa bất kỳ tính năng nào: mọi công cụ đều đã sẵn sàng cho tất cả. Nó bán những gì một tổ chức phải giữ bí mật nghề nghiệp cần đến xung quanh công cụ — một xác nhận bằng văn bản mà bạn có thể đưa vào sổ theo dõi xử lý dữ liệu, một phiên bản chạy trên mạng riêng của bạn mà không phụ thuộc internet, bộ nhận diện thương hiệu riêng, và một đầu mối liên hệ trả lời bằng văn bản.',
+      },
+      {
+        q: 'Tôi có thể tự cài đặt VellumPDF mà không cần giấy phép Cabinet không?',
+        a: 'Có. Mã nguồn được công bố theo giấy phép GNU AGPL, phiên bản 3: bạn có thể cài đặt và điều chỉnh miễn phí, miễn là tuân thủ giấy phép này. Giấy phép Cabinet giúp bạn không phải làm việc đó, đồng thời bổ sung xác nhận có chữ ký và hỗ trợ bằng văn bản. Để tích hợp VellumPDF vào một sản phẩm có mã nguồn đóng, hãy viết cho chúng tôi: có thể cấp giấy phép thương mại.',
       },
       {
         q: 'Vì sao một giấy xác nhận lại có giá trị?',
