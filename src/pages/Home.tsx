@@ -1270,14 +1270,11 @@ export default function Home() {
         </Suspense>
         {/* Le canvas 3D est opaque et se pose par-dessus le voile dessiné dans
             HeroArt : ce second voile, peint après lui, garde le texte lisible
-            que la scène 3D soit chargée ou non. */}
+            que la scène 3D soit chargée ou non. Dégradé dans index.css, plus
+            dense sur téléphone où le texte passe devant les feuillets. */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 h-full w-full"
-          style={{
-            background:
-              'linear-gradient(to right, rgba(13,36,26,0.97) 0%, rgba(13,36,26,0.82) 42%, rgba(13,36,26,0.18) 70%, rgba(13,36,26,0.05) 100%)',
-          }}
+          className="hero-voile pointer-events-none absolute inset-0 h-full w-full"
         />
         </div>
         <div className="relative mx-auto w-full max-w-6xl px-4 py-20 md:py-28">

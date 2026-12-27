@@ -220,6 +220,28 @@
 /* Décor du héros (Home.tsx) : feuillets, image de repli et voile en miroir. */
 [dir='rtl'] .hero-decor { transform: scaleX(-1); }
 
+/* Voile du héros (Home.tsx). Sur écran large, les feuillets 3D restent à droite
+   du texte et le voile s'efface vers eux. Sur téléphone et petite tablette, le
+   texte occupe toute la largeur et passe devant : la phrase dorée et la fin du
+   sous-titre étaient illisibles sur le papier clair (vu en ligne le 26.12.2026). */
+.hero-voile {
+  background: linear-gradient(to right, rgba(13, 36, 26, 0.97) 0%, rgba(13, 36, 26, 0.88) 45%, rgba(13, 36, 26, 0.82) 100%);
+}
+@media (min-width: 1024px) {
+  .hero-voile {
+    background: linear-gradient(to right, rgba(13, 36, 26, 0.97) 0%, rgba(13, 36, 26, 0.82) 42%, rgba(13, 36, 26, 0.18) 70%, rgba(13, 36, 26, 0.05) 100%);
+  }
+}
+
+/* Une pastille ou une icône à taille fixe garde sa taille. Placée à côté d'un
+   titre long, elle se faisait écraser sur téléphone (48 px réduits à 26 à côté
+   du titre des outils, mesuré en ligne le 26.12.2026). */
+@layer base {
+  :is([class^='size-'], [class*=' size-']):not([class*='size-full']) {
+    flex-shrink: 0;
+  }
+}
+
 html {
   scroll-behavior: smooth;
 }
